@@ -1,6 +1,6 @@
 # mkdocs.yml
 site_name: Kaz's Wiki
-site_description: System administration runbooks, documentation, and technical cheat sheets.
+site_description: Cheat sheets, runbooks, and command-line references for Linux and Fedora, storage and filesystems, containers, virtualization, networking and security, Git and Ansible automation, hardware, and Windows and macOS.
 site_url: https://77777kaz77777.github.io/documentation-and-cheat-sheets/
 repo_url: https://github.com/77777kaz77777/documentation-and-cheat-sheets
 repo_name: GitHub
