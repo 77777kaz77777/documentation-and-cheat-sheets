@@ -23,6 +23,8 @@ jobs:
       - run: zensical build
       # Keep old addresses of moved guides working (see tools/redirects.yml)
       - run: python tools/generate_redirects.py site
+      # Generated overview pages have no source file, so drop their edit links (they 404)
+      - run: python tools/strip_generated_edit_links.py site
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site/
