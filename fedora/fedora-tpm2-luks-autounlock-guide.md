@@ -120,8 +120,8 @@ sudo reboot
 dracut: Executing: /usr/bin/dracut -f --regenerate-all
 dracut: *** Including module: tpm2-tss ***
 dracut: *** Including module: crypt ***
-dracut: *** Creating image file '/boot/initramfs-6.9.X-XXX.fc44.x86_64.img' ***
-dracut: *** Creating initramfs image file '/boot/initramfs-6.9.X-XXX.fc44.x86_64.img' done ***
+dracut: *** Creating image file '/boot/initramfs-<kernel-version>.fc44.x86_64.img' ***
+dracut: *** Creating initramfs image file '/boot/initramfs-<kernel-version>.fc44.x86_64.img' done ***
 ```
 
 ## Undo: go back to passphrase-only unlock
@@ -148,3 +148,9 @@ dracut: *** Creating initramfs image file '/boot/initramfs-6.9.X-XXX.fc44.x86_64
 - **ArchWiki:** Systemd-cryptenroll and TPM 2.0 configuration
 - **Freedesktop.org Manual:** crypttab(5) syntax for `tpm2-device`
 - **Fedora Magazine:** Native LUKS decoupling and TPM integration documentation
+
+## Related guides
+
+- [grubby Command Reference](../linux-general/system-administration/grubby-command-reference.md)
+- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](fedora-kde-grub-btrfs-advanced.md)
+- [CLI methods for rescuing a corrupted Btrfs filesystem on Fedora](fedora-linux-btrfs-recovery.md)

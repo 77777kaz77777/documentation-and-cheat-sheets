@@ -61,7 +61,6 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="fedora/fedora-linux-btrfs-recovery.md"><code>fedora-linux-btrfs-recovery.md</code></a> | CLI methods for rescuing a corrupted Btrfs filesystem on Fedora |
 | <a href="fedora/fedora-nvidia-installation-guide.md"><code>fedora-nvidia-installation-guide.md</code></a> | Install NVIDIA Drivers on Fedora (RPM Fusion) |
 | <a href="fedora/fedora-quick-reference.md"><code>fedora-quick-reference.md</code></a> | Fedora Quick Reference |
-| <a href="fedora/fedora-rog-setup.md"><code>fedora-rog-setup.md</code></a> | ASUS ROG Zephyrus G15 Fedora Setup Script |
 | <a href="fedora/fedora-tpm2-luks-autounlock-guide.md"><code>fedora-tpm2-luks-autounlock-guide.md</code></a> | Unlock LUKS Automatically with TPM 2.0 on Fedora |
 | <a href="fedora/fix-mux-plymouth-deadlock.md"><code>fix-mux-plymouth-deadlock.md</code></a> | How to fix boot deadlocks caused by MUX switches and Plymouth |
 | <a href="fedora/kdeconnect-fedora-ios-troubleshooting.md"><code>kdeconnect-fedora-ios-troubleshooting.md</code></a> | Troubleshooting KDE Connect: Fedora KDE to iOS |

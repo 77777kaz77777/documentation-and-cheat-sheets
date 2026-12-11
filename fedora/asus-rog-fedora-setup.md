@@ -85,10 +85,57 @@ cat /sys/bus/pci/devices/0000:01:00.0/power_state
 
 _(A return value of `D3cold` indicates the GPU is successfully powered off)._
 
+## Power Profiles and Fan Curves
+
+`asusctl` works through `power-profiles-daemon`, so it switches the standard desktop profiles rather than setting CPU turbo or frequencies directly.
+
+```bash
+asusctl profile set Performance     # or Balanced / Quiet
+asusctl fan-curve -p                # show the active fan curves
+```
+
+Set a custom CPU fan curve for the Balanced profile, then turn it off again to go back to the firmware curve:
+
+```bash
+asusctl fan-curve -m balanced -f cpu -D "20c:0%,40c:0%,50c:0%,60c:5%,70c:15%,80c:40%,90c:70%,100c:80%"
+asusctl fan-curve -m balanced -e false
+```
+
+## Zephyrus G15 Hardware Notes
+
+- **Kernel:** use kernel 6.19 or newer; it includes the ASUS/ROG platform fixes. Fedora's current kernels are well past this.
+- **2022 models:** update the BIOS past version 313. ASUS fixed ACPI on Linux in that release, which stops stuttering in Performance mode.
+- **2021 models with a second NVMe drive:** s0ix (s2idle) suspend used to break; this is fixed in kernel 6.1 and later. If suspend still fails, the fallback is a patched DSDT table for S3 sleep, which must be redone after every BIOS update.
+- **Laggy external display:** if the USB-C port is wired to the iGPU, use a USB-C to HDMI/DP cable so both screens render on the same GPU.
+
+## Automation script
+
+The [`fedora-rog-setup.sh`](https://github.com/77777kaz77777/linux-environment-automation/blob/main/provisioning/fedora-rog-setup.sh) script in `linux-environment-automation` runs steps 1 to 4.
+
+## Undo
+
+1. Stop and remove cardwire and the ASUS tools:
+
+   ```bash
+   sudo systemctl disable --now cardwired.service
+   sudo dnf remove -y cardwire asusctl asusctl-rog-gui
+   ```
+
+2. Remove the Terra repository and restore the default GPU switcher:
+
+   ```bash
+   sudo dnf remove -y terra-release
+   sudo dnf install -y switcheroo-control
+   ```
+
+3. Or roll back everything with the Snapper snapshot taken in "Before you start".
+
 ## Related guides
 
 - [Install NVIDIA Drivers on Fedora (RPM Fusion)](fedora-nvidia-installation-guide.md)
 - [Troubleshooting: dracut-install Failed to find module 'nvidia'](troubleshooting-dracut-nvidia-module-error.md)
 - [Disable the Integrated AMD GPU on Fedora (GRUB Blacklist)](../linux-general/hardware-and-firmware/disable-amdgpu-grub.md)
 - [How to fix boot deadlocks caused by MUX switches and Plymouth](fix-mux-plymouth-deadlock.md)
+- [asusctl Cheat Sheet](../linux-general/hardware-and-firmware/asusctl-cheat-sheet.md)
+- [Cardwire Cheat Sheet](../linux-general/hardware-and-firmware/cardwire-cheat-sheet.md)
 - [NVIDIA GPU and CUDA Monitoring Cheat Sheet](../linux-general/hardware-and-firmware/nvidia-cuda-monitoring-cheat-sheet.md)

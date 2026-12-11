@@ -1,5 +1,7 @@
 # Commands to create filesystem snapshots and roll back changes using Snapper
 
+Commands for creating, comparing and rolling back Btrfs snapshots with Snapper, and for restoring single files.
+
 ## Configuration Setup & Management
 
 Before taking snapshots, a configuration must exist for the target Btrfs subvolume.
@@ -141,3 +143,9 @@ sudo cp /.snapshots/<number>/snapshot/etc/fstab /etc/fstab
 - _Snapper Official Documentation:_ <http://snapper.io/documentation.html>
 - _Snapper Man Pages:_ `man snapper`
 - _Arch Wiki - Snapper (Highly applicable to Fedora Btrfs configs):_ <https://wiki.archlinux.org/title/Snapper>
+
+## Related guides
+
+- [Btrfs Cheat Sheet](btrfs-cheat-sheet.md)
+- [Steps to automate Btrfs snapshots and backups using Btrbk](btrbk-snapshot-automation-cheat-sheet.md)
+- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](../../fedora/fedora-kde-grub-btrfs-advanced.md)

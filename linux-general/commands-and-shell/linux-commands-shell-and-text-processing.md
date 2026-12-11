@@ -452,3 +452,9 @@ cat file.txt | tr 'a-z' 'A-Z'
 ```bash
 unix2dos file.txt
 ```
+
+## Related guides
+
+- [Essential Linux Commands Cheat Sheet](linux-commands-cheat-sheet-tables.md)
+- [Bash Configuration and Environment Automation Guide](bash-configuration-guide.md)
+- [Core commands for opening, editing, saving, and exiting Vi/Vim](vim-vi-editor-cheat-sheet.md)

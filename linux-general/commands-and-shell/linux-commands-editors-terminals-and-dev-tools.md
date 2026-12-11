@@ -318,3 +318,9 @@ eject /dev/cdrom
 ```bash
 import screenshot.png
 ```
+
+## Related guides
+
+- [Essential Linux Commands Cheat Sheet](linux-commands-cheat-sheet-tables.md)
+- [Core commands for opening, editing, saving, and exiting Vi/Vim](vim-vi-editor-cheat-sheet.md)
+- [Alacritty Keybindings Cheat Sheet](../desktop-environments/alacritty-keybindings-cheat-sheet.md)

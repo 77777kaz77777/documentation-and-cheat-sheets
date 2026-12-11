@@ -193,3 +193,9 @@ ansible-galaxy list
   - Use `--become` (or `-b`) to run operations with privileges (default sudo).
   - Use `-K` (or `--ask-become-pass`) in the CLI to prompt for the sudo password.
   - Use `--become-user [user]` to escalate to a user other than root.
+
+## Related guides
+
+- [Git Command-Line Reference Guide](git-command-line-guide.md)
+- [`setup.sh` - Workstation Setup Script Documentation](../linux-general/system-administration/setup-script-documentation.md)
+- [SSH and sshd Hardening Cheat Sheet](../networking-and-security/security/ssh-hardening-cheat-sheet.md)

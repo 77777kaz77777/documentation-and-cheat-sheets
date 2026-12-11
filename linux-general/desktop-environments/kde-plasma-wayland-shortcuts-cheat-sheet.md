@@ -1,5 +1,7 @@
 # Essential keyboard shortcuts for getting around KDE Plasma on Wayland
 
+Keyboard shortcuts for windows, KRunner, virtual desktops and sessions in KDE Plasma 6 on Wayland.
+
 ## KWin Window Management
 
 - `Meta + Left/Right/Up/Down` - Snap active window to screen halves or corners (Quarter Tiling).
@@ -26,4 +28,10 @@
 - `Meta + P` - Open the Display Configuration OSD (useful for quick multi-monitor projection switching).
 - `Meta + L` - Lock the session.
 - `Ctrl + Alt + Delete` - Open the logout/shutdown prompt.
-- `qdbus org.kde.KWin /KWin reconfigure` - Reload KWin configurations without restarting the entire Plasma session.
+- `qdbus-qt6 org.kde.KWin /KWin reconfigure` - Reload KWin configurations without restarting the entire Plasma session. On Plasma 6 the tool is `qdbus-qt6` (Fedora package `qt6-qttools`; Arch and Debian call it `qdbus6`).
+
+## Related guides
+
+- [Fixes for multi-monitor display glitches in KDE Plasma 6](kde-plasma-6-multi-monitor-troubleshooting.md)
+- [Alacritty Keybindings Cheat Sheet](alacritty-keybindings-cheat-sheet.md)
+- [Must-know keyboard shortcuts for Sublime Text on Linux](sublime-text-linux-shortcuts.md)

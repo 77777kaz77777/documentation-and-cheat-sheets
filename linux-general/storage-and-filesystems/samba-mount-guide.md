@@ -61,3 +61,26 @@ Commands and configurations for connecting, temporarily mounting, and permanentl
   sudo systemctl daemon-reload
   sudo mount -a
   ```
+
+## Undo
+
+1. Unmount the share and delete its line from `/etc/fstab`:
+
+   ```bash
+   sudo umount /mnt/network_drive
+   sudo nano /etc/fstab        # remove the //ip/<share_name> line
+   sudo systemctl daemon-reload
+   ```
+
+2. Remove the credentials file and the empty mount point:
+
+   ```bash
+   rm ~/.smbcredentials
+   sudo rmdir /mnt/network_drive
+   ```
+
+## Related guides
+
+- [Storage Management Command Reference Guide](storage-management-reference.md)
+- [restic and Backrest Backup Cheat Sheet](restic-backrest-backup-cheat-sheet.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/fedora-selinux-management-cheat-sheet.md)

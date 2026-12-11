@@ -207,3 +207,9 @@ systemctl restart pveproxy
 - **Zombie Locks:** If a VM is stuck in a "locked" state after a failed backup, use qm unlock [vmid].
 - **High CPU/Load:** Use htop (you may need to install it with apt install htop) to see which process is eating resources on the host.
   Would you like me to include the **Port Reference** I mentioned earlier (listing the default ports for Proxmox, SSH, Web GUIs, etc.)?
+
+## Related guides
+
+- [Virt-Manager & Virsh Command Line Cheat Sheet](virt-manager-cheat-sheet.md)
+- [LXC and LXD Cheat Sheet](../containers/lxc-cheat-sheet.md)
+- [ZFS Administration Cheat Sheet](../linux-general/storage-and-filesystems/zfs-administration-cheat-sheet.md)

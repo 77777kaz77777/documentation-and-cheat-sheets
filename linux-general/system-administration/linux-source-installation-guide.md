@@ -16,7 +16,15 @@ sudo apt update
 sudo apt install build-essential cmake git autoconf automake libtool pkg-config
 ```
 
-**Fedora / RHEL / CentOS:**
+**Fedora (DNF5, Fedora 41 and later):**
+
+```bash
+sudo dnf group install development-tools
+
+sudo dnf install cmake git autoconf automake libtool pkgconf
+```
+
+**RHEL / Rocky / AlmaLinux (DNF4):**
 
 ```bash
 sudo dnf groupinstall "Development Tools"
@@ -44,7 +52,7 @@ Obtain the source files directly from GitHub or a tarball archive.
 
 ```bash
 git clone --recursive \
-  [https://github.com/username/repository.name.git](https://github.com/username/repository.name.git)
+  https://github.com/username/repository.name.git
 
 cd repository.name
 ```
@@ -183,3 +191,9 @@ If the original `Makefile` lacks an `uninstall` target, manually remove the inst
 ```bash
 sudo rm /usr/local/bin/program-name
 ```
+
+## Related guides
+
+- [Compile and Install a Custom Kernel on Fedora](../../fedora/fedora-kernel-compilation-guide.md)
+- [How to Install and Run AppImages on Linux](../package-management/appimage-installation-guide.md)
+- [How to make a Bash script executable and run it from anywhere on the system](../commands-and-shell/make-bash-script-executable.md)

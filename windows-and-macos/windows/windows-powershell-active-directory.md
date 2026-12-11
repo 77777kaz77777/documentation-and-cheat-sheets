@@ -106,3 +106,9 @@ The biggest hurdle is realizing that PowerShell doesn't just return text; it ret
 - **PowerShell style (Objects):** You filter by properties.
 - _Example:_ Get-Service | Where-Object {$_.Status -eq "Running"} only shows services that are actually started.
   Would you like me to create a dedicated section for **Azure CLI** or **Microsoft 365** PowerShell commands to round out your cloud administration toolkit?
+
+## Related guides
+
+- [Windows CMD and PowerShell Cheat Sheet](windows-cmd-cheat-sheet.md)
+- [Hyper-V PowerShell Management Cheat Sheet](../../virtualization/hyper-v-powershell-cheat-sheet.md)
+- [WinGet Cheat Sheet](winget-cheat-sheet.md)

@@ -181,3 +181,9 @@ Get-VHD -Path "C:\VMs\disk.vhdx"
 - **Is Hyper-V enabled?** `Get-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V`
 - **Check VM Uptime:** `Get-VM | Select Name, State, Uptime`
 - **Expose Virtualization (Nested VT):** If you want to run Proxmox or Docker _inside_ a Hyper-V VM, run: `Set-VMProcessor -VMName "[VMName]" -ExposeVirtualizationExtensions $true`
+
+## Related guides
+
+- [PowerShell and Active Directory Reference](../windows-and-macos/windows/windows-powershell-active-directory.md)
+- [Windows CMD and PowerShell Cheat Sheet](../windows-and-macos/windows/windows-cmd-cheat-sheet.md)
+- [Proxmox Virtual Machine Commands (qm) Cheat Sheet](proxmox-cheat-sheet.md)

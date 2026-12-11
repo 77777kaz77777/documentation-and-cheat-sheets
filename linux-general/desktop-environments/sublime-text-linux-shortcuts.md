@@ -1,5 +1,7 @@
 # Must-know keyboard shortcuts for Sublime Text on Linux
 
+Keyboard shortcuts for navigating, multi-cursor editing and the command palette in Sublime Text on Linux.
+
 ## Navigation and File Management
 
 | Shortcut                            | Action                                                                         |
@@ -38,3 +40,9 @@
 | `Ctrl + \``        | Toggle the internal Python console.                                          |
 | `F11`              | Toggle Full Screen mode.                                                     |
 | `Shift + F11`      | Toggle Distraction Free mode.                                                |
+
+## Related guides
+
+- [Core commands for opening, editing, saving, and exiting Vi/Vim](../commands-and-shell/vim-vi-editor-cheat-sheet.md)
+- [Essential keyboard shortcuts for getting around KDE Plasma on Wayland](kde-plasma-wayland-shortcuts-cheat-sheet.md)
+- [Linux Commands: Editors, Terminals and Dev Tools](../commands-and-shell/linux-commands-editors-terminals-and-dev-tools.md)

@@ -63,3 +63,9 @@ apk cache clean
 ```
 
 ---
+
+## Related guides
+
+- [Flatpak Command Reference Guide (Linux Desktop)](flatpak-command-reference.md)
+- [Pacman Command Reference Guide](pacman-command-reference.md)
+- [Zypper Command Reference Guide (openSUSE / SUSE Linux Enterprise)](zypper-command-reference.md)

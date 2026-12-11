@@ -1,5 +1,7 @@
 # Essential Homebrew commands for installing software on macOS and Linux
 
+Everyday Homebrew commands for installing, searching and managing packages and taps on macOS and Linux.
+
 ## Core Package Management
 
 **Install software.**

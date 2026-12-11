@@ -51,3 +51,17 @@ After applying the fix above, open your KDE Audio Volume widget, click the three
 
 **Verification:**
 Once the correct profile is selected, " AirPods Pro" will immediately appear under the **Input Devices** section in your audio widget, confirming the microphone is active and ready to use.
+
+## Undo
+
+Delete the WirePlumber rule and restart WirePlumber to get the default profile switching back:
+
+```bash
+rm ~/.config/wireplumber/wireplumber.conf.d/51-bluetooth-persistent-profile.conf
+systemctl --user restart wireplumber
+```
+
+## Related guides
+
+- [LibrePods Setup Guide](librepods-setup-guide.md)
+- [Troubleshooting KDE Connect: Fedora KDE to iOS](../../fedora/kdeconnect-fedora-ios-troubleshooting.md)

@@ -161,3 +161,9 @@ _While Virt-Manager uses an interactive wizard to create VMs, you can achieve th
     --disk size=20,pool=default --os-variant ubuntu24.04 \
     --cdrom /path/to/install.iso --network network=default
   ```
+
+## Related guides
+
+- [Virt-Manager Troubleshooting: "No active connection" (Fedora Focus)](virtualization-virt-manager-troubleshooting-fedora.md)
+- [Virt-Manager and Docker: Networking Conflicts Explained](virt-manager-docker-conflict.md)
+- [Proxmox Virtual Machine Commands (qm) Cheat Sheet](proxmox-cheat-sheet.md)

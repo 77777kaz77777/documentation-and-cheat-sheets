@@ -12,7 +12,7 @@
 sudo apt install smartmontools
 ```
 
-**RHEL / CentOS / Fedora:**
+**Fedora / RHEL / Rocky / AlmaLinux:**
 
 ```bash
 sudo dnf install smartmontools
@@ -292,3 +292,9 @@ for dev in $(sudo smartctl --scan | awk '{print $1}'); do
     sudo smartctl -A "$dev" | grep -iE "temperature|Temperature_Celsius" | awk '{print $10 "°C"}'
 done
 ```
+
+## Related guides
+
+- [nvme-cli Cheat Sheet](nvme-cli-cheat-sheet.md)
+- [RAID Cheatsheet for Beginners](raid-cheat-sheet.md)
+- [Btrfs Cheat Sheet](btrfs-cheat-sheet.md)

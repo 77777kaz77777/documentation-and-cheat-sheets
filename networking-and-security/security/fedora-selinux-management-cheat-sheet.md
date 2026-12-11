@@ -156,3 +156,9 @@ sudo semodule -i mypol.pp
 - `public_content_rw_t`: Read/write files shared via FTP, Samba, or Apache.
 - `virt_image_t`: Disk image files used by KVM/libvirt.
 - `container_file_t`: Files and directories mapped into Podman/Docker containers.
+
+## Related guides
+
+- [Fedora ClamAV & SELinux Implementation Guide](clamav-selinux-implementation-guide.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](fedora-firewall-cheat-sheet.md)
+- [A deep dive into managing Linux file permissions, ownership, and ACLs](../../linux-general/commands-and-shell/linux-permissions-reference-expanded.md)

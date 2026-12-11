@@ -86,3 +86,9 @@ If the display still fails to register under Wayland:
 
 - **Test under X11:** Log out of your desktop session. On the SDDM login screen, change the session type from **Plasma (Wayland)** to **Plasma (X11)** and log in.
 - **Direct Port Connection:** If both monitors are plugged into a single USB-C dock, try plugging one monitor into the dock and the other directly into an HDMI/DisplayPort on the laptop to bypass USB-C MST bandwidth limits.
+
+## Related guides
+
+- [Essential keyboard shortcuts for getting around KDE Plasma on Wayland](kde-plasma-wayland-shortcuts-cheat-sheet.md)
+- [Install NVIDIA Drivers on Fedora (RPM Fusion)](../../fedora/fedora-nvidia-installation-guide.md)
+- [How to fix boot deadlocks caused by MUX switches and Plymouth](../../fedora/fix-mux-plymouth-deadlock.md)

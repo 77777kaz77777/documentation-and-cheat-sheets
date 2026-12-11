@@ -1,5 +1,7 @@
 # nvme-cli Cheat Sheet
 
+Commands for identifying NVMe drives and checking their health, firmware, power states and namespaces with `nvme-cli`.
+
 ## Installation
 
 **Ubuntu / Debian:**
@@ -8,7 +10,7 @@
 sudo apt install nvme-cli
 ```
 
-**Fedora / RHEL / CentOS:**
+**Fedora / RHEL / Rocky / AlmaLinux:**
 
 ```bash
 sudo dnf install nvme-cli
@@ -213,3 +215,9 @@ sudo nvme attach-ns /dev/nvme0 -n 1 -c 0
 ```bash
 sudo nvme reset /dev/nvme0
 ```
+
+## Related guides
+
+- [`smartctl` Comprehensive Cheat Sheet](smartctl-cheat-sheet.md)
+- [NVMe Unsafe Shutdown Troubleshooting Guide](nvme-troubleshooting-guide.md)
+- [ZFS Administration Cheat Sheet](zfs-administration-cheat-sheet.md)

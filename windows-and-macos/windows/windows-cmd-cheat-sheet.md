@@ -115,3 +115,9 @@ Get-ChildItem Env:
 - **Administrator Access:** Many system commands require running the terminal as an Administrator. Right-click the Start button and select **Terminal (Admin)**.
 - **PowerShell Aliases:** PowerShell includes built-in aliases (like `ls` and `rm`) for faster navigation.
 - **The Pipeline:** Unlike CMD which passes raw text, PowerShell passes structured objects between commands, allowing for advanced data filtering and manipulation.
+
+## Related guides
+
+- [PowerShell and Active Directory Reference](windows-powershell-active-directory.md)
+- [WinGet Cheat Sheet](winget-cheat-sheet.md)
+- [Sysinternals Cheat Sheet](windows-sysinternals-cheat-sheet.md)

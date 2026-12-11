@@ -1,5 +1,7 @@
 # Networking Concepts and Explanations Cheatsheet
 
+Networking concepts explained: the OSI model, core protocols, addressing and subnetting, and network hardware.
+
 ## 1. The OSI Model & Protocol Data Units (PDUs)
 
 The Open Systems Interconnection (OSI) model conceptualizes how networks operate. The PDU is the form data takes at that specific layer.
@@ -58,3 +60,9 @@ The Open Systems Interconnection (OSI) model conceptualizes how networks operate
 - _RFC 1918 Address Allocation for Private Internets:_ <https://datatracker.ietf.org/doc/html/rfc1918>
 - _RFC 793 Transmission Control Protocol:_ <https://datatracker.ietf.org/doc/html/rfc793>
 - _CompTIA Network+ / Cisco CCNA Official Study Guides_
+
+## Related guides
+
+- [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)
+- [iproute2 (ip, ss) Quick Reference](iproute2-reference-guide.md)
+- [Linux Commands: Networking](../../linux-general/commands-and-shell/linux-commands-networking.md)

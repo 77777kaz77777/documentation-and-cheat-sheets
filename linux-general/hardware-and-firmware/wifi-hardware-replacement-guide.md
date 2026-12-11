@@ -1,5 +1,7 @@
 # Comprehensive Post-Wi-Fi Hardware Replacement Diagnostic Guide
 
+Checklist for verifying a newly installed Wi-Fi card on Linux, from PCIe detection and firmware to NetworkManager, DNS, power management and Bluetooth.
+
 ## 1. Hardware Detection & Bus Audit
 
 Audit the hardware bus to confirm physical seating, PCIe/USB bus enumeration, and vendor device IDs.
@@ -254,3 +256,9 @@ sudo systemctl restart bluetooth
 | Routing | `ip route show` | `default via <gateway_ip> dev <interface>` present |
 | DNS resolution | `resolvectl status` | Valid DNS servers listed under the interface |
 | Power management | `iw dev <interface> get power_save` | `Power save: off` |
+
+## Related guides
+
+- [Linux Hardware Troubleshooting Cheat Sheet](hardware-troubleshooting-cheat-sheet.md)
+- [nmcli Cheat Sheet](../../networking-and-security/networking/nmcli-cheat-sheet.md)
+- [iproute2 (ip, ss) Quick Reference](../../networking-and-security/networking/iproute2-reference-guide.md)

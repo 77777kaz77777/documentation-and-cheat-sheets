@@ -4,7 +4,7 @@ The `setup.sh` script in [linux-environment-automation](https://github.com/77777
 
 ## Target Systems & Requirements
 
-- **Supported Distributions:** Red Hat-based systems (Fedora, RHEL, CentOS, AlmaLinux, Rocky Linux) with `dnf` or `dnf5`, and Arch Linux with `pacman`.
+- **Supported Distributions:** Red Hat-based systems (Fedora, RHEL, CentOS Stream, AlmaLinux, Rocky Linux) with `dnf` or `dnf5`, and Arch Linux with `pacman`.
 - **Privileges:** Run it with `sudo` from your normal user account. It refuses to run as root directly, because shell and desktop settings go to your own home folder.
 - **Supported Desktop Environments (DEs):** KDE Plasma, GNOME, COSMIC.
 
@@ -83,3 +83,9 @@ When it finishes, the script lists anything that failed and where the full log i
 
 3. Follow the on-screen menus.
 4. Open a new terminal, or run `source ~/.bashrc`, to use the new aliases.
+
+## Related guides
+
+- [Bash Configuration and Environment Automation Guide](../commands-and-shell/bash-configuration-guide.md)
+- [ASUS ROG Zephyrus G15 Setup Guide for Fedora KDE](../../fedora/asus-rog-fedora-setup.md)
+- [DNF Package Manager Speed Optimization & Configuration Guide](../../fedora/dnf-optimization-and-configuration-guide.md)

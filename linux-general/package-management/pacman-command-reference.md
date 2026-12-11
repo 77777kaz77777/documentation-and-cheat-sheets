@@ -157,3 +157,9 @@ pacman -Sc
 ```bash
 cat /var/log/pacman.log
 ```
+
+## Related guides
+
+- [DNF Command Reference](../../fedora/dnf-command-reference.md)
+- [Flatpak Command Reference Guide (Linux Desktop)](flatpak-command-reference.md)
+- [Zypper Command Reference Guide (openSUSE / SUSE Linux Enterprise)](zypper-command-reference.md)

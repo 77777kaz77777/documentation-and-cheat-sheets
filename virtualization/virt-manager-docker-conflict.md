@@ -41,7 +41,7 @@ if command -v apt-get &> /dev/null; then
     sudo apt-get autoremove -y --purge
 
 elif command -v dnf &> /dev/null; then
-    echo "Detected DNF package manager (Fedora/RHEL/CentOS based)."
+    echo "Detected DNF package manager (Fedora/RHEL/Rocky based)."
     sudo dnf remove -y docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate docker-logrotate docker-selinux docker-engine-selinux docker-engine docker-ce docker-ce-cli docker-ce-rootless-extras docker-buildx-plugin docker-compose-plugin docker-compose containerd.io runc
     sudo dnf autoremove -y
 
@@ -71,3 +71,9 @@ sudo groupdel docker
 # 6. Restart the libvirt daemon to allow it to safely rebuild its network rules
 sudo systemctl restart libvirtd
 ```
+
+## Related guides
+
+- [Docker and Docker Compose Command-Line Reference Guide](../containers/docker-cli-compose-cheat-sheet.md)
+- [Virt-Manager Troubleshooting: "No active connection" (Fedora Focus)](virtualization-virt-manager-troubleshooting-fedora.md)
+- [Virt-Manager & Virsh Command Line Cheat Sheet](virt-manager-cheat-sheet.md)

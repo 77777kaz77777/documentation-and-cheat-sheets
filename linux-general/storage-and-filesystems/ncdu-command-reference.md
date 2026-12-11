@@ -1,5 +1,7 @@
 # How to hunt down large files and analyze disk usage using NCDU
 
+Find what is filling a disk with ncdu, including scan options, exports and the interactive keys.
+
 ## Basic Usage
 
 **Launch the disk usage analyzer in the current directory.**
@@ -95,3 +97,9 @@ i
 ```text
 q
 ```
+
+## Related guides
+
+- [Storage Management Command Reference Guide](storage-management-reference.md)
+- [Btrfs Cheat Sheet](btrfs-cheat-sheet.md)
+- [Linux Commands: Files and Directories](../commands-and-shell/linux-commands-files-and-directories.md)

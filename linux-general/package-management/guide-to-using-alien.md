@@ -7,7 +7,7 @@
 `alien` can convert to and from the following formats:
 
 - **Linux Standard Base (LSB):** `.lsb`
-- **Red Hat/CentOS/Fedora:** `.rpm`
+- **Fedora/RHEL/Rocky/AlmaLinux:** `.rpm`
 - **Debian/Ubuntu/Mint:** `.deb`
 - **Stampede:** `.slp`
 - **Solaris:** `.pkg`
@@ -36,7 +36,7 @@ sudo apt update
 sudo apt install alien
 ```
 
-**On Fedora / RHEL / CentOS:**
+**On Fedora / RHEL / Rocky / AlmaLinux:**
 
 ```bash
 sudo dnf install alien
@@ -163,3 +163,20 @@ If `alien` fails because of complex dependencies, consider these modern alternat
 
 - **Distrobox:** Run any Linux distribution inside the terminal (e.g., run a Fedora container natively on Ubuntu to install RPMs).
 - **Flatpak / Snap / AppImage:** Universal package formats that run on any distribution without conversion.
+
+## Undo
+
+A converted package installs like any native package, so remove it with the normal package manager, using the package name rather than the file name:
+
+```bash
+sudo apt remove <package-name>      # Debian / Ubuntu (.deb)
+sudo dnf remove <package-name>      # Fedora / RHEL (.rpm)
+```
+
+Converted packages often lack correct dependency data, so check for leftover files in `/opt` or `/usr/local` afterwards.
+
+## Related guides
+
+- [Everyday package management commands for Debian and Ubuntu using APT](apt-command-reference.md)
+- [DNF Command Reference](../../fedora/dnf-command-reference.md)
+- [How to Install and Run AppImages on Linux](appimage-installation-guide.md)

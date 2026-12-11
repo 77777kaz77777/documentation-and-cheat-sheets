@@ -73,3 +73,9 @@ git log --oneline -5
 ```bash
 git restore <file>
 ```
+
+## Related guides
+
+- [Git Command-Line Reference Guide](git-command-line-guide.md)
+- [GitHub Terminal Setup Guide](github-terminal-setup-guide.md)
+- [Ansible Cheat Sheet](ansible-automation-cheat-sheet.md)

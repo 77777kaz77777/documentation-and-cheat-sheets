@@ -183,3 +183,9 @@ ss -s
 - Official `iproute2` utility suite documentation (maintained by Stephen Hemminger and the Linux Foundation).
 - Command syntax and flag definitions verified against Daniil Baturin's task-centered `iproute2` guide.
 - Legacy `net-tools` mappings and practical CLI examples verified via community network administration reference sheets.
+
+## Related guides
+
+- [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)
+- [How to inspect network sockets and connections using the ss command](ss-command-options-cheat-sheet.md)
+- [nmcli Cheat Sheet](nmcli-cheat-sheet.md)

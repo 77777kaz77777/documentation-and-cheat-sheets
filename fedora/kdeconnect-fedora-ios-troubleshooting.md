@@ -77,3 +77,24 @@ _(Note the IPv4 address assigned to your active connection, e.g., `192.168.8.x` 
 - Commands utilize standard Fedora Linux native tooling (`firewalld` for port management, `iproute2` for network queries).
 - Daemon paths reflect the official KDE Plasma 6 file system hierarchy (`/usr/libexec/kdeconnectd`).
 - Workarounds for iOS discovery align with KDE Connect official documentation for Apple devices.
+
+## Undo
+
+Close the firewall ports again (use whichever zone you opened):
+
+```bash
+sudo firewall-cmd --permanent --zone=FedoraWorkstation --remove-service=kdeconnect
+sudo firewall-cmd --reload
+```
+
+To get back your old pairings, quit KDE Connect and restore the backup:
+
+```bash
+rm -rf ~/.config/kdeconnect && mv ~/.config/kdeconnect.bak ~/.config/kdeconnect
+```
+
+## Related guides
+
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](../networking-and-security/security/fedora-firewall-cheat-sheet.md)
+- [Essential keyboard shortcuts for getting around KDE Plasma on Wayland](../linux-general/desktop-environments/kde-plasma-wayland-shortcuts-cheat-sheet.md)
+- [AirPods Pro 3 Microphone Configuration on Fedora KDE](../linux-general/desktop-environments/airpods-pro-microphone-guide.md)

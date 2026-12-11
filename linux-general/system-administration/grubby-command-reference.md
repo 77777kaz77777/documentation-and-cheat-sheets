@@ -67,3 +67,9 @@ sudo grubby --update-kernel=ALL --remove-args="rhgb quiet"
 ```bash
 sudo grubby --update-kernel=ALL --args="nomodeset" --remove-args="rhgb quiet"
 ```
+
+## Related guides
+
+- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](../../fedora/fedora-kde-grub-btrfs-advanced.md)
+- [Disable the Integrated AMD GPU on Fedora (GRUB Blacklist)](../hardware-and-firmware/disable-amdgpu-grub.md)
+- [Compile and Install a Custom Kernel on Fedora](../../fedora/fedora-kernel-compilation-guide.md)

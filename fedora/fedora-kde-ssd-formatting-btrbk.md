@@ -140,6 +140,20 @@ If a system update causes instability, use **Btrfs Assistant** (GUI):
 3. Select the desired pre-update snapshot timestamp.
 4. Click **Restore Snapshot** and reboot.
 
+## Undo
+
+Formatting the SSD in Phase 1 can't be undone; restore its data from a backup. To remove the mount and the btrbk automation:
+
+```bash
+sudo systemctl disable --now btrbk.timer
+sudo dnf remove btrbk               # leaves /etc/btrbk/btrbk.conf if you edited it
+sudo umount /mnt/storage
+sudo nano /etc/fstab                # remove the /mnt/storage line
+sudo systemctl daemon-reload
+```
+
+Existing snapshots stay in `/mnt/storage/btrfs-backups` until you delete them with `sudo btrfs subvolume delete`.
+
 ## Related guides
 
 - [Btrfs Cheat Sheet](../linux-general/storage-and-filesystems/btrfs-cheat-sheet.md)

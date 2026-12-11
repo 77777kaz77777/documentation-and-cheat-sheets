@@ -73,3 +73,9 @@ flatpak remotes
 ```bash
 flatpak override <application_id>
 ```
+
+## Related guides
+
+- [Pacman Command Reference Guide](pacman-command-reference.md)
+- [Zypper Command Reference Guide (openSUSE / SUSE Linux Enterprise)](zypper-command-reference.md)
+- [DNF Command Reference](../../fedora/dnf-command-reference.md)

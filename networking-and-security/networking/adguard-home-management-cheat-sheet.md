@@ -67,3 +67,9 @@ tail -f /opt/AdGuardHome/data/querylog.json
 ```bash
 sudo AdGuardHome --check-config
 ```
+
+## Related guides
+
+- [CoreDNS Cheat Sheet](coredns-cheat-sheet.md)
+- [Tailscale Mesh Networking Cheat Sheet](tailscale-mesh-cli-cheat-sheet.md)
+- [OpenWrt UCI (Unified Configuration Interface) Cheat Sheet](openwrt-uci-command-cheat-sheet.md)

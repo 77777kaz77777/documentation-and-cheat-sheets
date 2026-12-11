@@ -6,10 +6,11 @@ Part of the [Linux commands cheat sheet](linux-commands-cheat-sheet-tables.md).
 
 ## Networking Commands
 
-**`arp` — Manipulate the system ARP cache:**
+**`arp` — Show the ARP (neighbour) cache (legacy; use `ip neigh`):**
 
 ```bash
-arp -a
+ip neigh show          # modern replacement
+arp -a                 # legacy net-tools, often not installed
 ```
 
 **`curl` — Transfer a URL:**
@@ -55,10 +56,12 @@ ifconfig eth0          # legacy net-tools, often not installed
 iftop -i eth0
 ```
 
-**`ifup` — Bring a network interface up:**
+**`ifup` — Bring a network interface up (legacy; use `nmcli` or `ip link`):**
 
 ```bash
-ifup eth0
+nmcli connection up "Wired connection 1"   # NetworkManager (Fedora, RHEL, most desktops)
+sudo ip link set eth0 up                    # any distro, link only
+ifup eth0                                   # legacy network-scripts / ifupdown (Debian servers)
 ```
 
 **`ip` — Show / manipulate routing, network devices, interfaces and tunnels:**
@@ -79,25 +82,30 @@ ipcrm -m 1234
 ipcs -m
 ```
 
-**`iptables` — Administration tool for IPv4 packet filtering and NAT:**
+**`iptables` — IPv4 packet filtering and NAT (legacy; use `nft` or `firewall-cmd`):**
 
 ```bash
-iptables -L
+sudo nft list ruleset          # modern replacement (nftables)
+sudo firewall-cmd --list-all   # Fedora / RHEL firewall front end
+sudo iptables -L               # still works, runs on nftables via iptables-nft
 ```
 
 **`iptables-save` — Dump iptables rules to stdout:**
 
 ```bash
-iptables-save > /etc/iptables/rules.v4
+sudo nft list ruleset > nftables-backup.nft          # modern replacement
+sudo iptables-save | sudo tee /etc/iptables/rules.v4  # Debian/Ubuntu with iptables-persistent
 ```
 
-**`iwconfig` — Configure a wireless network interface:**
+**`iwconfig` — Show wireless interface settings (legacy; use `iw` or `nmcli`):**
 
 ```bash
-iwconfig wlan0
+iw dev wlan0 link      # modern replacement
+nmcli device wifi list # scan and list networks via NetworkManager
+iwconfig wlan0         # legacy wireless-tools, often not installed
 ```
 
-**``nc`(`netcat`)` — Arbitrary TCP and UDP connections and listens:**
+**`nc` (`netcat`) — Arbitrary TCP and UDP connections and listens:**
 
 ```bash
 nc -lvp 8080
@@ -128,16 +136,17 @@ nslookup example.com
 ping 8.8.8.8
 ```
 
-**`rcp` — Remote file copy:**
+**`rcp` — Remote file copy (obsolete and unencrypted; use `scp` or `rsync`):**
 
 ```bash
-rcp file.txt host:/tmp/
+scp file.txt host:/tmp/    # modern replacement
 ```
 
-**`route` — Show / manipulate the IP routing table:**
+**`route` — Show / manipulate the IP routing table (legacy; use `ip route`):**
 
 ```bash
-route -n
+ip route show          # modern replacement
+route -n               # legacy net-tools, often not installed
 ```
 
 **`rsync` — Fast, versatile, remote (and local) file-copying tool:**
@@ -207,3 +216,9 @@ write username
 ```bash
 wall "System will go down in 10 minutes"
 ```
+
+## Related guides
+
+- [Essential Linux Commands Cheat Sheet](linux-commands-cheat-sheet-tables.md)
+- [iproute2 (ip, ss) Quick Reference](../../networking-and-security/networking/iproute2-reference-guide.md)
+- [nmcli Cheat Sheet](../../networking-and-security/networking/nmcli-cheat-sheet.md)

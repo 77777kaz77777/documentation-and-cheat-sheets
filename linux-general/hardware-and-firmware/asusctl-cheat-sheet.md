@@ -153,3 +153,9 @@ sudo systemctl restart asusd
 ```
 
 ---
+
+## Related guides
+
+- [ASUS ROG Zephyrus G15 Setup Guide for Fedora KDE](../../fedora/asus-rog-fedora-setup.md)
+- [Cardwire Cheat Sheet](cardwire-cheat-sheet.md)
+- [Linux Hardware Troubleshooting Cheat Sheet](hardware-troubleshooting-cheat-sheet.md)

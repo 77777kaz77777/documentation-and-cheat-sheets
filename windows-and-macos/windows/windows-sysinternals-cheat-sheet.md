@@ -63,6 +63,12 @@ _(Note: PsExec requires File and Printer Sharing, Admin$ share access, and RPC o
 
 ---
 
+## Related guides
+
+- [WinGet Cheat Sheet](winget-cheat-sheet.md)
+- [Windows CMD and PowerShell Cheat Sheet](windows-cmd-cheat-sheet.md)
+- [PowerShell and Active Directory Reference](windows-powershell-active-directory.md)
+
 ## Sources & Verification
 
 - **Windows Sysinternals:** Tool features and parameters verified against Microsoft Learn official Sysinternals documentation (<https://learn.microsoft.com/en-us/sysinternals/>). PsExec remote execution syntax confirmed valid.

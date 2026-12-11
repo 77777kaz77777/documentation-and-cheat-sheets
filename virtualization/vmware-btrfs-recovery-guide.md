@@ -1,5 +1,7 @@
 # VMware VM Recovery Guide (Btrfs Snapshots)
 
+Recover a VMware VM whose snapshot disk is corrupted by restoring its files from a Btrfs snapshot.
+
 ## The Problem
 
 A VMware virtual machine fails to boot due to a corrupted snapshot disk (`.vmdk`), and the built-in repair tool (`vmware-vdiskmanager -R`) reports that the disk is corrupted and cannot be repaired.

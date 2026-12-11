@@ -87,3 +87,9 @@ The `ss` command is a utility used to investigate socket connections on Linux sy
 ### Individual TCP States
 
 `established`, `syn-sent`, `syn-recv`, `fin-wait-1`, `fin-wait-2`, `time-wait`, `closed`, `close-wait`, `last-ack`, `listening`, `closing`
+
+## Related guides
+
+- [iproute2 (ip, ss) Quick Reference](iproute2-reference-guide.md)
+- [Linux Commands: Networking](../../linux-general/commands-and-shell/linux-commands-networking.md)
+- [Security Auditing Cheat Sheet](../security/security-auditing-cheat-sheet.md)

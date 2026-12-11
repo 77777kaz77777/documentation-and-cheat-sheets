@@ -171,3 +171,9 @@ snapper create -d "Before system update" -c timeline
 ```bash
 snapper delete 42
 ```
+
+## Related guides
+
+- [LVM Cheat Sheet](lvm-cheat-sheet.md)
+- [Btrfs Cheat Sheet](btrfs-cheat-sheet.md)
+- [How to hunt down large files and analyze disk usage using NCDU](ncdu-command-reference.md)

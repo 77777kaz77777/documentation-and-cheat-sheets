@@ -188,3 +188,17 @@ Run `fastfetch` in your terminal to view changes instantly. Fastfetch will print
 
 - **Bash / Zsh:** Add `fastfetch` to the bottom of `~/.bashrc` or `~/.zshrc`.
 - **Fish:** Add `fastfetch` inside the interactive block in `~/.config/fish/config.fish`.
+
+## Undo
+
+Delete the config file to go back to fastfetch's built-in layout:
+
+```bash
+rm ~/.config/fastfetch/config.jsonc
+```
+
+## Related guides
+
+- [Set Up Alacritty on Fedora](../../fedora/fedora-alacritty-setup-and-verification.md)
+- [Bash Configuration and Environment Automation Guide](../commands-and-shell/bash-configuration-guide.md)
+- [Alacritty Keybindings Cheat Sheet](alacritty-keybindings-cheat-sheet.md)

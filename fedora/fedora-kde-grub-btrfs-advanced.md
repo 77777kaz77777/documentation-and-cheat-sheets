@@ -165,6 +165,29 @@ sudo rm /usr/bin/grub-script-check
 sudo grub2-mkconfig -o /boot/grub2/grub.cfg
 ```
 
+## Undo
+
+1. Stop the daemon and uninstall grub-btrfs from the cloned repository:
+
+   ```bash
+   sudo systemctl disable --now grub-btrfsd
+   cd ~/grub-btrfs && sudo make uninstall
+   ```
+
+2. Remove the compatibility links and restore Fedora's hidden menu:
+
+   ```bash
+   sudo rm /boot/grub /usr/bin/grub-script-check
+   sudo grub2-editenv - set menu_auto_hide=1
+   sudo grub2-editenv - unset timeout
+   ```
+
+3. Regenerate the GRUB config without the snapshot submenu:
+
+   ```bash
+   sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+   ```
+
 ## Related guides
 
 - [Btrfs Cheat Sheet](../linux-general/storage-and-filesystems/btrfs-cheat-sheet.md)

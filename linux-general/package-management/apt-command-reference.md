@@ -1,5 +1,7 @@
 # Everyday package management commands for Debian and Ubuntu using APT
 
+Everyday APT commands for installing, searching, upgrading and managing repositories on Debian and Ubuntu.
+
 ## Core Package Management
 
 **Install software.**
@@ -173,3 +175,9 @@ apt clean
 ```bash
 cat /var/log/apt/history.log
 ```
+
+## Related guides
+
+- [Pacman Command Reference Guide](pacman-command-reference.md)
+- [DNF Command Reference](../../fedora/dnf-command-reference.md)
+- [The Comprehensive Guide to Using `alien`](guide-to-using-alien.md)

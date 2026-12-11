@@ -43,3 +43,9 @@ Essential navigation, editing, and saving commands for Vi and Vim.
 | **Force Quit (Discard Changes)** | `:q!`                                                         |
 | **Show Line Numbers**            | `:set nu`                                                     |
 | **Hide Line Numbers**            | `:set nonu`                                                   |
+
+## Related guides
+
+- [Linux Commands: Editors, Terminals and Dev Tools](linux-commands-editors-terminals-and-dev-tools.md)
+- [Must-know keyboard shortcuts for Sublime Text on Linux](../desktop-environments/sublime-text-linux-shortcuts.md)
+- [Bash Configuration and Environment Automation Guide](bash-configuration-guide.md)

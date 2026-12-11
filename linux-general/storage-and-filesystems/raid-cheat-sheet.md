@@ -108,7 +108,7 @@ If you do not save your configuration, Linux will forget the array mapping when 
 2. **Update the initial ramdisk (initramfs) image:**
 
    ```bash
-   # Use dracut for RHEL/Fedora/CentOS
+   # Use dracut for Fedora/RHEL/Rocky/AlmaLinux
    sudo dracut --force
 
    # Use update-initramfs for Ubuntu/Debian

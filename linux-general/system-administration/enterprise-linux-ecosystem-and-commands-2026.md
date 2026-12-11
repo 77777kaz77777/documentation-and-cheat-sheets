@@ -1,14 +1,16 @@
 # A breakdown of the 2026 Enterprise Linux landscape plus core admin commands
 
-## 1. Enterprise Linux Ecosystem Overview (Current as of August 2026)
+How Fedora, CentOS Stream, RHEL and Rocky Linux relate, plus the core DNF, systemd, NetworkManager, firewalld and SELinux commands for Enterprise Linux.
+
+## 1. Enterprise Linux Ecosystem Overview (Current as of December 2026)
 
 The current Enterprise Linux ecosystem relies on a specific upstream and downstream relationship structure:
 
 - **CentOS Stream:** Serves as the continuously delivered upstream public development branch for RHEL. The current active major branches are CentOS Stream 10 (tracking ahead of RHEL 10) and CentOS Stream 9.
 
-- **Red Hat Enterprise Linux (RHEL):** The primary commercial enterprise release. The current latest flagship version is RHEL 10.2, released in May 2026, with full support extending to May 2030 and maintenance to May 2035.
+- **Red Hat Enterprise Linux (RHEL):** The primary commercial enterprise release. The current latest flagship version is RHEL 10.3, released on 11 November 2026 (alongside RHEL 9.9). RHEL 10 has full support extending to May 2030 and maintenance to May 2035.
 
-- **Rocky Linux:** A downstream, 100% bug-for-bug compatible community rebuild of RHEL. The current latest version is Rocky Linux 10.2, released in May 2026.
+- **Rocky Linux:** A downstream, 100% bug-for-bug compatible community rebuild of RHEL. The current latest version is Rocky Linux 10.3, released on 16 November 2026. AlmaLinux 10.3 shipped the same day.
 
 ## 2. The Difference Between Fedora and Enterprise Linux
 
@@ -20,9 +22,9 @@ Understanding where Fedora sits in the Red Hat ecosystem clarifies its use case 
 
 - **RHEL & Rocky Linux:** The downstream enterprise releases. RHEL takes the stabilized CentOS Stream code and freezes it, providing up to 10-year lifecycles prioritizing extreme reliability, security compliance, and backwards compatibility over new features. Rocky Linux rebuilds RHEL without the Red Hat branding to provide the same enterprise stability for free. Since June 2023 Red Hat publishes RHEL source only to its customers (CentOS Stream is the only public source), so Rocky obtains the sources through Red Hat's UBI container images and pay-per-use cloud instances, and co-founded OpenELA, which publishes Enterprise Linux sources openly.
 
-## 3. Package Management (DNF5)
+## 3. Package Management (DNF)
 
-With the release of EL10 (RHEL 10, CentOS Stream 10, Rocky Linux 10), the system utilizes DNF5 for faster dependency resolution and package management.
+EL10 (RHEL 10, CentOS Stream 10, Rocky Linux 10) still ships **DNF4** (`dnf` 4.20). Fedora moved to **DNF5** in Fedora 41, so a few commands differ between them (for example `dnf groupinstall` on EL10 versus `dnf group install` on Fedora). The everyday commands below work on both.
 
 ### Update the System
 
@@ -168,3 +170,9 @@ sudo setsebool -P <boolean_name> 1
 ```
 
 _(Use `getsebool -a` to view all available booleans)._
+
+## Related guides
+
+- [Upstream, Midstream and Downstream Explained](linux-upstream-midstream-downstream-explained.md)
+- [DNF Command Reference](../../fedora/dnf-command-reference.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/fedora-selinux-management-cheat-sheet.md)

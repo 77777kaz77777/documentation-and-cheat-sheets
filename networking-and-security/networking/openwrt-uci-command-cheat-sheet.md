@@ -81,3 +81,9 @@ uci add_list network.wan.dns='9.9.9.9'
 uci commit network
 /etc/init.d/network restart
 ```
+
+## Related guides
+
+- [opkg Cheat Sheet (OpenWrt)](opkg-cheat-sheet.md)
+- [Linux Static IP Configuration Guide](linux-static-ip-configuration.md)
+- [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)

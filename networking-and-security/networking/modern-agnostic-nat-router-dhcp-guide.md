@@ -338,3 +338,34 @@ Once you have run the script, you can verify everything is working using these c
 
 * **Persist LAN IP Across Reboots:**
    note that `ip addr replace` configures the interface immediately in memory. To ensure the static IP on `$LAN_IF` persists across full system reboots, add `192.168.1.1/24` to your distribution's network manager (`/etc/network/interfaces`, Netplan, or `nmcli`).
+
+## Undo
+
+The script overwrites `/etc/nftables.conf` without a backup, so copy it first if you had rules you want to keep. To reverse the setup:
+
+```bash
+# Stop DHCP/DNS and restore the previous dnsmasq config, if there was one
+sudo systemctl disable --now dnsmasq
+[ -f /etc/dnsmasq.conf.bak ] && sudo mv /etc/dnsmasq.conf.bak /etc/dnsmasq.conf
+
+# Give port 53 back to systemd-resolved
+sudo rm -f /etc/systemd/resolved.conf.d/dnsmasq.conf
+sudo systemctl restart systemd-resolved
+
+# Turn off routing and remove the NAT rules
+sudo rm /etc/sysctl.d/99-router-forward.conf
+sudo sysctl -w net.ipv4.ip_forward=0
+sudo nft flush ruleset
+sudo systemctl disable --now nftables
+
+# Drop the LAN address (it only lasts until reboot anyway)
+sudo ip addr flush dev <LAN_IF>
+```
+
+On Fedora, `firewalld` manages nftables; start it again with `sudo systemctl enable --now firewalld` if you had it before.
+
+## Related guides
+
+- [nftables Cheat Sheet](../security/nftables-cheat-sheet.md)
+- [OpenWrt UCI (Unified Configuration Interface) Cheat Sheet](openwrt-uci-command-cheat-sheet.md)
+- [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)

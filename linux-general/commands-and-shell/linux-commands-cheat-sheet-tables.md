@@ -53,3 +53,9 @@ Text editors, terminal multiplexers and sessions, build tools, help pages, print
 - [Development and Build Automation Commands](linux-commands-editors-terminals-and-dev-tools.md#development-and-build-automation-commands)
 - [Help and Documentation Commands](linux-commands-editors-terminals-and-dev-tools.md#help-and-documentation-commands)
 - [Printing and Media Commands](linux-commands-editors-terminals-and-dev-tools.md#printing-and-media-commands)
+
+## Related guides
+
+- [Linux Commands: Editors, Terminals and Dev Tools](linux-commands-editors-terminals-and-dev-tools.md)
+- [Linux Commands: Shell and Text Processing](linux-commands-shell-and-text-processing.md)
+- [Linux Commands: Networking](linux-commands-networking.md)

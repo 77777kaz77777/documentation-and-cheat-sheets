@@ -451,3 +451,9 @@ cksum file.txt
 ```bash
 sum file.txt
 ```
+
+## Related guides
+
+- [Essential Linux Commands Cheat Sheet](linux-commands-cheat-sheet-tables.md)
+- [A deep dive into managing Linux file permissions, ownership, and ACLs](linux-permissions-reference-expanded.md)
+- [How to hunt down large files and analyze disk usage using NCDU](../storage-and-filesystems/ncdu-command-reference.md)

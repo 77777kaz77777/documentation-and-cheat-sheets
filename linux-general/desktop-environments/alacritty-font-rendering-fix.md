@@ -1,5 +1,7 @@
 # Alacritty Rendering Troubleshooting Guide (Fedora KDE)
 
+Fix text clipping and leftover text artifacts at the window edges in Alacritty on Fedora KDE.
+
 ## Problem
 
 Visual artifacting, text clipping, and residual text remaining on the window margins in the Alacritty terminal.
@@ -142,6 +144,15 @@ action = "SpawnNewInstance"
 ### Step 3: Restart Terminal
 
 Close all active instances of Alacritty and launch a new instance for the font cache and configuration changes to take full effect.
+
+## Undo
+
+Restore your previous `~/.config/alacritty/alacritty.toml` (or delete it to use Alacritty's defaults), and remove the font if nothing else uses it:
+
+```bash
+rm -r ~/.local/share/fonts/JetBrainsMono
+fc-cache -f
+```
 
 ## Related guides
 

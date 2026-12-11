@@ -545,3 +545,9 @@ date "+%Y-%m-%d %H:%M:%S"
 ```bash
 uptime
 ```
+
+## Related guides
+
+- [Essential Linux Commands Cheat Sheet](linux-commands-cheat-sheet-tables.md)
+- [systemd and journalctl Cheat Sheet](../system-administration/systemd-journalctl-cheat-sheet.md)
+- [A deep dive into managing Linux file permissions, ownership, and ACLs](linux-permissions-reference-expanded.md)

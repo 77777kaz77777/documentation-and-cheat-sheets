@@ -121,3 +121,9 @@ nmcli connection modify [name] [param] [value]
   nmcli connection modify "Wired connection 1" ipv4.method manual
   nmcli connection up "Wired connection 1"
   ```
+
+## Related guides
+
+- [Linux Static IP Configuration Guide](linux-static-ip-configuration.md)
+- [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)
+- [iproute2 (ip, ss) Quick Reference](iproute2-reference-guide.md)

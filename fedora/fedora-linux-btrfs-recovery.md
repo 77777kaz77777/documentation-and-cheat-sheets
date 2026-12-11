@@ -1,5 +1,7 @@
 # CLI methods for rescuing a corrupted Btrfs filesystem on Fedora
 
+Recover a damaged Btrfs root filesystem on Fedora, either from a working terminal or from a Fedora Live USB when the system won't boot.
+
 **Tested on:** Fedora 44 KDE Plasma
 
 ## Scenario 1: You can reach a TTY / Command Line Terminal

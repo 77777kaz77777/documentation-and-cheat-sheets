@@ -10,7 +10,7 @@ If you are using Linux, Flatpak is the officially recommended way to install Pod
 _(If you haven't already enabled Flathub on your system)_
 
 ```bash
-flatpak remote-add --if-not-exists flathub [https://flathub.org/repo/flathub.flatpakrepo](https://flathub.org/repo/flathub.flatpakrepo)
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
 
 **Step 2: Install Podman Desktop**
@@ -61,3 +61,17 @@ Once installed and running, Podman Desktop provides an intuitive interface for c
 ### Extensions
 
 - Podman Desktop is highly extensible. Go to **Settings > Extensions** to add features like Docker Compose support, local Kubernetes integration (Kind/Minikube), or developer tools.
+
+## Undo
+
+```bash
+flatpak uninstall --delete-data io.podman_desktop.PodmanDesktop
+```
+
+This removes Podman Desktop and its settings only; containers and images belong to Podman itself and are not deleted.
+
+## Related guides
+
+- [Essential commands for running daemonless containers with Podman](podman-cheat-sheet.md)
+- [Podman Quadlets Cheat Sheet](podman-quadlets-cheat-sheet.md)
+- [Flatpak Command Reference Guide (Linux Desktop)](../linux-general/package-management/flatpak-command-reference.md)

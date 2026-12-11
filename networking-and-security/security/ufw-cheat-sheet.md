@@ -213,3 +213,9 @@ sudo ufw logging medium
 # Disable logging
 sudo ufw logging off
 ```
+
+## Related guides
+
+- [iptables Cheat Sheet](iptables-cheat-sheet.md)
+- [nftables Cheat Sheet](nftables-cheat-sheet.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](fedora-firewall-cheat-sheet.md)

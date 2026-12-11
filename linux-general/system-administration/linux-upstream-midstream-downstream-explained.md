@@ -64,3 +64,8 @@ To understand upstream, midstream, and downstream, picture software development 
 | **Code Direction** | Flows down to distributors | Receives from upstream, feeds downstream | Final recipient of code                      |
 | **Target User**    | Developers, contributors   | ISVs, hardware vendors, testers          | System Administrators, Enterprise Production |
 | **Risk Level**     | Highest (Bleeding edge)    | Medium (Testing phase)                   | Lowest (Battle-tested)                       |
+
+## Related guides
+
+- [A breakdown of the 2026 Enterprise Linux landscape plus core admin commands](enterprise-linux-ecosystem-and-commands-2026.md)
+- [Fedora Quick Reference](../../fedora/fedora-quick-reference.md)

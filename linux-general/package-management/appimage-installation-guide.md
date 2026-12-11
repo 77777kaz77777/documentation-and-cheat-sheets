@@ -54,3 +54,20 @@ By default, AppImages do not automatically show up in your application menu or d
 
 - **Official AppImage Documentation (Making AppImages Executable):** <https://docs.appimage.org/introduction/quickstart.html#how-to-run-an-appimage>
 - **AppImageLauncher Official Repository:** <https://github.com/TheAssassin/AppImageLauncher>
+
+## Undo
+
+Delete the AppImage, and any launcher you created for it:
+
+```bash
+rm ~/Downloads/application-name.AppImage             # or wherever you keep it
+rm -f ~/.local/share/applications/application-name.desktop
+```
+
+For AppImages you keep long term, a dedicated folder such as `~/AppImages` is safer than `~/Downloads`, which cleanup scripts and download sorters often empty.
+
+## Related guides
+
+- [LibrePods Setup Guide](../desktop-environments/librepods-setup-guide.md)
+- [Flatpak Command Reference Guide (Linux Desktop)](flatpak-command-reference.md)
+- [The Comprehensive Guide to Using `alien`](guide-to-using-alien.md)

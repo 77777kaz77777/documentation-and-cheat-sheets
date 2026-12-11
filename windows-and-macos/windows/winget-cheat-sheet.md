@@ -109,3 +109,9 @@ winget import -i <file.json>
 ```powershell
 winget install --id Mozilla.Firefox -e --silent --accept-package-agreements --accept-source-agreements
 ```
+
+## Related guides
+
+- [Windows CMD and PowerShell Cheat Sheet](windows-cmd-cheat-sheet.md)
+- [PowerShell and Active Directory Reference](windows-powershell-active-directory.md)
+- [Sysinternals Cheat Sheet](windows-sysinternals-cheat-sheet.md)

@@ -24,3 +24,9 @@ export MY_EXPORT="Visible to child"
 bash -c 'echo "Local: $MY_LOCAL \vert{} Export:$MY_EXPORT"'
 # Output: Local:  | Export: Visible to child
 ```
+
+## Related guides
+
+- [Bash Configuration and Environment Automation Guide](bash-configuration-guide.md)
+- [Linux Commands: Shell and Text Processing](linux-commands-shell-and-text-processing.md)
+- [Essential Linux Commands Cheat Sheet](linux-commands-cheat-sheet-tables.md)

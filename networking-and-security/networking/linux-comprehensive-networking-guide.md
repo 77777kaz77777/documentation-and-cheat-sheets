@@ -4,7 +4,7 @@ This document covers the configuration, management, and troubleshooting of netwo
 
 ## 1. NetworkManager (`nmcli` and `nmtui`)
 
-**Standard on:** Fedora, RHEL, AlmaLinux, Rocky Linux, CentOS, openSUSE, and most Desktop Environments (KDE, GNOME).
+**Standard on:** Fedora, RHEL, AlmaLinux, Rocky Linux, CentOS Stream, openSUSE, and most Desktop Environments (KDE, GNOME).
 
 ### Viewing Network Status
 
@@ -266,3 +266,9 @@ mtr 1.1.1.1
 - **systemd-networkd:** FreeDesktop systemd.network manual.
 - **iproute2:** Linux Foundation iproute2 suite documentation.
 - **Debian Interfaces:** Debian Administrator's Handbook.
+
+## Related guides
+
+- [Linux Static IP Configuration Guide](linux-static-ip-configuration.md)
+- [nmcli Cheat Sheet](nmcli-cheat-sheet.md)
+- [iproute2 (ip, ss) Quick Reference](iproute2-reference-guide.md)

@@ -233,3 +233,9 @@ nft add rule ip nat postrouting oifname "eth0" masquerade
 ```bash
 nft add rule ip nat prerouting iifname "eth0" tcp dport 80 dnat to 192.168.1.50:8080
 ```
+
+## Related guides
+
+- [iptables Cheat Sheet](iptables-cheat-sheet.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](fedora-firewall-cheat-sheet.md)
+- [SSH and sshd Hardening Cheat Sheet](ssh-hardening-cheat-sheet.md)

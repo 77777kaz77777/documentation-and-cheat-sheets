@@ -1,5 +1,7 @@
 # Linux Static IP Configuration Guide
 
+Set a static IP address on Linux with NetworkManager, Netplan, systemd-networkd or a temporary `ip` command.
+
 ## Step 0: Identify Network Details
 
 Before making changes, determine your active interface and current routing information.
@@ -22,7 +24,7 @@ _(Look for the line starting with `default via`)_
 
 ## 1. NetworkManager (`nmcli`)
 
-**Best for:** Fedora, RHEL, CentOS, AlmaLinux, and desktop environments like KDE. This is the simplest and most recommended method for standard workstation and laptop setups.
+**Best for:** Fedora, RHEL, Rocky Linux, AlmaLinux, and desktop environments like KDE. This is the simplest and most recommended method for standard workstation and laptop setups.
 
 **Identify Connection Name:**
 
@@ -138,3 +140,26 @@ echo "nameserver 1.1.1.1" | sudo tee /etc/resolv.conf
 
 - **Verify changes:** Run `ip addr` to check the IP, and ping an external address (e.g., `ping 1.1.1.1`) to verify the gateway.
 - **Sources verified via:** ElderNode Linux Static IP Guide, `nmcli` Documentation, Canonical Netplan Reference, systemd.network manual.
+
+## Undo: go back to DHCP
+
+Switch the connection back to DHCP.
+
+**NetworkManager:**
+
+```bash
+sudo nmcli connection modify "<connection-name>" ipv4.method auto ipv4.addresses "" ipv4.gateway "" ipv4.dns ""
+sudo nmcli connection up "<connection-name>"
+```
+
+**Netplan:** set `dhcp4: true` for the interface, remove the `addresses`, `routes` and `nameservers` entries, then run `sudo netplan try`.
+
+**systemd-networkd:** replace the `[Network]` settings with `DHCP=yes` and run `sudo systemctl restart systemd-networkd`.
+
+**iproute2:** nothing to undo; the address disappears at reboot (or run `sudo ip addr del <address>/<prefix> dev <interface>`).
+
+## Related guides
+
+- [nmcli Cheat Sheet](nmcli-cheat-sheet.md)
+- [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)
+- [iproute2 (ip, ss) Quick Reference](iproute2-reference-guide.md)

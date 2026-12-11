@@ -1,5 +1,7 @@
 # Arkenfox Configuration and Updater Guide
 
+Install the arkenfox `user.js` hardening for Firefox, keep your own overrides, and update it safely with `updater.sh`.
+
 ## 1. Script Download and Initialization
 
 Navigate to your Firefox profile directory (standard location on Linux/Fedora):
@@ -11,8 +13,8 @@ cd ~/.mozilla/firefox/*.default-release
 Download the official Arkenfox maintenance scripts securely via HTTPS:
 
 ```bash
-curl -O [https://raw.githubusercontent.com/arkenfox/user.js/master/updater.sh](https://raw.githubusercontent.com/arkenfox/user.js/master/updater.sh)
-curl -O [https://raw.githubusercontent.com/arkenfox/user.js/master/prefsCleaner.sh](https://raw.githubusercontent.com/arkenfox/user.js/master/prefsCleaner.sh)
+curl -O https://raw.githubusercontent.com/arkenfox/user.js/master/updater.sh
+curl -O https://raw.githubusercontent.com/arkenfox/user.js/master/prefsCleaner.sh
 ```
 
 Make the scripts executable:
@@ -77,3 +79,18 @@ The official `updater.sh` script includes strict system safeguards:
 - **Secure File Retrieval:** Downloads are strictly fetched over HTTPS directly from the official Arkenfox GitHub repository (`raw.githubusercontent.com`).
 - **Safe Staging:** Incoming updates are downloaded into temporary files (`mktemp`) to ensure complete retrieval before altering active configurations.
 - **Non-Destructive Backups:** The script automatically copies the active `user.js` into a `userjs_backups` directory before overwriting it, allowing immediate rollbacks.
+
+## Undo
+
+arkenfox only changes your Firefox profile. To go back to stock Firefox settings:
+
+1. Close Firefox.
+2. In the profile directory, delete `user.js` (and `user-overrides.js` if you made one).
+3. Run `./prefsCleaner.sh` to reset the preferences that `user.js` had set, then delete `updater.sh` and `prefsCleaner.sh`.
+
+For a completely clean start, create a new profile at `about:profiles` instead.
+
+## Related guides
+
+- [Security Auditing Cheat Sheet](../../networking-and-security/security/security-auditing-cheat-sheet.md)
+- [AdGuard Home Management & DNS Filtering Cheat Sheet](../../networking-and-security/networking/adguard-home-management-cheat-sheet.md)

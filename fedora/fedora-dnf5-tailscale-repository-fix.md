@@ -47,6 +47,22 @@ sudo dnf install --refresh -y tailscale
 
 ---
 
+## Undo
+
+Remove Tailscale and its repository:
+
+```bash
+sudo tailscale down
+sudo dnf remove tailscale
+sudo rm /etc/yum.repos.d/tailscale.repo
+```
+
+## Related guides
+
+- [Tailscale Mesh Networking Cheat Sheet](../networking-and-security/networking/tailscale-mesh-cli-cheat-sheet.md)
+- [DNF Command Reference](dnf-command-reference.md)
+- [DNF Package Manager Speed Optimization & Configuration Guide](dnf-optimization-and-configuration-guide.md)
+
 ## Sources & References
 
 - **Fedora Project Documentation — DNF5 Changes:** Official documentation detailing command updates and plugin changes in DNF5.

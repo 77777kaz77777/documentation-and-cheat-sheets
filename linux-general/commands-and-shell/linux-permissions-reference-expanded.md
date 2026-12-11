@@ -1,5 +1,7 @@
 # A deep dive into managing Linux file permissions, ownership, and ACLs
 
+Reference for Linux permissions: octal and symbolic modes, special bits, ownership, ACLs, immutable attributes and SELinux contexts.
+
 ## 1. Numeric (Octal) Permission Breakdown
 
 Permissions are represented by a 3-digit (or 4-digit) octal number. Each digit is the sum of the permissions for **Owner (u)**, **Group (g)**, and **Others (o)**.
@@ -231,3 +233,9 @@ restorecon -v <file_or_directory>
 ```bash
 chcon -t <context_type> <file>
 ```
+
+## Related guides
+
+- [Linux Commands: Files and Directories](linux-commands-files-and-directories.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/fedora-selinux-management-cheat-sheet.md)
+- [How to make a Bash script executable and run it from anywhere on the system](make-bash-script-executable.md)

@@ -29,3 +29,8 @@ Quick reference for the opkg package manager, commonly used on OpenWrt and embed
 - `opkg print-architecture` : Lists the package architectures that are installable on the current system.
 - `--force-depends` : A flag used alongside installation commands to ignore dependency errors and force an installation (useful when missing dependencies are handled externally).
 - `-d <dest_name>` / `--dest <dest_name>` : Specifies a different root directory for package installation, removal, or upgrading (requires the destination name to be defined in the opkg configuration file).
+
+## Related guides
+
+- [OpenWrt UCI (Unified Configuration Interface) Cheat Sheet](openwrt-uci-command-cheat-sheet.md)
+- [AdGuard Home Management & DNS Filtering Cheat Sheet](adguard-home-management-cheat-sheet.md)

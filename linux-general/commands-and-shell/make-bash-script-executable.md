@@ -53,3 +53,9 @@ Run your new custom command:
 ```bash
 update
 ```
+
+## Related guides
+
+- [Bash Configuration and Environment Automation Guide](bash-configuration-guide.md)
+- [Essential Linux Commands Cheat Sheet](linux-commands-cheat-sheet-tables.md)
+- [Linux Commands: Shell and Text Processing](linux-commands-shell-and-text-processing.md)

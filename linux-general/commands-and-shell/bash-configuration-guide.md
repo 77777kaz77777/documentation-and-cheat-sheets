@@ -118,3 +118,9 @@ While specific script implementations vary, a typical `setup-bashrc.sh` script a
 
 4. **Idempotent Execution:**
    A robust setup script is written idempotently. This means you can run the script multiple times safely without duplicating lines in your `.bashrc` or breaking existing configurations.
+
+## Related guides
+
+- [Environment Variables with export](linux-export-command-guide.md)
+- [How to make a Bash script executable and run it from anywhere on the system](make-bash-script-executable.md)
+- [Linux Commands: Shell and Text Processing](linux-commands-shell-and-text-processing.md)
