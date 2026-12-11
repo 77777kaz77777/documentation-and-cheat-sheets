@@ -270,8 +270,8 @@ docker system prune -a --volumes
 
 ## Sources & Official Documentation
 
-* **Docker CLI Reference:** [https://docs.docker.com/reference/cli/docker/](https://docs.docker.com/reference/cli/docker/)
-* **Docker Container CLI Documentation:** [https://docs.docker.com/reference/cli/docker/container/](https://docs.docker.com/reference/cli/docker/container/)
-* **Docker Compose CLI Documentation:** [https://docs.docker.com/reference/cli/docker/compose/](https://docs.docker.com/reference/cli/docker/compose/)
-* **Docker Volume CLI Documentation:** [https://docs.docker.com/reference/cli/docker/volume/](https://docs.docker.com/reference/cli/docker/volume/)
-* **Docker Network CLI Documentation:** [https://docs.docker.com/reference/cli/docker/network/](https://docs.docker.com/reference/cli/docker/network/)
+- **Docker CLI Reference:** [https://docs.docker.com/reference/cli/docker/](https://docs.docker.com/reference/cli/docker/)
+- **Docker Container CLI Documentation:** [https://docs.docker.com/reference/cli/docker/container/](https://docs.docker.com/reference/cli/docker/container/)
+- **Docker Compose CLI Documentation:** [https://docs.docker.com/reference/cli/docker/compose/](https://docs.docker.com/reference/cli/docker/compose/)
+- **Docker Volume CLI Documentation:** [https://docs.docker.com/reference/cli/docker/volume/](https://docs.docker.com/reference/cli/docker/volume/)
+- **Docker Network CLI Documentation:** [https://docs.docker.com/reference/cli/docker/network/](https://docs.docker.com/reference/cli/docker/network/)

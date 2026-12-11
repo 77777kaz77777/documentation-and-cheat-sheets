@@ -30,9 +30,9 @@ For Homebrew commands that work on both macOS and Linux, see the [Homebrew Comma
 
 ## Related guides
 
-- [macOS Homebrew Cheat Sheet](macos-homebrew-cheat-sheet.md)
-- [macOS Networking Cheat Sheet](macos-networking-cheat-sheet.md)
-- [macOS Security Cheat Sheet](macos-security-cheat-sheet.md)
+* [macOS Homebrew Cheat Sheet](macos-homebrew-cheat-sheet.md)
+* [macOS Networking Cheat Sheet](macos-networking-cheat-sheet.md)
+* [macOS Security Cheat Sheet](macos-security-cheat-sheet.md)
 
 ## Sources & Official Documentation
 

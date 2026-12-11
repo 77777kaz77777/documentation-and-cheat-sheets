@@ -366,6 +366,6 @@ On Fedora, `firewalld` manages nftables; start it again with `sudo systemctl ena
 
 ## Related guides
 
-- [nftables Cheat Sheet](../security/nftables-cheat-sheet.md)
-- [OpenWrt UCI (Unified Configuration Interface) Cheat Sheet](openwrt-uci-command-cheat-sheet.md)
-- [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)
+* [nftables Cheat Sheet](../security/nftables-cheat-sheet.md)
+* [OpenWrt UCI (Unified Configuration Interface) Cheat Sheet](openwrt-uci-command-cheat-sheet.md)
+* [Linux Comprehensive Networking Tools Guide](linux-comprehensive-networking-guide.md)
