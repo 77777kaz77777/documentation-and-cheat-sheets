@@ -7,7 +7,7 @@ Commands and scripts for backing up system configurations and dotfiles with Git.
 **Clone the maintenance repository via SSH:**
 
 ```bash
-git clone git@github.com:77777kaz77777/linux-maintenance-and-dotfiles.git
+git clone git@github.com:77777kaz77777/linux-environment-automation.git
 ```
 
 **Fetch and merge the latest dotfile changes from the remote repository:**
