@@ -1,0 +1,34 @@
+---
+name: Lint Workflows
+
+# Checks .github/workflows/*.yml with actionlint (syntax, expressions,
+# shellcheck on run: blocks) so a broken workflow fails here, not on main.
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/**', '.github/actionlint.yaml']
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/**', '.github/actionlint.yaml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  actionlint:
+    name: Workflows (actionlint)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Run actionlint
+        run: |
+          bash <(curl -fsSL https://raw.githubusercontent.com/rhysd/actionlint/main/scripts/download-actionlint.bash)
+          ./actionlint -color
