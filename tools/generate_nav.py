@@ -33,7 +33,6 @@ SITE_TAGLINE = (
 EXCLUDE_DIRS = {
     ".git",
     ".github",
-    ".obsidian",
     "site",
     "stylesheets",
     "assets",

@@ -22,7 +22,6 @@ exclude_docs: |
   *.txt
   .github/
   .gitignore
-  .obsidian/
 
 theme:
   name: material
