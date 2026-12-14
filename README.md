@@ -100,6 +100,7 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="linux-general/desktop-environments/librepods-setup-guide.md"><code>librepods-setup-guide.md</code></a> | LibrePods Setup Guide |
 | <a href="linux-general/desktop-environments/sublime-text-linux-shortcuts.md"><code>sublime-text-linux-shortcuts.md</code></a> | Must-know keyboard shortcuts for Sublime Text on Linux |
 | <a href="linux-general/desktop-environments/ubuntu-dock-show-apps-button.md"><code>ubuntu-dock-show-apps-button.md</code></a> | Move the Ubuntu Dock "Show Applications" Button |
+| <a href="linux-general/desktop-environments/zed-editor-cheat-sheet.md"><code>zed-editor-cheat-sheet.md</code></a> | Zed Editor Keyboard Shortcuts Cheat Sheet |
 
 
 ### 📁 linux-general/hardware-and-firmware (Firmware Updates & Hardware Quirks)
