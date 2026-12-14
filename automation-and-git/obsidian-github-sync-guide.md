@@ -13,7 +13,7 @@ Sync an Obsidian vault to a private GitHub repo with the Obsidian Git plugin, an
 Replace these placeholders throughout:
 
 | Placeholder | Example |
-|---|---|
+| --- | --- |
 | `<owner>` | your GitHub username |
 | `<notes-repo>` | `obsidian-notes` (private) |
 | `<docs-repo>` | an existing documentation repo |
@@ -24,7 +24,7 @@ Replace these placeholders throughout:
 ## 1. Pick the install type: stay on the Flatpak
 
 | Build | Sandbox | Updates | Git plugin |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Flatpak (Flathub)**: verified by Obsidian, community maintained | Partial (has home access) | `flatpak update` / GNOME Software / COSMIC Store | Works: bundles `git`, `ssh` and `gh`, and has the `ssh-auth` socket. **No `libsecret` credential helper** |
 | AppImage: the only Linux build the Git plugin docs list as supported | None; Obsidian's install docs run it with `--no-sandbox` | Manual | Uses host git and libsecret |
 | Snap | `--classic` (no real sandbox), install needs `--dangerous` | Manual | Not supported by the plugin |
@@ -46,7 +46,7 @@ You should see `ssh-auth`, a git version and `/run/flatpak/ssh-auth`.
 ## 2. Choose how to sign in: deploy keys
 
 | Method | Scope | Where the secret lives (Flatpak) |
-|---|---|---|
+| --- | --- | --- |
 | **Deploy key (SSH)** | **One repo**, read-only or read-write | Encrypted key file + ssh-agent |
 | Fine-grained token (HTTPS) | Selected repos, expires | Plain text (`credential.helper store`) |
 | Account SSH key | **Every repo** you can access | Key file + ssh-agent |
