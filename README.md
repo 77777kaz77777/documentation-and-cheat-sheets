@@ -35,6 +35,7 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="automation-and-git/git-command-line-guide.md"><code>git-command-line-guide.md</code></a> | Git Command-Line Reference Guide |
 | <a href="automation-and-git/git-dotfiles-maintenance-cheat-sheet.md"><code>git-dotfiles-maintenance-cheat-sheet.md</code></a> | Back Up Dotfiles with Git |
 | <a href="automation-and-git/github-terminal-setup-guide.md"><code>github-terminal-setup-guide.md</code></a> | GitHub Terminal Setup Guide |
+| <a href="automation-and-git/obsidian-github-sync-guide.md"><code>obsidian-github-sync-guide.md</code></a> | Obsidian + GitHub Sync Guide (Flatpak, Deploy Keys) |
 
 
 ### 📁 containers (Docker, Podman, and LXC Guides)
