@@ -1,4 +1,6 @@
-# Fixes for multi-monitor display glitches in KDE Plasma 6
+# KDE Plasma 6 Multi-Monitor Troubleshooting
+
+Find out why KDE Plasma 6 doesn't detect an external monitor, and fix it.
 
 **Issue:** An external monitor connected via USB-C/Dock or DisplayPort is not detected in KDE System Settings (`kscreen`), even though the monitor is powered on and connected.
 

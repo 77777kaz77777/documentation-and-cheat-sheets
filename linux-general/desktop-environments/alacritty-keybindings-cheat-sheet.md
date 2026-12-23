@@ -1,6 +1,6 @@
 # Alacritty Keybindings Cheat Sheet
 
-This document is a comprehensive Alacritty keybinding cheatsheet that outlines standard terminal shortcuts.
+Custom and default keyboard shortcuts for the Alacritty terminal.
 
 ## Custom Keybindings (Your Override Configuration)
 

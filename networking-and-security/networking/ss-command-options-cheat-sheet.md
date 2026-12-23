@@ -1,6 +1,6 @@
-# How to inspect network sockets and connections using the ss command
+# ss Cheat Sheet
 
-The `ss` command is a utility used to investigate socket connections on Linux systems.
+Inspect network sockets and connections on Linux with `ss`.
 
 ---
 

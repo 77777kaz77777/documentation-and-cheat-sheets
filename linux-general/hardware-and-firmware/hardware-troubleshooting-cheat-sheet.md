@@ -1,4 +1,4 @@
-# Linux Hardware Troubleshooting Cheat Sheet
+# Hardware Troubleshooting Cheat Sheet
 
 Quick-reference guide for identifying hardware, reading error logs, and testing components on Linux.
 

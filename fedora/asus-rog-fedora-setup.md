@@ -1,6 +1,6 @@
-# ASUS ROG Zephyrus G15 Setup Guide for Fedora KDE
+# ASUS ROG Zephyrus G15 Setup on Fedora KDE
 
-This document outlines the complete procedure for configuring and optimizing ASUS ROG hardware running Fedora 44 KDE, specifically targeting the AMD Ryzen 9 6900HS and NVIDIA RTX 3070 Ti architecture.
+Set up an ASUS ROG Zephyrus G15 (Ryzen 9 6900HS, RTX 3070 Ti) on Fedora 44 KDE.
 
 **Tested on:** Fedora 44 KDE Plasma
 

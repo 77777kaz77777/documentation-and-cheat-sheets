@@ -1,6 +1,6 @@
-# Comprehensive Post-Wi-Fi Hardware Replacement Diagnostic Guide
+# Check a Replacement Wi-Fi Card
 
-Checklist for verifying a newly installed Wi-Fi card on Linux, from PCIe detection and firmware to NetworkManager, DNS, power management and Bluetooth.
+Checklist for a newly installed Wi-Fi card on Linux: detection, firmware, NetworkManager, DNS, power and Bluetooth.
 
 ## 1. Hardware Detection & Bus Audit
 

@@ -1,4 +1,4 @@
-# Everyday package management commands for Debian and Ubuntu using APT
+# APT Command Reference
 
 Everyday APT commands for installing, searching, upgrading and managing repositories on Debian and Ubuntu.
 

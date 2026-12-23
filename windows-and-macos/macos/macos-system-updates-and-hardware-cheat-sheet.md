@@ -1,6 +1,6 @@
-# macOS System, Updates and Hardware Cheat Sheet
+# macOS Updates and Hardware Cheat Sheet
 
-Quick-reference guide for macOS updates, hardware information, battery health, power and sleep, disks and APFS, disk images, and Time Machine on Apple Silicon.
+macOS updates, hardware info, battery, power, disks and Time Machine on Apple Silicon.
 
 ---
 

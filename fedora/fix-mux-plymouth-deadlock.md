@@ -1,4 +1,6 @@
-# How to fix boot deadlocks caused by MUX switches and Plymouth
+# Fix Boot Hangs After a GPU MUX Switch
+
+Get past a boot that hangs at the splash or a black screen after switching the GPU MUX.
 
 **Symptoms:** after switching the GPU MUX (e.g. to dedicated/dGPU-only mode), the laptop hangs at the boot splash or a black screen and never shows the LUKS passphrase prompt. The graphical splash (Plymouth) can't drive the display in that mode, so boot waits forever.
 

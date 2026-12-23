@@ -1,6 +1,6 @@
-# Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE
+# Btrfs Snapshots in the GRUB Menu (grub-btrfs)
 
-Advanced fixes and config steps for GRUB and Btrfs integration on Fedora KDE.
+Boot into Btrfs snapshots from the GRUB menu on Fedora KDE, using grub-btrfs.
 
 **Tested on:** Fedora 44 KDE Plasma
 

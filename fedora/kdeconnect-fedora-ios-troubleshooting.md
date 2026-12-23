@@ -1,4 +1,6 @@
-# Troubleshooting KDE Connect: Fedora KDE to iOS
+# KDE Connect: Fix iPhone Pairing on Fedora
+
+Fix KDE Connect when it can't find or pair with an iPhone on Fedora KDE.
 
 **Issue:** KDE Connect fails to pair or discover devices (specifically iPhones) on Fedora KDE Plasma, even after adding firewall rules to the `home` zone.
 

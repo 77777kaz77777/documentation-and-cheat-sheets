@@ -1,4 +1,4 @@
-# Steps to automate Btrfs snapshots and backups using Btrbk
+# Btrbk Cheat Sheet
 
 Commands for running, dry-running and monitoring Btrbk, which automates Btrfs snapshots and backups.
 

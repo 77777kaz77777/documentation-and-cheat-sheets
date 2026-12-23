@@ -1,6 +1,6 @@
 # Windows CMD and PowerShell Cheat Sheet
 
-A quick-reference cheat sheet for Windows Command Prompt (CMD) and PowerShell, covering file navigation, system management, and package provisioning.
+Windows CMD and PowerShell commands for files, system management and installing packages.
 
 ## File and System Navigation
 

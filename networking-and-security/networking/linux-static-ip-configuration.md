@@ -1,4 +1,4 @@
-# Linux Static IP Configuration Guide
+# Set a Static IP on Linux
 
 Set a static IP address on Linux with NetworkManager, Netplan, systemd-networkd or a temporary `ip` command.
 

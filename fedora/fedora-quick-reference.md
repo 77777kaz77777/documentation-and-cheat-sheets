@@ -1,6 +1,6 @@
 # Fedora Quick Reference
 
-CLI reference for Fedora Linux system administration. Provides direct syntax for DNF package management, systemd service control, journalctl diagnostics, firewalld rules, SELinux enforcement, and network operations.
+Everyday Fedora admin commands: DNF, systemd, journalctl, firewalld, SELinux and networking.
 
 **Tested on:** Fedora 44 KDE Plasma
 

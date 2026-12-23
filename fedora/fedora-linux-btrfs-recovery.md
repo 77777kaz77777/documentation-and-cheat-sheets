@@ -1,4 +1,4 @@
-# CLI methods for rescuing a corrupted Btrfs filesystem on Fedora
+# Recover a Damaged Btrfs Filesystem on Fedora
 
 Recover a damaged Btrfs root filesystem on Fedora, either from a working terminal or from a Fedora Live USB when the system won't boot.
 

@@ -1,6 +1,6 @@
-# Disable the Integrated AMD GPU on Fedora (GRUB Blacklist)
+# Disable the Integrated AMD GPU on Fedora
 
-Instructions for disabling the integrated AMD GPU on Fedora by blacklisting the amdgpu module in the GRUB bootloader, ensuring the system relies exclusively on the dedicated NVIDIA GPU. It also includes troubleshooting steps using grubby and dracut to resolve issues where Boot Loader Specification (BLS) files retain outdated kernel parameters.
+Disable the integrated AMD GPU on Fedora so the laptop uses only the NVIDIA GPU, by blacklisting `amdgpu` in GRUB. It also includes troubleshooting steps using grubby and dracut to resolve issues where Boot Loader Specification (BLS) files retain outdated kernel parameters.
 
 ## Before you start
 

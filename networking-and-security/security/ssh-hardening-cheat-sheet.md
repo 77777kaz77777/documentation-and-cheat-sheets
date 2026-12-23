@@ -1,4 +1,4 @@
-# SSH and sshd Hardening Cheat Sheet
+# SSH Hardening Cheat Sheet
 
 Quick-reference guide for SSH keys, client configuration, and locking down the OpenSSH server.
 

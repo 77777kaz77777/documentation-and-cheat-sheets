@@ -1,4 +1,4 @@
-# Essential Linux Commands Cheat Sheet
+# Linux Commands Cheat Sheet
 
 Essential Linux commands, administration tools and text editor shortcuts. The full list is split into five pages so each one is quick to scan and search.
 

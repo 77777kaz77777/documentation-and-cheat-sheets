@@ -1,6 +1,6 @@
 # grubby Command Reference
 
-Provides a quick-reference guide for using the grubby utility to view, switch, and modify Linux kernel boot parameters and default entries directly from the command line.
+View and change kernel boot parameters and the default boot entry with grubby.
 
 ## Viewing Kernel Information
 

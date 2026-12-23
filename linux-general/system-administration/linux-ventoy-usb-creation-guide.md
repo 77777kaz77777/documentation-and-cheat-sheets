@@ -1,6 +1,6 @@
-# How to format and create a multi-boot Ventoy USB drive on Linux
+# Create a Ventoy Multi-Boot USB
 
-This guide provides step-by-step instructions to create a Ventoy USB drive on Fedora Linux using either the graphical WebGUI or the command-line interface.
+Create a Ventoy USB drive on Fedora with the WebGUI or the command line.
 
 > ⚠️ **Warning:** Installing Ventoy will completely format the USB drive and wipe all existing data on it. Back up any important files before proceeding.
 

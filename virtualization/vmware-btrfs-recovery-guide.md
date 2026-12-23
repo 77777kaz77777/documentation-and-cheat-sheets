@@ -1,4 +1,4 @@
-# VMware VM Recovery Guide (Btrfs Snapshots)
+# Recover a VMware VM from Btrfs Snapshots
 
 Recover a VMware VM whose snapshot disk is corrupted by restoring its files from a Btrfs snapshot.
 

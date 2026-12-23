@@ -1,4 +1,4 @@
-# Arkenfox Configuration and Updater Guide
+# arkenfox Configuration Guide
 
 Install the arkenfox `user.js` hardening for Firefox, keep your own overrides, and update it safely with `updater.sh`.
 

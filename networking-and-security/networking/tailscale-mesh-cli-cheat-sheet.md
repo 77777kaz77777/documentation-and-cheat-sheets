@@ -1,4 +1,4 @@
-# Tailscale Mesh Networking Cheat Sheet
+# Tailscale Cheat Sheet
 
 Terminal commands for setting up and managing Tailscale mesh networks.
 

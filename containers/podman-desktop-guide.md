@@ -1,4 +1,6 @@
-# How to install and set up the Podman Desktop GUI
+# Podman Desktop Setup
+
+Install Podman Desktop with Flatpak and set it up.
 
 Podman Desktop is a graphical user interface (GUI) that allows developers to easily manage containers, images, and pods without needing to memorize command-line operations.
 

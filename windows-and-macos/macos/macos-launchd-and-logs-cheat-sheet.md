@@ -1,4 +1,4 @@
-# macOS launchd, Processes and Logs Cheat Sheet
+# macOS launchd and Logs Cheat Sheet
 
 Quick-reference guide for launchd services and LaunchAgents, processes, the unified log, and crash reports on macOS.
 

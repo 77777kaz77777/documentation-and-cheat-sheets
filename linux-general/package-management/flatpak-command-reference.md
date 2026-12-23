@@ -1,4 +1,4 @@
-# Flatpak Command Reference Guide (Linux Desktop)
+# Flatpak Command Reference
 
 Commands to install, update, and manage sandboxed Flatpak apps.
 

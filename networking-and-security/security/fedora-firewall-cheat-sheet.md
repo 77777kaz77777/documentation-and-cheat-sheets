@@ -1,4 +1,6 @@
-# Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)
+# firewalld Cheat Sheet
+
+firewalld zones, services, ports and rules on Fedora, RHEL, Rocky and AlmaLinux.
 
 Fedora and other RHEL-based distributions use **firewalld** as the default dynamic firewall manager. It uses the concept of "Zones" to define trust levels for network connections and interfaces.
 

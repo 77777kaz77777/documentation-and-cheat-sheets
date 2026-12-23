@@ -1,4 +1,4 @@
-# Virt-Manager Troubleshooting: "No active connection" (Fedora Focus)
+# Fix virt-manager "No active connection"
 
 Fixes and tweaks for running Virt-Manager smoothly on Fedora.
 

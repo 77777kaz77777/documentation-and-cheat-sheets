@@ -1,4 +1,6 @@
-# RAID Cheatsheet for Beginners
+# RAID Cheat Sheet
+
+RAID levels compared, with the core concepts explained for beginners.
 
 RAID (Redundant Array of Independent Disks) is a way of combining multiple physical hard drives or SSDs into a single logical storage drive. To your operating system, three or four separate drives appear as one large volume.
 

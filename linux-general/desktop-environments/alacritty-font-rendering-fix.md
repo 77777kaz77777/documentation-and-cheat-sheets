@@ -1,4 +1,4 @@
-# Alacritty Rendering Troubleshooting Guide (Fedora KDE)
+# Fix Alacritty Rendering on Fedora KDE
 
 Fix text clipping and leftover text artifacts at the window edges in Alacritty on Fedora KDE.
 

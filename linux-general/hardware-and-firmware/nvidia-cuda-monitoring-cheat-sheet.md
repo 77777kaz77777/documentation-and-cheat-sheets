@@ -1,6 +1,6 @@
-# NVIDIA GPU and CUDA Monitoring Cheat Sheet
+# NVIDIA GPU and CUDA Monitoring
 
-NVIDIA GPU and CUDA Monitoring Cheat Sheet.
+Monitor NVIDIA GPU usage, memory, temperature and CUDA from the terminal.
 
 ## Hardware Monitoring Tools
 

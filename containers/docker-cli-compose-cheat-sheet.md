@@ -1,6 +1,6 @@
-# Docker and Docker Compose Command-Line Reference Guide
+# Docker and Compose Cheat Sheet
 
-Essential modern commands for managing containers, images, volumes, networks, and multi-container applications using the structured Docker CLI syntax and Compose V2 plugin.
+Docker CLI and Compose V2 commands for containers, images, volumes, networks and multi-container apps.
 
 ---
 

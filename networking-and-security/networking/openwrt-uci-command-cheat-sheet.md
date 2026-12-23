@@ -1,4 +1,4 @@
-# OpenWrt UCI (Unified Configuration Interface) Cheat Sheet
+# OpenWrt UCI Cheat Sheet
 
 How to configure OpenWrt router settings straight from the terminal using UCI.
 

@@ -1,6 +1,6 @@
 # GitHub Terminal Setup Guide
 
-Step-by-step guide to setting up Git and the GitHub CLI in a terminal, connecting your GitHub account, and creating new repositories or adding existing ones.
+Set up Git and the GitHub CLI in a terminal, connect your account, and create or add repositories.
 
 Follow the steps in order on a new computer. Steps 1–3 are done once per computer; steps 4–7 are what you do for each repository.
 

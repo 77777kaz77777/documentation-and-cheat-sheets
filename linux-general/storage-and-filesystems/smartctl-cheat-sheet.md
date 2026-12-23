@@ -1,4 +1,6 @@
-# `smartctl` Comprehensive Cheat Sheet
+# smartctl Cheat Sheet
+
+Check drive health and run self-tests with `smartctl`.
 
 `smartctl` is a command-line tool for controlling and monitoring storage systems using the Self-Monitoring, Analysis, and Reporting Technology (S.M.A.R.T.) system built into most modern ATA, Serial ATA, SCSI, and NVMe hard drives.
 

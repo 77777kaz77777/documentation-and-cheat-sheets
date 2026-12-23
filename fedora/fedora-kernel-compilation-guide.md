@@ -1,6 +1,6 @@
 # Compile and Install a Custom Kernel on Fedora
 
-This guide provides step-by-step instructions for manually configuring, compiling, and installing a custom or vanilla Linux kernel on Fedora systems.
+Configure, compile and install a custom or vanilla Linux kernel on Fedora.
 
 **Tested on:** Fedora 44 KDE Plasma
 

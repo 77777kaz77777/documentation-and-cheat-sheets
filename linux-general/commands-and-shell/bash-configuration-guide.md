@@ -1,6 +1,6 @@
-# Bash Configuration and Environment Automation Guide
+# Bash Configuration Guide
 
-This document breaks down a custom `.bashrc` configuration file and explains how automation scripts, such as `setup-bashrc.sh`, streamline the management of your Linux environment.
+A section-by-section look at a custom `.bashrc`, and how `setup-bashrc.sh` installs it.
 
 ## Part 1: Detailed Breakdown of `.bashrc`
 

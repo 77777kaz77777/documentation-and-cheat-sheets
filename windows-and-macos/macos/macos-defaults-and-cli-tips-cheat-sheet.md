@@ -1,6 +1,6 @@
-# macOS defaults, Finder and CLI Tips Cheat Sheet
+# macOS Defaults and CLI Tips
 
-Quick-reference guide for changing hidden settings with `defaults`, tweaking Finder and the Dock, and everyday Terminal tools for the clipboard, screenshots, audio, images, and Spotlight on macOS.
+Change hidden macOS settings with `defaults`, tweak Finder and the Dock, and use everyday Terminal tools.
 
 ---
 
