@@ -53,7 +53,7 @@ FOLDER_DESCS = {
     "security": "Firewalls, SELinux, antivirus and security tools.",
     "containers": "Docker, Podman and LXC commands and setup.",
     "fedora": "Fedora-specific setup, tuning and fixes. Tested on Fedora 44 KDE Plasma.",
-    "linux-general": "Commands, administration, packages, storage, hardware and desktops for any distro.",
+    "linux-general": "Distro-agnostic Linux reference.",
     "desktop-environments": "KDE Plasma, terminals and desktop tools.",
     "hardware-and-firmware": "Firmware updates and hardware quirks.",
     "package-management": "Package managers and app formats.",
@@ -64,19 +64,6 @@ FOLDER_DESCS = {
     "macos": "macOS command-line references for Apple Silicon.",
     "windows": "Windows CMD, PowerShell, Sysinternals and WinGet.",
 }
-
-# Categories whose subfolders are shown directly on the home page.
-EXPAND_ON_HOME = {"linux-general"}
-
-# "Start here" list on the home page, in this order.
-START_HERE = [
-    "linux-general/commands-and-shell/linux-commands-cheat-sheet-tables.md",
-    "fedora/fedora-quick-reference.md",
-    "linux-general/system-administration/systemd-journalctl-cheat-sheet.md",
-    "automation-and-git/git-command-line-guide.md",
-    "containers/podman-cheat-sheet.md",
-    "networking-and-security/security/ssh-hardening-cheat-sheet.md",
-]
 
 ACRONYMS = {
     "cli": "CLI",
@@ -398,30 +385,14 @@ def _write_generated(path: Path, body: str) -> None:
     path.write_text(body, encoding="utf-8")
 
 
-def _folder_cards(folders: list[Path]) -> str:
-    return "\n\n".join(
-        _card(format_label(d.name), FOLDER_DESCS.get(d.name, ""), count_guides(d), f"{d.as_posix()}/index.md")
-        for d in folders
-    )
-
-
 def write_home_page() -> None:
     folders = [d for d in sub_dirs(ROOT_DIR) if count_guides(d)]
     total = sum(count_guides(d) for d in folders)
-    cards = _folder_cards([d for d in folders if d.name not in EXPAND_ON_HOME])
 
-    # Large categories get their own section, so their subfolders are one click away
-    expanded = ""
-    for d in folders:
-        if d.name in EXPAND_ON_HOME:
-            subs = [s for s in sub_dirs(d) if count_guides(s)]
-            expanded += (
-                f"## {format_label(d.name)}\n\n{FOLDER_DESCS.get(d.name, '')} "
-                f"[See all {count_guides(d)} guides]({d.name}/index.md).\n\n"
-                f'<div class="kz-cards" markdown>\n\n{_folder_cards(subs)}\n\n</div>\n\n'
-            )
-
-    start = "\n".join(_list_item(guide_title(Path(g)), page_summary(Path(g)), g) for g in START_HERE)
+    cards = [
+        _card(format_label(d.name), FOLDER_DESCS.get(d.name, ""), count_guides(d), f"{d.name}/index.md")
+        for d in folders
+    ]
 
     body = f"""---
 title: Home
@@ -448,23 +419,13 @@ hide:
 
 </div>
 
-## Start here
-
-<div class="kz-list" markdown>
-
-{start}
-
-</div>
-
 ## Browse by topic
 
 <div class="kz-cards" markdown>
 
-{cards}
+{(chr(10) * 2).join(cards)}
 
 </div>
-
-{expanded.rstrip()}
 """
     _write_generated(ROOT_DIR / "index.md", body)
 
