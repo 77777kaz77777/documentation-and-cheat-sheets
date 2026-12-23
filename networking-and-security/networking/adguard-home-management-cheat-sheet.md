@@ -1,4 +1,4 @@
-# AdGuard Home Management & DNS Filtering Cheat Sheet
+# AdGuard Home Cheat Sheet
 
 Commands and config paths for managing AdGuard Home DNS rules and filters.
 

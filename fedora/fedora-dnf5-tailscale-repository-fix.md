@@ -1,4 +1,6 @@
-# Fixes and syntax for setting up Tailscale repositories with DNF5 on Fedora
+# Add the Tailscale Repository with DNF5
+
+Add the Tailscale repository on Fedora 41 and newer, where DNF5 replaced `--add-repo` with `addrepo`.
 
 If you are running Fedora 41 or newer, repository management syntax has changed due to the migration to **DNF5**. Specifically, `--add-repo` was replaced with the `addrepo` positional verb.
 

@@ -1,4 +1,6 @@
-# Troubleshooting: dracut-install Failed to find module 'nvidia'
+# Fix dracut "Failed to find module 'nvidia'"
+
+Fix the dracut error that appears when the NVIDIA module isn't built for the kernel being installed.
 
 This error occurs during a kernel update or initramfs rebuild because `dracut` is explicitly instructed to include the `nvidia` kernel module in the initramfs, but that module isn't compiled or installed for the target kernel (e.g., `7.2.10-200.fc44.x86_64`).
 

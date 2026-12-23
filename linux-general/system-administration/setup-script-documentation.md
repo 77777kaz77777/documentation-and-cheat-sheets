@@ -1,4 +1,6 @@
-# `setup.sh` - Workstation Setup Script Documentation
+# setup.sh Workstation Script
+
+What the `setup.sh` workstation script does and how to run it.
 
 The `setup.sh` script in [linux-environment-automation](https://github.com/77777kaz77777/linux-environment-automation/blob/main/provisioning/setup.sh) bootstraps a Linux workstation: it installs a toolstack, adds software repositories, removes unused apps, installs helper scripts, and sets up the shell and terminal. An interactive menu lets you choose exactly which steps run, and the script is safe to run more than once.
 

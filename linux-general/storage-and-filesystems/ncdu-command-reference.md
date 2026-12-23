@@ -1,4 +1,4 @@
-# How to hunt down large files and analyze disk usage using NCDU
+# ncdu Command Reference
 
 Find what is filling a disk with ncdu, including scan options, exports and the interactive keys.
 

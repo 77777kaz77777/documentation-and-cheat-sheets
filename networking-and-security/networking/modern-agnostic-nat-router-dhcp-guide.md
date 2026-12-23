@@ -1,4 +1,6 @@
-# Modern Distro-Agnostic NAT Router & DHCP Server
+# NAT Router and DHCP Server on Any Distro
+
+Turn any Linux machine, VM or container into a NAT router with DHCP and DNS.
 
 This guide and automation script turns any Linux system (Virtual Machine, LXC/LXD Container, or Bare-Metal Server) into a lightweight, high-performance **NAT Router, DHCP Server, and Caching DNS Forwarder**.
 

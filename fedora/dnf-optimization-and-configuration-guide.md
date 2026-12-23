@@ -1,4 +1,4 @@
-# DNF Package Manager Speed Optimization & Configuration Guide
+# Speed Up DNF
 
 Speed up DNF on Fedora by raising parallel downloads and enabling fastest-mirror selection in `/etc/dnf/dnf.conf`.
 

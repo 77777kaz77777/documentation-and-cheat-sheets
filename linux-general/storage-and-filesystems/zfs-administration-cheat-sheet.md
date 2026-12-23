@@ -1,6 +1,6 @@
 # ZFS Administration Cheat Sheet
 
-A technical reference detailing essential commands for managing ZFS physical storage pools and logical datasets, including pool creation, dataset properties, snapshot replication, and disk replacement workflows.
+ZFS commands for pools, datasets, snapshots, replication and disk replacement.
 
 ## 1. Zpool Management (Physical Disks)
 

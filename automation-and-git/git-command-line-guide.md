@@ -1,6 +1,6 @@
-# Git Command-Line Reference Guide
+# Git Command-Line Reference
 
-A structured, detailed, cross-platform command-line reference for Git operations. Every command below is in its own isolated block so you can copy it with a single click.
+Git commands for everyday work on Linux, macOS and Windows. Every command below is in its own isolated block so you can copy it with a single click.
 
 ---
 

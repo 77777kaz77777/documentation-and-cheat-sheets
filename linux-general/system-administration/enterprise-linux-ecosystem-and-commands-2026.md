@@ -1,6 +1,6 @@
-# A breakdown of the 2026 Enterprise Linux landscape plus core admin commands
+# Enterprise Linux Overview and Commands (2026)
 
-How Fedora, CentOS Stream, RHEL and Rocky Linux relate, plus the core DNF, systemd, NetworkManager, firewalld and SELinux commands for Enterprise Linux.
+How Fedora, CentOS Stream, RHEL and Rocky Linux relate, plus core admin commands for Enterprise Linux.
 
 ## 1. Enterprise Linux Ecosystem Overview (Current as of December 2026)
 

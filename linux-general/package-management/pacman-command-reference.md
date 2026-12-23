@@ -1,4 +1,4 @@
-# Pacman Command Reference Guide
+# pacman Command Reference
 
 Essential commands for managing Arch Linux packages with Pacman.
 

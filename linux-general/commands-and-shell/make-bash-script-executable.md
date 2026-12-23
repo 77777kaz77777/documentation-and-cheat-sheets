@@ -1,6 +1,6 @@
-# How to make a Bash script executable and run it from anywhere on the system
+# Make a Bash Script Executable
 
-Follow these steps to make a Bash script executable and runnable from anywhere using a simple custom command like `update`.
+Make a Bash script executable and run it from anywhere with a short command like `update`.
 
 ---
 

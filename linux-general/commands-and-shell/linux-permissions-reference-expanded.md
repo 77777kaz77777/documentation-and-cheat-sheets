@@ -1,4 +1,4 @@
-# A deep dive into managing Linux file permissions, ownership, and ACLs
+# Linux Permissions Reference
 
 Reference for Linux permissions: octal and symbolic modes, special bits, ownership, ACLs, immutable attributes and SELinux contexts.
 

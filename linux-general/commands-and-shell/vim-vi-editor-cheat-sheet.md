@@ -1,4 +1,4 @@
-# Core commands for opening, editing, saving, and exiting Vi/Vim
+# Vim and vi Cheat Sheet
 
 Essential navigation, editing, and saving commands for Vi and Vim.
 

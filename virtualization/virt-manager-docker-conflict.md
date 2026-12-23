@@ -1,4 +1,4 @@
-# Virt-Manager and Docker: Networking Conflicts Explained
+# Fix virt-manager and Docker Network Conflicts
 
 How to fix network bridge conflicts when running Virt-Manager and Docker on the same machine.
 

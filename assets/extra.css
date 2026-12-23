@@ -265,8 +265,15 @@
   border-top-right-radius: 0;
 }
 
-.md-clipboard {
-  color: var(--md-default-fg-color--lighter);
+/* Copy and select buttons: the theme's default is almost invisible */
+.md-code__button {
+  color: var(--md-default-fg-color--light);
+}
+
+/* Solid background, so long commands do not show through the buttons */
+.md-typeset .md-code__nav {
+  background-color: var(--md-code-bg-color);
+  opacity: 1;
 }
 
 /* Admonitions: flatter, rounded */
@@ -470,7 +477,7 @@
 
 .kz-chip--warn {
   border-color: rgba(234, 179, 8, 0.55);
-  color: #b88a00;
+  color: #856404;
 }
 
 [data-md-color-scheme="slate"] .kz-chip--warn {

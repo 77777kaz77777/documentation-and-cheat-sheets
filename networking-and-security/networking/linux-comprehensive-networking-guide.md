@@ -1,6 +1,6 @@
-# Linux Comprehensive Networking Tools Guide
+# Linux Networking Tools Guide
 
-This document covers the configuration, management, and troubleshooting of networking interfaces across all major Linux distributions, utilizing both modern standard and legacy tools.
+Configure and troubleshoot network interfaces on the major Linux distributions, with modern and legacy tools.
 
 ## 1. NetworkManager (`nmcli` and `nmtui`)
 

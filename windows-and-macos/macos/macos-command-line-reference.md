@@ -1,4 +1,4 @@
-# macOS Command-Line Reference (Apple Silicon)
+# macOS Command-Line Reference
 
 Start page for the macOS command-line cheat sheets. They cover modern macOS administration on Apple Silicon (`arm64`): Homebrew, updates and hardware, networking, launchd services, security, and system defaults.
 

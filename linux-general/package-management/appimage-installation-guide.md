@@ -1,4 +1,6 @@
-# How to Install and Run AppImages on Linux
+# Install and Run AppImages
+
+Run AppImages on Linux and add them to your app menu.
 
 An AppImage is a downloadable file for Linux that contains an application and everything it needs to run. Unlike traditional package managers, AppImages do not require formal "installation" or root permissions. Instead, you simply make the downloaded file executable and run it.
 

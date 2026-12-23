@@ -1,4 +1,4 @@
-# Unlock LUKS Automatically with TPM 2.0 on Fedora
+# Unlock LUKS Automatically with TPM 2.0
 
 Step-by-step guide for configuring automatic LUKS2 root volume decryption using hardware TPM 2.0 and systemd-cryptenroll.
 

@@ -1,4 +1,4 @@
-# Must-know keyboard shortcuts for Sublime Text on Linux
+# Sublime Text Shortcuts on Linux
 
 Keyboard shortcuts for navigating, multi-cursor editing and the command palette in Sublime Text on Linux.
 

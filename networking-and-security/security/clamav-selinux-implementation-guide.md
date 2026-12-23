@@ -1,4 +1,4 @@
-# Fedora ClamAV & SELinux Implementation Guide
+# ClamAV and SELinux on Fedora
 
 Install ClamAV on Fedora with the clamd daemon and signature updates, and set the SELinux booleans it needs.
 

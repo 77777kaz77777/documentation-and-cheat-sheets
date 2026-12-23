@@ -1,4 +1,4 @@
-# Commands to create filesystem snapshots and roll back changes using Snapper
+# Snapper Cheat Sheet
 
 Commands for creating, comparing and rolling back Btrfs snapshots with Snapper, and for restoring single files.
 

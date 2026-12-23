@@ -1,4 +1,4 @@
-# Hyper-V PowerShell Management Cheat Sheet
+# Hyper-V PowerShell Cheat Sheet
 
 PowerShell commands to spin up and manage Hyper-V virtual machines.
 

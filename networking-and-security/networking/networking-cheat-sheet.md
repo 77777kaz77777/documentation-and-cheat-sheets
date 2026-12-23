@@ -1,4 +1,4 @@
-# Networking Concepts and Explanations Cheatsheet
+# Networking Concepts Cheat Sheet
 
 Networking concepts explained: the OSI model, core protocols, addressing and subnetting, and network hardware.
 

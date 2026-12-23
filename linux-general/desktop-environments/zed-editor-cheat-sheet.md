@@ -1,4 +1,4 @@
-# Zed Editor Keyboard Shortcuts Cheat Sheet
+# Zed Editor Cheat Sheet
 
 Default keyboard shortcuts for the Zed code editor on Linux and macOS.
 

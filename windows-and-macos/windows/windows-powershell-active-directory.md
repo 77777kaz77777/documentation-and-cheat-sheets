@@ -1,6 +1,6 @@
 # PowerShell and Active Directory Reference
 
-A quick-reference guide for Windows PowerShell administration, covering Registry manipulation, Active Directory user and group management, remote networking, and object-oriented data filtering.
+PowerShell commands for the Registry, Active Directory users and groups, remoting and filtering.
 
 ## **Windows PowerShell & Active Directory Essentials**
 

@@ -5,6 +5,7 @@ What it does:
   * writes the nav: section of mkdocs.yml from the folder layout
   * generates a home page (index.md) and one overview page per folder
     (<folder>/index.md) with clickable cards and short descriptions
+  * with --build: gives each guide its own meta description (its opening sentence)
   * with --build: promotes each guide's leading "## Title" to "# Title" so
     pages don't show two titles (the theme adds its own H1 when a page has none)
 
@@ -16,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import re
 from pathlib import Path
 
@@ -51,7 +53,7 @@ FOLDER_DESCS = {
     "security": "Firewalls, SELinux, antivirus and security tools.",
     "containers": "Docker, Podman and LXC commands and setup.",
     "fedora": "Fedora-specific setup, tuning and fixes. Tested on Fedora 44 KDE Plasma.",
-    "linux-general": "Distro-agnostic Linux reference.",
+    "linux-general": "Commands, administration, packages, storage, hardware and desktops for any distro.",
     "desktop-environments": "KDE Plasma, terminals and desktop tools.",
     "hardware-and-firmware": "Firmware updates and hardware quirks.",
     "package-management": "Package managers and app formats.",
@@ -62,6 +64,19 @@ FOLDER_DESCS = {
     "macos": "macOS command-line references for Apple Silicon.",
     "windows": "Windows CMD, PowerShell, Sysinternals and WinGet.",
 }
+
+# Categories whose subfolders are shown directly on the home page.
+EXPAND_ON_HOME = {"linux-general"}
+
+# "Start here" list on the home page, in this order.
+START_HERE = [
+    "linux-general/commands-and-shell/linux-commands-cheat-sheet-tables.md",
+    "fedora/fedora-quick-reference.md",
+    "linux-general/system-administration/systemd-journalctl-cheat-sheet.md",
+    "automation-and-git/git-command-line-guide.md",
+    "containers/podman-cheat-sheet.md",
+    "networking-and-security/security/ssh-hardening-cheat-sheet.md",
+]
 
 ACRONYMS = {
     "cli": "CLI",
@@ -183,6 +198,19 @@ LOWERCASE_WORDS = {"and", "or", "for", "in", "on", "to", "with", "of", "via", "v
 # ---------------------------------------------------------------------------
 # Labels and page metadata
 # ---------------------------------------------------------------------------
+def guide_title(path: Path) -> str:
+    """The guide's own title (its first heading), so menus and pages match."""
+    in_fence = False
+    for raw in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        line = raw.strip()
+        if line.startswith(("```", "~~~")):
+            in_fence = not in_fence
+        m = None if in_fence else _HEADING_RE.match(line)
+        if m:
+            return _strip_md(m.group(2))
+    return format_label(path.name)
+
+
 def format_label(raw_name: str) -> str:
     """Convert a filename or directory slug into a clean human-readable title."""
     stem = re.sub(r"\.md$", "", raw_name, flags=re.IGNORECASE)
@@ -239,7 +267,8 @@ def page_summary(path: Path) -> str:
             paragraphs.append(" ".join(current))
             current.clear()
 
-    for raw in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+    text = re.sub(r"\A---\n.*?\n---\n", "", path.read_text(encoding="utf-8", errors="ignore"), flags=re.DOTALL)
+    for raw in text.splitlines():
         line = raw.strip()
         if line.startswith(("```", "~~~")):
             flush()
@@ -268,11 +297,20 @@ def page_summary(path: Path) -> str:
             break
     if not text and headings:
         text = headings[0]
-    if text:
-        text = text[0].upper() + text[1:]
+    text = re.split(r"(?<=[.!?])\s+(?=[A-Z])", text, maxsplit=1)[0]  # first sentence is enough
     if len(text) > 150:
         text = text[:147].rsplit(" ", 1)[0].rstrip(",.;:") + "…"
     return text
+
+
+def add_description(path: Path) -> bool:
+    """Give a guide its own meta description, unless it already has front matter."""
+    text = path.read_text(encoding="utf-8")
+    summary = page_summary(path)
+    if GENERATED_MARKER in text or text.startswith("---\n") or not summary:
+        return False
+    path.write_text(f"---\ndescription: {json.dumps(summary, ensure_ascii=False)}\n---\n\n{text}", encoding="utf-8")
+    return True
 
 
 def promote_leading_heading(path: Path) -> bool:
@@ -313,7 +351,7 @@ def guide_files(directory: Path) -> list[Path]:
             and f.suffix.lower() == ".md"
             and f.name.upper() not in {"README.MD", "INDEX.MD"}
         ],
-        key=lambda p: p.name.lower(),
+        key=lambda p: guide_title(p).lower(),
     )
 
 
@@ -360,17 +398,34 @@ def _write_generated(path: Path, body: str) -> None:
     path.write_text(body, encoding="utf-8")
 
 
+def _folder_cards(folders: list[Path]) -> str:
+    return "\n\n".join(
+        _card(format_label(d.name), FOLDER_DESCS.get(d.name, ""), count_guides(d), f"{d.as_posix()}/index.md")
+        for d in folders
+    )
+
+
 def write_home_page() -> None:
     folders = [d for d in sub_dirs(ROOT_DIR) if count_guides(d)]
     total = sum(count_guides(d) for d in folders)
+    cards = _folder_cards([d for d in folders if d.name not in EXPAND_ON_HOME])
 
-    cards = [
-        _card(format_label(d.name), FOLDER_DESCS.get(d.name, ""), count_guides(d), f"{d.name}/index.md")
-        for d in folders
-    ]
+    # Large categories get their own section, so their subfolders are one click away
+    expanded = ""
+    for d in folders:
+        if d.name in EXPAND_ON_HOME:
+            subs = [s for s in sub_dirs(d) if count_guides(s)]
+            expanded += (
+                f"## {format_label(d.name)}\n\n{FOLDER_DESCS.get(d.name, '')} "
+                f"[See all {count_guides(d)} guides]({d.name}/index.md).\n\n"
+                f'<div class="kz-cards" markdown>\n\n{_folder_cards(subs)}\n\n</div>\n\n'
+            )
+
+    start = "\n".join(_list_item(guide_title(Path(g)), page_summary(Path(g)), g) for g in START_HERE)
 
     body = f"""---
 title: Home
+description: {json.dumps(SITE_TAGLINE)}
 hide:
   - navigation
   - toc
@@ -393,13 +448,23 @@ hide:
 
 </div>
 
+## Start here
+
+<div class="kz-list" markdown>
+
+{start}
+
+</div>
+
 ## Browse by topic
 
 <div class="kz-cards" markdown>
 
-{(chr(10) * 2).join(cards)}
+{cards}
 
 </div>
+
+{expanded.rstrip()}
 """
     _write_generated(ROOT_DIR / "index.md", body)
 
@@ -407,7 +472,7 @@ hide:
 def write_folder_page(directory: Path) -> None:
     title = format_label(directory.name)
     desc = FOLDER_DESCS.get(directory.name, "")
-    parts = ["---", f'title: "{title}"', "hide:", "  - toc", "---", "", GENERATED_MARKER, '<span class="kz-generated"></span>', "", f"# {title}", ""]
+    parts = ["---", f'title: "{title}"', f"description: {json.dumps(desc or title)}", "hide:", "  - toc", "---", "", GENERATED_MARKER, '<span class="kz-generated"></span>', "", f"# {title}", ""]
     if desc:
         parts += [desc, ""]
 
@@ -423,7 +488,7 @@ def write_folder_page(directory: Path) -> None:
         if subs:
             parts += ["## Guides", ""]
         parts += ['<div class="kz-list" markdown>', ""]
-        parts += [_list_item(format_label(g.name), page_summary(g), g.name) for g in guides]
+        parts += [_list_item(guide_title(g), page_summary(g), g.name) for g in guides]
         parts += ["", "</div>", ""]
 
     _write_generated(directory / "index.md", "\n".join(parts))
@@ -445,8 +510,8 @@ def build_nav_lines(directory: Path, indent: int = 2) -> list[str]:
 
     for md_file in guide_files(directory):
         rel_path = md_file.relative_to(ROOT_DIR).as_posix()
-        label = format_label(md_file.name).replace('"', '\\"')
-        lines.append(f'{prefix}- "{label}": {rel_path}')
+        label = json.dumps(guide_title(md_file), ensure_ascii=False)
+        lines.append(f"{prefix}- {label}: {rel_path}")
 
     for subdir in sub_dirs(directory):
         if not count_guides(subdir):
@@ -487,12 +552,13 @@ def main() -> None:
     args = parser.parse_args()
 
     if args.build:
-        promoted = sum(
-            promote_leading_heading(p)
+        guides = [
+            p
             for p in ROOT_DIR.rglob("*.md")
             if not any(part in EXCLUDE_DIRS or part.startswith(".") for part in p.parts[:-1])
             and p.name.upper() != "README.MD"
-        )
+        ]
+        promoted = sum(promote_leading_heading(p) for p in guides)
         print(f"Promoted the opening heading to H1 in {promoted} guides")
 
     write_home_page()
@@ -500,6 +566,9 @@ def main() -> None:
         if count_guides(d):
             write_folder_page(d)
     write_nav()
+    if args.build:
+        described = sum(add_description(p) for p in guides)
+        print(f"Added a meta description to {described} guides")
     print("Generated home page, folder overview pages and nav: section in mkdocs.yml")
 
 

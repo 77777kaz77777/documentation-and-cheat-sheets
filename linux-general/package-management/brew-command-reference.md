@@ -1,4 +1,4 @@
-# Essential Homebrew commands for installing software on macOS and Linux
+# Homebrew Command Reference
 
 Everyday Homebrew commands for installing, searching and managing packages and taps on macOS and Linux.
 

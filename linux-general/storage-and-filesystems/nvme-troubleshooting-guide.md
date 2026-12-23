@@ -1,4 +1,4 @@
-# NVMe Unsafe Shutdown Troubleshooting Guide
+# Fix NVMe Unsafe Shutdowns
 
 Diagnose and stop the rising "unsafe shutdowns" count on NVMe drives caused by s2idle suspend.
 

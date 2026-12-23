@@ -1,4 +1,4 @@
-# Essential keyboard shortcuts for getting around KDE Plasma on Wayland
+# KDE Plasma Shortcuts (Wayland)
 
 Keyboard shortcuts for windows, KRunner, virtual desktops and sessions in KDE Plasma 6 on Wayland.
 

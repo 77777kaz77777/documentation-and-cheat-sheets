@@ -1,4 +1,6 @@
-# Virt-Manager & Virsh Command Line Cheat Sheet
+# virt-manager and virsh Cheat Sheet
+
+`virsh` and `virt-*` equivalents for common virt-manager actions.
 
 Virt-Manager is a graphical desktop user interface for managing virtual machines through libvirt. Below are the common GUI actions and their underlying `virsh` and `virt-*` command-line equivalents for headless management and automation.
 
