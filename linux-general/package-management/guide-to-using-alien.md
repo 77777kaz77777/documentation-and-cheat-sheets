@@ -85,8 +85,12 @@ _This outputs `package_name.rpm` in your current directory._
 
 ```bash
 sudo rpm -ivh package_name.rpm
-# OR
-sudo dnf localinstall package_name.rpm
+```
+
+**On Fedora 45 and later**, `rpm` refuses packages without a verified signature, and packages made by `alien` are unsigned. If you trust the original `.deb`, skip the check for this one install:
+
+```bash
+sudo rpm -ivh --nosignature package_name.rpm
 ```
 
 ### Convert to a Slackware Tarball (`.tgz`)

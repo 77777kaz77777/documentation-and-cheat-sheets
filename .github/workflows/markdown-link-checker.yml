@@ -31,7 +31,7 @@ jobs:
 
       - name: Run Lychee Link Checker
         id: lychee
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --verbose --no-progress --cache --max-cache-age 1d './**/*.md'
           format: markdown
@@ -43,7 +43,7 @@ jobs:
 
       - name: Open an Issue for Broken Links (weekly run only)
         if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
-        uses: peter-evans/create-issue-from-file@v6
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
           title: Broken links found by the weekly link check
           content-filepath: lychee-report.md
