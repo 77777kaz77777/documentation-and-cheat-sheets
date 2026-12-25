@@ -2,7 +2,7 @@
 # Description: Adds link previews, a useful 404 page and keyboard fixes to the built site.
 """finish_site.py: last touches on the built HTML. Run after `zensical build`.
 
-  * adds Open Graph / Twitter tags, so shared links show a title, summary and image
+  * adds Open Graph / Twitter tags, so shared links show a title and summary (no image)
   * replaces the bare 404 page with links back into the site
   * takes code line numbers out of the Tab order (they stay clickable)
 
@@ -18,7 +18,6 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "site")
-CARD = "assets/social-card.png"  # 1200x630
 
 
 def config_value(key: str) -> str:
@@ -59,11 +58,7 @@ def social_tags(page: str) -> str:
         ("property", "og:title", text),
         ("property", "og:description", desc.group(1) if desc else ""),
         ("property", "og:url", canonical.group(1)),
-        ("property", "og:image", SITE_URL + CARD),
-        ("property", "og:image:width", "1200"),
-        ("property", "og:image:height", "630"),
-        ("property", "og:image:alt", name),
-        ("name", "twitter:card", "summary_large_image"),
+        ("name", "twitter:card", "summary"),
     ]
     return "".join(f'<meta {kind}="{key}" content="{value}">\n' for kind, key, value in tags if value)
 
@@ -86,8 +81,6 @@ def not_found_body() -> str:
 
 
 def main() -> None:
-    if not (SITE / CARD).is_file():
-        sys.exit(f"finish_site.py: {SITE / CARD} is missing")
     tagged = 0
     for path in SITE.rglob("*.html"):
         page = path.read_text(encoding="utf-8")
