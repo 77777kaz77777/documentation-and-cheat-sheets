@@ -340,7 +340,7 @@ sync
 acpi -V
 ```
 
-**`acpi_available` — Test whether ACPI subsystem is available:**
+**`acpi_available` — Test whether ACPI subsystem is available (Debian/Ubuntu only):**
 
 ```bash
 acpi_available
@@ -459,7 +459,7 @@ rmmod module_name
 **`systemctl` — Control the systemd system and service manager:**
 
 ```bash
-systemctl status network
+systemctl status NetworkManager
 ```
 
 ## System Control and Power Commands

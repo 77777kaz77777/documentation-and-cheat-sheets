@@ -20,7 +20,10 @@ sudo apt install restic
 # Arch Linux
 sudo pacman -S restic
 
-# Update a distro package to the latest release
+# Update: use your package manager, for example
+sudo dnf upgrade restic
+
+# Only for the official binary from GitHub (distro packages leave this command out)
 sudo restic self-update
 ```
 

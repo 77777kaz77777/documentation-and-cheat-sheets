@@ -93,7 +93,7 @@ sudo dnf group install "<group_name>"
 **View DNF transaction history:**
 
 ```bash
-dnf history
+dnf history list
 ```
 
 **Undo a specific transaction:**

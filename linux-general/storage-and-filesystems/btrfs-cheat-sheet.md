@@ -206,13 +206,13 @@ sudo btrfs send -p /mnt/btrfs/@snapshots/snap_v1 -c /mnt/btrfs/@snapshots/snap_r
 btrfs property get /mnt/btrfs/@data
 
 # Set compression level directly on a directory
-btrfs property set /mnt/btrfs/data_dir compression zstd
+sudo btrfs property set /mnt/btrfs/data_dir compression zstd
 
 # Disable compression on an inode
-btrfs property set /mnt/btrfs/data_dir compression ""
+sudo btrfs property set /mnt/btrfs/data_dir compression ""
 
 # Toggle read-only flag on a subvolume
-btrfs property set /mnt/btrfs/@snapshot ro true
+sudo btrfs property set /mnt/btrfs/@snapshot ro true
 ```
 
 ### Disabling Copy-on-Write (`nodatacow`)
@@ -251,16 +251,13 @@ sudo swapon /swap/swapfile
 # 1. Create a 0-byte file
 sudo truncate -s 0 /swap/swapfile
 
-# 2. Disable Copy-on-Write on the empty file
+# 2. Disable Copy-on-Write on the empty file (this also turns compression off)
 sudo chattr +C /swap/swapfile
 
-# 3. Disable compression on file
-sudo btrfs property set /swap/swapfile compression none
-
-# 4. Allocate contiguous blocks (do NOT use sparse files)
+# 3. Allocate contiguous blocks (do NOT use sparse files)
 sudo fallocate -l 4G /swap/swapfile
 
-# 5. Restrict permissions, format, and activate
+# 4. Restrict permissions, format, and activate
 sudo chmod 0600 /swap/swapfile
 sudo mkswap /swap/swapfile
 sudo swapon /swap/swapfile
@@ -419,8 +416,8 @@ sudo mount -o ro,rescue=usebackuproot /dev/sdb1 /mnt/recovery
 # Attempt mount bypassing corrupted log trees
 sudo mount -o ro,rescue=nologreplay /dev/sdb1 /mnt/recovery
 
-# Ignore free space cache errors during emergency boot
-sudo mount -o ro,rescue=clear_cache /dev/sdb1 /mnt/recovery
+# Last resort: turn on every rescue option at once
+sudo mount -o ro,rescue=all /dev/sdb1 /mnt/recovery
 ```
 
 ### Offline File Extraction (`btrfs restore`)

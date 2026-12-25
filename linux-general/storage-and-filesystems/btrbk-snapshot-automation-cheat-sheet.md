@@ -62,10 +62,10 @@ sudo btrbk ls /path/to/subvolume
 
 ## Configuration Testing (`btrbk.conf`)
 
-**Parse and print the current configuration, expanding all wildcards:**
+**Parse and print the current configuration, expanding all wildcards (needs an existing `/etc/btrbk/btrbk.conf`):**
 
 ```bash
-btrbk config print
+sudo btrbk config print
 ```
 
 **View logs for automated btrbk systemd timer executions:**

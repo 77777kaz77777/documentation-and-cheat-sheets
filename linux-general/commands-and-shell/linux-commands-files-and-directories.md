@@ -6,10 +6,10 @@ Part of the [Linux commands cheat sheet](linux-commands-cheat-sheet-tables.md).
 
 ## File Operations Commands
 
-**`access` — Check read, write, and execute permissions:**
+**`test` — Check read, write, and execute permissions:**
 
 ```bash
-access -r file.txt
+test -r file.txt && echo readable
 ```
 
 **`basename` — Strip directory and suffix from filenames:**
@@ -168,9 +168,13 @@ paste file1.txt file2.txt
 readlink -f /path/to/symlink
 ```
 
-**`rename` — Rename multiple files using regular expressions:**
+**`rename` — Rename multiple files at once:**
 
 ```bash
+# Fedora, Rocky and Arch (util-linux version, plain text)
+rename .htm .html *.htm
+
+# Debian and Ubuntu (Perl version, regular expressions)
 rename 's/\.htm$/.html/' *.htm
 ```
 

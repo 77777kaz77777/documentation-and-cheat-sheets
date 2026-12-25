@@ -95,7 +95,7 @@ By default, `iptables` rules are wiped out when the server reboots. You must sav
 | OS / Action       | Explanation                                                                             | Command                                        | Example                                           |
 | :---------------- | :-------------------------------------------------------------------------------------- | :--------------------------------------------- | :------------------------------------------------ |
 | **Debian/Ubuntu** | Uses the `iptables-persistent` package to automatically save and load rules on boot.    | `sudo netfilter-persistent save`               | `sudo netfilter-persistent save`                  |
-| **RHEL/Rocky/Alma** | Saves the current rules directly into the system's default iptables configuration file. | `sudo iptables-save > /etc/sysconfig/iptables` | `sudo iptables-save > /etc/sysconfig/iptables`    |
+| **RHEL/Rocky/Alma** | Saves the current rules directly into the system's default iptables configuration file. | `sudo sh -c 'iptables-save > /etc/sysconfig/iptables'` | `sudo sh -c 'iptables-save > /etc/sysconfig/iptables'` |
 | **Manual Export** | Dumps the current active ruleset into a custom text file for backups or migrations.     | `sudo iptables-save > [file_path]`             | `sudo iptables-save > ~/iptables_backup.rules`    |
 | **Manual Import** | Restores rules from a previously saved text file into the active firewall.              | `sudo iptables-restore < [file_path]`          | `sudo iptables-restore < ~/iptables_backup.rules` |
 

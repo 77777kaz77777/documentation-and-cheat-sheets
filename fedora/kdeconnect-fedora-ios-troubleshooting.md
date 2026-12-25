@@ -44,7 +44,7 @@ Because Fedora  uses D-Bus for KDE Connect, `systemctl --user restart plasma-kde
 **Option A (Direct execution):**
 
 ```bash
-/usr/libexec/kdeconnectd &
+/usr/bin/kdeconnectd &
 ```
 
 **Option B (Trigger via D-Bus):**
@@ -77,7 +77,7 @@ _(Note the IPv4 address assigned to your active connection, e.g., `192.168.8.x` 
 **Sources & Verification:**
 
 - Commands utilize standard Fedora Linux native tooling (`firewalld` for port management, `iproute2` for network queries).
-- Daemon paths reflect the official KDE Plasma 6 file system hierarchy (`/usr/libexec/kdeconnectd`).
+- Daemon paths match the Fedora 45 package (`/usr/bin/kdeconnectd`).
 - Workarounds for iOS discovery align with KDE Connect official documentation for Apple devices.
 
 ## Undo

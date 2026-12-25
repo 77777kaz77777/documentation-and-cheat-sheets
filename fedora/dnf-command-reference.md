@@ -217,7 +217,7 @@ dnf do
 **Manage transaction history.**
 
 ```bash
-dnf history
+dnf history list
 ```
 
 **Replay a transaction that was previously stored in a directory.**

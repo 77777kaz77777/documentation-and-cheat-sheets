@@ -175,6 +175,12 @@ Restart=always
 WantedBy=default.target
 ```
 
+Create the data folder before the first start, or the Nextcloud container fails:
+
+```bash
+mkdir -p ~/appdata/nextcloud
+```
+
 ---
 
 ## 6. Secrets

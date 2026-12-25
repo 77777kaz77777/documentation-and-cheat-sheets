@@ -96,10 +96,10 @@ asusctl profile next
 
 ### Custom Fan Curves
 
-- **View active fan curves:**
+- **View enabled fan curves:**
 
 ```bash
-asusctl fan-curve -p
+asusctl fan-curve --get-enabled
 ```
 
 ---

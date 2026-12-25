@@ -193,7 +193,7 @@ wget http://example.com/file.iso
 
 ## Mail and User Communication Commands
 
-**`biff` — Be notified if mail arrives and who it is from:**
+**`biff` — Be notified if mail arrives and who it is from (not packaged on Fedora):**
 
 ```bash
 biff y

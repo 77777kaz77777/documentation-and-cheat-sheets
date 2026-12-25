@@ -86,6 +86,12 @@ fi
 sudo chmod +x /usr/local/bin/sys-scan
 ```
 
+Run it with `sudo`; a normal user can't open the daemon's socket:
+
+```bash
+sudo /usr/local/bin/sys-scan
+```
+
 ## Operational Troubleshooting
 
 - **`Can't send to clamd: Broken pipe`**: Daemon not listening. Restart via `sudo systemctl restart clamd@scan`.

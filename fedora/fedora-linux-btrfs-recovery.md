@@ -91,10 +91,10 @@ Make the restored snapshot active and writable.
 sudo mv /mnt/primary/ROOT.20260813T1431 /mnt/primary/root
 ```
 
-1. Backups transferred via `btrfs send/receive` are marked **read-only**. Remove the read-only flag so Fedora can boot and write to it normally:
+1. Backups transferred via `btrfs send/receive` are marked **read-only**. Remove the read-only flag so Fedora can boot and write to it normally. A received snapshot needs `-f`, or the command is refused:
 
 ```bash
-sudo btrfs property set -ts /mnt/primary/root ro false
+sudo btrfs property set -f -ts /mnt/primary/root ro false
 ```
 
 ### 6. Clean Up & Reboot
@@ -114,7 +114,9 @@ Once you successfully log back into Fedora:
 1. You can safely delete the broken root directory leftover from the recovery step:
 
 ```bash
-sudo btrfs subvolume delete /root_broken
+sudo mount -o subvolid=5 "$(findmnt -nvo SOURCE /)" /mnt
+sudo btrfs subvolume delete /mnt/root_broken
+sudo umount /mnt
 ```
 
 1. Run `sudo btrbk run` to create a fresh baseline snapshot on your 1TB drive.

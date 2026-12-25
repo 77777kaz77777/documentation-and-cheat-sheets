@@ -93,11 +93,31 @@ If a kernel update, display driver failure, or system change prevents Fedora fro
 
 1. **Access the GRUB Menu:** Turn on or restart your laptop. Repeatedly tap **Esc** or **F8** (or hold **Shift**) during the splash screen until the GRUB menu appears.
 2. **Select and Boot Snapshot:** Navigate down to **Fedora Snapshots** (or **Btrfs Snapshots**) and press **Enter**. Select the timestamped snapshot created immediately before the issue occurred and press **Enter** to boot into the read-only snapshot environment.
-3. **Make the Rollback Permanent:** Once booted into your desktop or TTY terminal session, execute a Snapper rollback to lock in the clean snapshot state:
+3. **Make the Rollback Permanent:** Once booted into your desktop or TTY terminal session, put the snapshot in place of the broken system. `snapper rollback` doesn't work here: Fedora always boots the subvolume named `root`, not the default one that Snapper sets. Find the snapshot number with `sudo snapper list`, then:
 
 ```bash
-sudo snapper rollback
+# Mount the top level of the Btrfs filesystem
+DEV=$(findmnt -nvo SOURCE /)
+sudo mount -o subvolid=5 "$DEV" /mnt
+
+# Move the broken system aside and copy the snapshot into its place
+sudo mv /mnt/root /mnt/root_broken
+sudo btrfs subvolume snapshot /mnt/root_broken/.snapshots/<number>/snapshot /mnt/root
+
+# Keep the existing snapshots
+sudo rmdir /mnt/root/.snapshots
+sudo mv /mnt/root_broken/.snapshots /mnt/root/.snapshots
+
+sudo umount /mnt
 sudo reboot
+```
+
+Once everything works, delete the old system:
+
+```bash
+sudo mount -o subvolid=5 "$(findmnt -nvo SOURCE /)" /mnt
+sudo btrfs subvolume delete /mnt/root_broken
+sudo umount /mnt
 ```
 
 ## Troubleshooting & Common Issues

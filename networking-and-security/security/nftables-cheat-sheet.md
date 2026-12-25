@@ -112,10 +112,10 @@ nft add rule inet my_table my_filter tcp dport 22 accept
 nft insert rule inet my_table my_filter ip saddr 192.168.1.50 drop
 ```
 
-**`nft list chain -a <family> <table> <chain>` — List rules in a chain with their numerical handles:**
+**`nft -a list chain <family> <table> <chain>` — List rules in a chain with their numerical handles:**
 
 ```bash
-nft list chain -a inet my_table my_filter
+nft -a list chain inet my_table my_filter
 ```
 
 **`nft delete rule <family> <table> <chain> handle <handle>` — Delete a specific rule by its handle number:**

@@ -13,9 +13,9 @@ This guide and automation script turns any Linux system (Virtual Machine, LXC/LX
 Legacy Linux routing scripts typically rely on outdated tools (`iptables`, `isc-dhcp-server`, and `apt-get`) that are either deprecated or locked to Debian-based distributions. Here is how this script upgrades the stack:
 
 1. **Distro-Agnostic Package Management:** Automatically detects and supports `apt` (Debian/Ubuntu), `dnf` (RHEL/Fedora/Alma/Rocky), `pacman` (Arch), and `zypper` (openSUSE).
-2. **`nftables` instead of `iptables`:** Replaces legacy `iptables` and `iptables-persistent` with a clean, atomic `nftables` ruleset (`/etc/nftables.conf`) for faster packet filtering and NAT masquerading.
+2. **`nftables` instead of `iptables`:** Replaces legacy `iptables` and `iptables-persistent` with a clean, atomic `nftables` ruleset (`/etc/router/router.nft`, loaded at boot by its own service) for faster packet filtering and NAT masquerading.
 3. **`dnsmasq` instead of `isc-dhcp-server`:** Uses `dnsmasq` to provide both DHCP and local caching DNS. Note that ISC has officially ended maintenance for `isc-dhcp-server`.
-4. **Systemd-Resolved Deconfliction:** Automatically detects if `systemd-resolved` is occupying port 53 (common on modern Ubuntu/Fedora systems) and safely disables the stub listener so `dnsmasq` can bind cleanly.
+4. **Systemd-Resolved Deconfliction:** `dnsmasq` listens only on the LAN address, so `systemd-resolved` (common on Ubuntu and Fedora) keeps port 53 on `127.0.0.53` and the router keeps its own DNS.
 5. **Strict Error Handling:** Uses `set -euo pipefail` and avoids dangerous variable exports in favor of scoped evaluation.
 
 ---
@@ -115,203 +115,21 @@ sudo ./setup-router.sh
 
 ---
 
-## Full Script (`setup-router.sh`)
+## What the Script Changes
 
-Below is the complete source code for reference:
+The [full script](https://github.com/77777kaz77777/sysadmin-automation-scripts/blob/main/networking/setup-router.sh) is on GitHub. It asks for the interfaces and addresses, checks them, then writes:
 
-```bash
-#!/usr/bin/env bash
-# Configure NAT Router + DHCP/DNS Server (Distro-Agnostic & Modern)
-# Source: https://github.com/77777kaz77777/sysadmin-automation-scripts/blob/main/networking/setup-router.sh
-# Must be run as root
+| File or setting | Purpose |
+| :--- | :--- |
+| `/etc/sysctl.d/99-router-forward.conf` | Turns on IPv4 forwarding |
+| `/etc/router/router.nft` | Firewall and NAT rules, in their own tables |
+| `/etc/systemd/system/router-firewall.service` | Loads those rules at every boot |
+| `/etc/dnsmasq.conf` | DHCP and DNS (the original is kept as `/etc/dnsmasq.conf.orig`) |
+| `router-lan` connection, or the systemd-networkd/ifupdown equivalent | LAN address that survives reboots |
 
-set -euo pipefail
-
-#--- Help and Guard Rails
-if [ "$EUID" -ne 0 ]; then
-  echo "Error: This script must be run as root. Exiting." >&2
-  exit 1
-fi
-
-#--- Utility: Distro & Package Manager Detection
-detect_pkg_manager() {
-  if command -v apt-get >/dev/null; then
-    PACKAGER="apt"
-  elif command -v dnf >/dev/null; then
-    PACKAGER="dnf"
-  elif command -v pacman >/dev/null; then
-    PACKAGER="pacman"
-  elif command -v zypper >/dev/null; then
-    PACKAGER="zypper"
-  else
-    echo "Error: Supported package manager (apt, dnf, zypper, pacman) not found." >&2
-    exit 1
-  fi
-}
-
-#--- Utility: Install Packages Agnostically
-install_packages() {
-  local pkgs=("$@")
-  echo "Installing packages (${pkgs[*]}) using $PACKAGER..."
-  case "$PACKAGER" in
-    apt)
-      DEBIAN_FRONTEND=noninteractive apt-get update -y
-      DEBIAN_FRONTEND=noninteractive apt-get install -y "${pkgs[@]}"
-      ;;
-    dnf)
-      dnf install -y "${pkgs[@]}"
-      ;;
-    pacman)
-      pacman -Sy --noconfirm "${pkgs[@]}"
-      ;;
-    zypper)
-      zypper --non-interactive install "${pkgs[@]}"
-      ;;
-  esac
-}
-
-#--- Helper to prompt with a default value
-prompt() {
-  local var_name="$1" prompt_text="$2" default="$3"
-  local input
-  read -r -p "$prompt_text [$default]: " input
-  eval "$var_name=\"\${input:-\$default}\""
-}
-
-echo "============================================="
-echo "   MODERN AGNOSTIC NAT + DHCP ROUTER SETUP   "
-echo "============================================="
-
-# Detect Package Manager
-detect_pkg_manager
-
-# Gathering Network Parameters
-prompt WAN_IF "Enter your WAN (Internet) interface" "eth0"
-prompt LAN_IF "Enter your LAN (Private) interface" "eth1"
-prompt LAN_IP "Enter LAN Gateway IP address" "192.168.1.1"
-prompt LAN_NET "Enter LAN Network subnet (CIDR format)" "192.168.1.0/24"
-prompt DHCP_START "Enter DHCP range start IP" "192.168.1.10"
-prompt DHCP_END "Enter DHCP range end IP" "192.168.1.100"
-prompt DNS_SERVERS "Enter Upstream DNS servers (comma-separated)" "1.1.1.1,8.8.8.8"
-
-echo
-echo "1) Enabling IPv4 Forwarding..."
-mkdir -p /etc/sysctl.d
-echo "net.ipv4.ip_forward = 1" > /etc/sysctl.d/99-router-forward.conf
-sysctl -p /etc/sysctl.d/99-router-forward.conf || sysctl --system
-
-echo
-echo "2) Assigning IP Address to LAN Interface ($LAN_IF)..."
-# Set LAN gateway interface IP
-ip addr replace "$LAN_IP/24" dev "$LAN_IF" || true
-ip link set "$LAN_IF" up
-
-echo
-echo "3) Setting up Firewall & NAT using nftables..."
-# Ensure nftables is installed
-if ! command -v nft >/dev/null; then
-  install_packages nftables
-fi
-
-# Create and apply modern nftables rulesets (supports fast masquerade & routing)
-cat <<EOF > /etc/nftables.conf
-#!/usr/sbin/nft -f
-
-flush ruleset
-
-table inet filter {
-    chain input {
-        type filter hook input priority filter; policy accept;
-        # Allow internal traffic & established connections
-        iifname "lo" accept
-        ct state established,related accept
-    }
-
-    chain forward {
-        type filter hook forward priority filter; policy drop;
-        # Forward LAN to WAN
-        iifname "$LAN_IF" oifname "$WAN_IF" accept
-        # Allow established back in
-        iifname "$WAN_IF" oifname "$LAN_IF" ct state established,related accept
-    }
-}
-
-table ip nat {
-    chain postrouting {
-        type nat hook postrouting priority srcnat; policy accept;
-        # Modern Masquerade for outbound LAN traffic
-        oifname "$WAN_IF" ip saddr $LAN_NET masquerade
-    }
-}
-EOF
-
-nft -f /etc/nftables.conf
-systemctl enable nftables || true
-systemctl restart nftables || true
-
-echo
-echo "4) Configuring DHCP and DNS using dnsmasq..."
-# Install dnsmasq (highly efficient combined DNS & DHCP)
-if ! command -v dnsmasq >/dev/null; then
-  install_packages dnsmasq
-fi
-
-# Deconflict with Systemd-Resolved if present (Standard on modern Ubuntu/Systemd OS)
-if systemctl is-active --quiet systemd-resolved 2>/dev/null; then
-  echo "De-conflicting Systemd-Resolved on port 53..."
-  mkdir -p /etc/systemd/resolved.conf.d || true
-  cat <<EOF > /etc/systemd/resolved.conf.d/dnsmasq.conf
-[Resolve]
-DNSStubListener=no
-EOF
-  systemctl restart systemd-resolved || true
-fi
-
-# Make a backup of any current dnsmasq config
-[ -f /etc/dnsmasq.conf ] && mv /etc/dnsmasq.conf /etc/dnsmasq.conf.bak
-
-# Setup brand new optimized Dnsmasq Config
-cat <<EOF > /etc/dnsmasq.conf
-# Interfaces to listen on
-interface=$LAN_IF
-bind-interfaces
-
-# DHCP range and lease time
-dhcp-range=$DHCP_START,$DHCP_END,255.255.255.0,12h
-
-# Gateway (Router)
-dhcp-option=3,$LAN_IP
-
-# Upstream DNS
-$(for dns in ${DNS_SERVERS//,/ }; do echo "server=$dns"; done)
-# DNS servers to hand out to DHCP clients
-dhcp-option=6,$LAN_IP
-
-# Set DHCP Lease store
-dhcp-leasefile=/var/lib/misc/dnsmasq.leases
-
-# Logging
-log-facility=/var/log/dnsmasq.log
-log-queries
-log-dhcp
-EOF
-
-# Ensure lease directory exists across distros
-mkdir -p /var/lib/misc
-
-# Restart/Activate Service
-systemctl enable dnsmasq
-systemctl restart dnsmasq
-
-echo
-echo "=== SETUP COMPLETE! ==="
-echo "WAN Link:       $WAN_IF"
-echo "LAN Link:       $LAN_IF ($LAN_IP)"
-echo "LAN Subnet:     $LAN_NET"
-echo "DHCP Pool:      $DHCP_START → $DHCP_END"
-echo "Upstream DNS:   $DNS_SERVERS"
-echo "============================================="
-```
+* Preview everything first with `sudo ./setup-router.sh --dry-run`.
+* New connections from the WAN side are blocked, **including SSH**. If you manage the machine over its WAN interface, run `sudo ALLOW_WAN_SSH=yes ./setup-router.sh` instead, or you will be locked out.
+* If `firewalld` or `ufw` is running, the script asks to turn it off, because it would override these rules.
 
 ---
 
@@ -329,7 +147,7 @@ Once you have run the script, you can verify everything is working using these c
 
   ```bash
   sudo systemctl status dnsmasq
-  sudo tail -f /var/log/dnsmasq.log
+  sudo journalctl -u dnsmasq -f
   ```
 
 * **View Active DHCP Leases:**
@@ -338,33 +156,38 @@ Once you have run the script, you can verify everything is working using these c
   cat /var/lib/misc/dnsmasq.leases
   ```
 
-* **Persist LAN IP Across Reboots:**
-   note that `ip addr replace` configures the interface immediately in memory. To ensure the static IP on `$LAN_IF` persists across full system reboots, add `192.168.1.1/24` to your distribution's network manager (`/etc/network/interfaces`, Netplan, or `nmcli`).
+* **Check It After a Reboot:**
+
+  ```bash
+  systemctl is-active router-firewall dnsmasq
+  ip -br addr
+  ```
 
 ## Undo
 
-The script overwrites `/etc/nftables.conf` without a backup, so copy it first if you had rules you want to keep. To reverse the setup:
+These steps are for systems with NetworkManager, such as Fedora and Rocky:
 
 ```bash
-# Stop DHCP/DNS and restore the previous dnsmasq config, if there was one
+# Stop DHCP/DNS and restore the original dnsmasq config
 sudo systemctl disable --now dnsmasq
-[ -f /etc/dnsmasq.conf.bak ] && sudo mv /etc/dnsmasq.conf.bak /etc/dnsmasq.conf
+[ -f /etc/dnsmasq.conf.orig ] && sudo mv /etc/dnsmasq.conf.orig /etc/dnsmasq.conf
 
-# Give port 53 back to systemd-resolved
-sudo rm -f /etc/systemd/resolved.conf.d/dnsmasq.conf
-sudo systemctl restart systemd-resolved
+# Remove the firewall and NAT rules
+sudo systemctl disable --now router-firewall
+sudo rm -r /etc/systemd/system/router-firewall.service /etc/router
+sudo systemctl daemon-reload
 
-# Turn off routing and remove the NAT rules
+# Turn off routing
 sudo rm /etc/sysctl.d/99-router-forward.conf
 sudo sysctl -w net.ipv4.ip_forward=0
-sudo nft flush ruleset
-sudo systemctl disable --now nftables
 
-# Drop the LAN address (it only lasts until reboot anyway)
-sudo ip addr flush dev <LAN_IF>
+# Remove the LAN address
+sudo nmcli con delete router-lan
 ```
 
-On Fedora, `firewalld` manages nftables; start it again with `sudo systemctl enable --now firewalld` if you had it before.
+On Debian or Ubuntu without NetworkManager, replace the last command by deleting `/etc/systemd/network/10-router-lan.network` or `/etc/network/interfaces.d/router-lan`, then reboot.
+
+If the script turned off `firewalld`, start it again with `sudo systemctl enable --now firewalld`.
 
 ## Related guides
 

@@ -304,7 +304,7 @@ aplaymidi -p 14:0 file.mid
 **`cupsd` — Common UNIX Printing System daemon:**
 
 ```bash
-systemctl restart cupsd
+sudo systemctl restart cups
 ```
 
 **`eject` — Eject removable media:**

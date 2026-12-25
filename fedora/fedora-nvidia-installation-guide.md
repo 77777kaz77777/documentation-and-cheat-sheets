@@ -31,7 +31,7 @@ sudo dnf install -y \
 
 ```bash
 # Enable RPM Fusion AppStream metadata
-sudo dnf group update core -y
+sudo dnf group upgrade core -y
 ```
 
 _(If you updated your kernel in this step, reboot your system before proceeding: `sudo reboot`)_

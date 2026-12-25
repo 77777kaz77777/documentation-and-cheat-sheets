@@ -69,10 +69,10 @@ sudo systemctl enable --now cardwired.service
   cardwire set hybrid
   ```
 
-- **Dedicated Mode (Max Performance):**
+- **Smart Mode (Dynamic/Optimal Performance):**
 
   ```bash
-  cardwire set dedicated
+  cardwire set smart
   ```
 
 ## Verification
@@ -91,14 +91,14 @@ _(A return value of `D3cold` indicates the GPU is successfully powered off)._
 
 ```bash
 asusctl profile set Performance     # or Balanced / Quiet
-asusctl fan-curve -p                # show the active fan curves
+asusctl fan-curve --get-enabled     # show the enabled fan curves
 ```
 
 Set a custom CPU fan curve for the Balanced profile, then turn it off again to go back to the firmware curve:
 
 ```bash
-asusctl fan-curve -m balanced -f cpu -D "20c:0%,40c:0%,50c:0%,60c:5%,70c:15%,80c:40%,90c:70%,100c:80%"
-asusctl fan-curve -m balanced -e false
+asusctl fan-curve --mod-profile balanced --fan cpu --data "20c:0%,40c:0%,50c:0%,60c:5%,70c:15%,80c:40%,90c:70%,100c:80%"
+asusctl fan-curve --mod-profile balanced --enable-fan-curves false
 ```
 
 ## Zephyrus G15 Hardware Notes
