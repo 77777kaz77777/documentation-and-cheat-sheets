@@ -30,28 +30,26 @@ The full list of guides is below. New guides follow the [guide template](.github
 ### 📁 automation-and-git (Ansible & Git Guides)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="automation-and-git/ansible-automation-cheat-sheet.md"><code>ansible-automation-cheat-sheet.md</code></a> | Ansible Cheat Sheet |
 | <a href="automation-and-git/git-command-line-guide.md"><code>git-command-line-guide.md</code></a> | Git Command-Line Reference |
 | <a href="automation-and-git/git-dotfiles-maintenance-cheat-sheet.md"><code>git-dotfiles-maintenance-cheat-sheet.md</code></a> | Back Up Dotfiles with Git |
 | <a href="automation-and-git/github-terminal-setup-guide.md"><code>github-terminal-setup-guide.md</code></a> | GitHub Terminal Setup Guide |
 
-
 ### 📁 containers (Docker, Podman, and LXC Guides)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="containers/docker-cli-compose-cheat-sheet.md"><code>docker-cli-compose-cheat-sheet.md</code></a> | Docker and Compose Cheat Sheet |
 | <a href="containers/lxc-cheat-sheet.md"><code>lxc-cheat-sheet.md</code></a> | LXC and LXD Cheat Sheet |
 | <a href="containers/podman-cheat-sheet.md"><code>podman-cheat-sheet.md</code></a> | Podman Cheat Sheet |
 | <a href="containers/podman-desktop-guide.md"><code>podman-desktop-guide.md</code></a> | Podman Desktop Setup |
 | <a href="containers/podman-quadlets-cheat-sheet.md"><code>podman-quadlets-cheat-sheet.md</code></a> | Podman Quadlets Cheat Sheet |
 
-
 ### 📁 fedora (Fedora Linux Specific Documentation (tested on Fedora 44 KDE Plasma))
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="fedora/asus-rog-fedora-setup.md"><code>asus-rog-fedora-setup.md</code></a> | ASUS ROG Zephyrus G15 Setup on Fedora KDE |
 | <a href="fedora/dnf-command-reference.md"><code>dnf-command-reference.md</code></a> | DNF Command Reference |
 | <a href="fedora/dnf-optimization-and-configuration-guide.md"><code>dnf-optimization-and-configuration-guide.md</code></a> | Speed Up DNF |
@@ -68,11 +66,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="fedora/kdeconnect-fedora-ios-troubleshooting.md"><code>kdeconnect-fedora-ios-troubleshooting.md</code></a> | KDE Connect: Fix iPhone Pairing on Fedora |
 | <a href="fedora/troubleshooting-dracut-nvidia-module-error.md"><code>troubleshooting-dracut-nvidia-module-error.md</code></a> | Fix dracut "Failed to find module 'nvidia'" |
 
-
 ### 📁 linux-general/commands-and-shell (Core Commands, Bash & Shell)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="linux-general/commands-and-shell/bash-configuration-guide.md"><code>bash-configuration-guide.md</code></a> | Bash Configuration Guide |
 | <a href="linux-general/commands-and-shell/linux-commands-cheat-sheet-tables.md"><code>linux-commands-cheat-sheet-tables.md</code></a> | Linux Commands Cheat Sheet |
 | <a href="linux-general/commands-and-shell/linux-commands-editors-terminals-and-dev-tools.md"><code>linux-commands-editors-terminals-and-dev-tools.md</code></a> | Linux Commands: Editors, Terminals and Dev Tools |
@@ -85,11 +82,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="linux-general/commands-and-shell/make-bash-script-executable.md"><code>make-bash-script-executable.md</code></a> | Make a Bash Script Executable |
 | <a href="linux-general/commands-and-shell/vim-vi-editor-cheat-sheet.md"><code>vim-vi-editor-cheat-sheet.md</code></a> | Vim and vi Cheat Sheet |
 
-
 ### 📁 linux-general/desktop-environments (KDE Plasma, Terminals & Desktop Tools)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="linux-general/desktop-environments/airpods-pro-microphone-guide.md"><code>airpods-pro-microphone-guide.md</code></a> | AirPods Pro 3 Microphone on Fedora KDE |
 | <a href="linux-general/desktop-environments/alacritty-font-rendering-fix.md"><code>alacritty-font-rendering-fix.md</code></a> | Fix Alacritty Rendering on Fedora KDE |
 | <a href="linux-general/desktop-environments/alacritty-keybindings-cheat-sheet.md"><code>alacritty-keybindings-cheat-sheet.md</code></a> | Alacritty Keybindings Cheat Sheet |
@@ -102,11 +98,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="linux-general/desktop-environments/ubuntu-dock-show-apps-button.md"><code>ubuntu-dock-show-apps-button.md</code></a> | Move the Ubuntu Dock "Show Applications" Button |
 | <a href="linux-general/desktop-environments/zed-editor-cheat-sheet.md"><code>zed-editor-cheat-sheet.md</code></a> | Zed Editor Cheat Sheet |
 
-
 ### 📁 linux-general/hardware-and-firmware (Firmware Updates & Hardware Quirks)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="linux-general/hardware-and-firmware/asusctl-cheat-sheet.md"><code>asusctl-cheat-sheet.md</code></a> | asusctl Cheat Sheet (ASUS ROG) |
 | <a href="linux-general/hardware-and-firmware/cardwire-cheat-sheet.md"><code>cardwire-cheat-sheet.md</code></a> | Cardwire Cheat Sheet |
 | <a href="linux-general/hardware-and-firmware/disable-amdgpu-grub.md"><code>disable-amdgpu-grub.md</code></a> | Disable the Integrated AMD GPU on Fedora |
@@ -115,11 +110,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="linux-general/hardware-and-firmware/nvidia-cuda-monitoring-cheat-sheet.md"><code>nvidia-cuda-monitoring-cheat-sheet.md</code></a> | NVIDIA GPU and CUDA Monitoring |
 | <a href="linux-general/hardware-and-firmware/wifi-hardware-replacement-guide.md"><code>wifi-hardware-replacement-guide.md</code></a> | Check a Replacement Wi-Fi Card |
 
-
 ### 📁 linux-general/package-management (Package Managers & App Formats)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="linux-general/package-management/apk-command-reference.md"><code>apk-command-reference.md</code></a> | apk Command Reference (Alpine Linux) |
 | <a href="linux-general/package-management/appimage-installation-guide.md"><code>appimage-installation-guide.md</code></a> | Install and Run AppImages |
 | <a href="linux-general/package-management/apt-command-reference.md"><code>apt-command-reference.md</code></a> | APT Command Reference |
@@ -129,11 +123,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="linux-general/package-management/pacman-command-reference.md"><code>pacman-command-reference.md</code></a> | pacman Command Reference |
 | <a href="linux-general/package-management/zypper-command-reference.md"><code>zypper-command-reference.md</code></a> | Zypper Command Reference |
 
-
 ### 📁 linux-general/storage-and-filesystems (BTRFS, ZFS, RAID & Storage Utilities)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="linux-general/storage-and-filesystems/btrbk-snapshot-automation-cheat-sheet.md"><code>btrbk-snapshot-automation-cheat-sheet.md</code></a> | Btrbk Cheat Sheet |
 | <a href="linux-general/storage-and-filesystems/btrfs-cheat-sheet.md"><code>btrfs-cheat-sheet.md</code></a> | Btrfs Cheat Sheet |
 | <a href="linux-general/storage-and-filesystems/lvm-cheat-sheet.md"><code>lvm-cheat-sheet.md</code></a> | LVM Cheat Sheet |
@@ -149,11 +142,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="linux-general/storage-and-filesystems/xfs-cheat-sheet.md"><code>xfs-cheat-sheet.md</code></a> | XFS Cheat Sheet |
 | <a href="linux-general/storage-and-filesystems/zfs-administration-cheat-sheet.md"><code>zfs-administration-cheat-sheet.md</code></a> | ZFS Administration Cheat Sheet |
 
-
 ### 📁 linux-general/system-administration (systemd, Boot & System Tools)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="linux-general/system-administration/cockpit-cheat-sheet.md"><code>cockpit-cheat-sheet.md</code></a> | Cockpit Cheat Sheet |
 | <a href="linux-general/system-administration/enterprise-linux-ecosystem-and-commands-2026.md"><code>enterprise-linux-ecosystem-and-commands-2026.md</code></a> | Enterprise Linux Overview and Commands (2026) |
 | <a href="linux-general/system-administration/grubby-command-reference.md"><code>grubby-command-reference.md</code></a> | grubby Command Reference |
@@ -166,11 +158,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="linux-general/system-administration/systemd-journalctl-cheat-sheet.md"><code>systemd-journalctl-cheat-sheet.md</code></a> | systemd and journalctl Cheat Sheet |
 | <a href="linux-general/system-administration/systemd-timers-cheat-sheet.md"><code>systemd-timers-cheat-sheet.md</code></a> | systemd Timers Cheat Sheet |
 
-
 ### 📁 networking-and-security/networking (Network Configuration, DNS & VPN)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="networking-and-security/networking/adguard-home-management-cheat-sheet.md"><code>adguard-home-management-cheat-sheet.md</code></a> | AdGuard Home Cheat Sheet |
 | <a href="networking-and-security/networking/caddy-reverse-proxy-cheat-sheet.md"><code>caddy-reverse-proxy-cheat-sheet.md</code></a> | Caddy Reverse Proxy Cheat Sheet |
 | <a href="networking-and-security/networking/coredns-cheat-sheet.md"><code>coredns-cheat-sheet.md</code></a> | CoreDNS Cheat Sheet |
@@ -186,11 +177,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="networking-and-security/networking/tailscale-mesh-cli-cheat-sheet.md"><code>tailscale-mesh-cli-cheat-sheet.md</code></a> | Tailscale Cheat Sheet |
 | <a href="networking-and-security/networking/wireguard-cheat-sheet.md"><code>wireguard-cheat-sheet.md</code></a> | WireGuard Cheat Sheet |
 
-
 ### 📁 networking-and-security/security (Firewalls, SELinux & Security Tools)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="networking-and-security/security/clamav-selinux-implementation-guide.md"><code>clamav-selinux-implementation-guide.md</code></a> | ClamAV and SELinux on Fedora |
 | <a href="networking-and-security/security/fedora-firewall-cheat-sheet.md"><code>fedora-firewall-cheat-sheet.md</code></a> | firewalld Cheat Sheet |
 | <a href="networking-and-security/security/fedora-selinux-management-cheat-sheet.md"><code>fedora-selinux-management-cheat-sheet.md</code></a> | SELinux Cheat Sheet |
@@ -201,11 +191,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="networking-and-security/security/ssh-hardening-cheat-sheet.md"><code>ssh-hardening-cheat-sheet.md</code></a> | SSH Hardening Cheat Sheet |
 | <a href="networking-and-security/security/ufw-cheat-sheet.md"><code>ufw-cheat-sheet.md</code></a> | UFW Cheat Sheet |
 
-
 ### 📁 virtualization (Hypervisor & VM Runbooks)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="virtualization/hyper-v-powershell-cheat-sheet.md"><code>hyper-v-powershell-cheat-sheet.md</code></a> | Hyper-V PowerShell Cheat Sheet |
 | <a href="virtualization/proxmox-cheat-sheet.md"><code>proxmox-cheat-sheet.md</code></a> | Proxmox Cheat Sheet |
 | <a href="virtualization/virt-manager-cheat-sheet.md"><code>virt-manager-cheat-sheet.md</code></a> | virt-manager and virsh Cheat Sheet |
@@ -213,11 +202,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="virtualization/virtualization-virt-manager-troubleshooting-fedora.md"><code>virtualization-virt-manager-troubleshooting-fedora.md</code></a> | Fix virt-manager "No active connection" |
 | <a href="virtualization/vmware-btrfs-recovery-guide.md"><code>vmware-btrfs-recovery-guide.md</code></a> | Recover a VMware VM from Btrfs Snapshots |
 
-
 ### 📁 windows-and-macos/macos (macOS Command-Line References)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="windows-and-macos/macos/macos-command-line-reference.md"><code>macos-command-line-reference.md</code></a> | macOS Command-Line Reference |
 | <a href="windows-and-macos/macos/macos-defaults-and-cli-tips-cheat-sheet.md"><code>macos-defaults-and-cli-tips-cheat-sheet.md</code></a> | macOS Defaults and CLI Tips |
 | <a href="windows-and-macos/macos/macos-homebrew-cheat-sheet.md"><code>macos-homebrew-cheat-sheet.md</code></a> | macOS Homebrew Cheat Sheet |
@@ -226,11 +214,10 @@ The full list of guides is below. New guides follow the [guide template](.github
 | <a href="windows-and-macos/macos/macos-security-cheat-sheet.md"><code>macos-security-cheat-sheet.md</code></a> | macOS Security Cheat Sheet |
 | <a href="windows-and-macos/macos/macos-system-updates-and-hardware-cheat-sheet.md"><code>macos-system-updates-and-hardware-cheat-sheet.md</code></a> | macOS Updates and Hardware Cheat Sheet |
 
-
 ### 📁 windows-and-macos/windows (Windows CMD, PowerShell & Tools)
 
 | File | Description |
-|---|---|
+| --- | --- |
 | <a href="windows-and-macos/windows/windows-cmd-cheat-sheet.md"><code>windows-cmd-cheat-sheet.md</code></a> | Windows CMD and PowerShell Cheat Sheet |
 | <a href="windows-and-macos/windows/windows-powershell-active-directory.md"><code>windows-powershell-active-directory.md</code></a> | PowerShell and Active Directory Reference |
 | <a href="windows-and-macos/windows/windows-sysinternals-cheat-sheet.md"><code>windows-sysinternals-cheat-sheet.md</code></a> | Sysinternals Cheat Sheet |
