@@ -1,5 +1,5 @@
 # Old page addresses and where they moved.
-# generate_redirects.py turns each entry into a redirect page after `zensical build`,
+# generate_redirects.py in 77777kaz77777/site-tools turns each entry into a redirect page after `zensical build`,
 # so links and bookmarks to the old address land on the new page.
 # Add a line here whenever a guide is moved or renamed.
 
