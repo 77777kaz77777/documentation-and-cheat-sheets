@@ -28,15 +28,35 @@ cardwire set hybrid
 cardwire set manual
 ```
 
-- **Check Current Status:**
+- **Check Current Mode:**
 
 ```bash
 cardwire get
 ```
 
+- **List Detected GPUs and Their IDs:**
+
+```bash
+cardwire list
+```
+
+A mode change only affects apps started afterwards. Restart apps that already use the dGPU.
+
 ## Hardware Verification
 
-- **Check NVIDIA Power State:**
+- **Check the Power State of GPU 1 (ID from `cardwire list`):**
+
+```bash
+cardwire gpu 1 --power
+```
+
+- **Show What Is Using GPU 1:**
+
+```bash
+cardwire gpu 1 --lsof
+```
+
+- **Check NVIDIA Power State Without cardwire:**
 
 ```bash
 cat /sys/bus/pci/devices/0000:01:00.0/power_state

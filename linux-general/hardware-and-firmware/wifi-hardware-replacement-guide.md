@@ -48,15 +48,24 @@ sudo dmesg | grep -iE 'wlan|firmware|wifi|mt79|iwl|ath|rtw'
 ```
 
 - **Verification:** Look for lines indicating firmware load success (e.g., `firmware: direct-loading firmware...`).
-- **Troubleshooting:** If `dmesg` reports `failed to load firmware (-2)`, install missing binary blobs:
+- **Troubleshooting:** If `dmesg` reports `failed to load firmware (-2)`, install the firmware for your card. Fedora and RHEL 10 keep Wi-Fi firmware in separate packages, so reinstalling `linux-firmware` alone doesn't bring it back:
 
 ```bash
-# On Fedora / RHEL
-sudo dnf reinstall linux-firmware
+# Install MediaTek Wi-Fi firmware on Fedora / RHEL 10
+sudo dnf install mt7xxx-firmware
+
+# Install Intel Wi-Fi firmware on Fedora / RHEL 10 (AX2xx and similar)
+sudo dnf install iwlwifi-mvm-firmware
+
+# Install Realtek Wi-Fi firmware on Fedora / RHEL 10
+sudo dnf install realtek-firmware
+
+# Install Qualcomm Atheros Wi-Fi firmware on Fedora / RHEL 10
+sudo dnf install atheros-firmware
 ```
 
 ```bash
-# On Debian / Ubuntu
+# Reinstall Wi-Fi firmware on Debian / Ubuntu
 sudo apt install --reinstall firmware-linux-free firmware-linux-nonfree
 ```
 
@@ -70,10 +79,10 @@ Ensure the system creates the logical interface and that software or hardware ki
 
 ```bash
 # List all wireless network interfaces
-ip link show type wifi
-
-# Alternatively:
 iw dev
+
+# List all network devices with their type and state
+nmcli device status
 ```
 
 - **Verification:** Identify your active wireless interface name (e.g., `wlan0`, `wlp2s0`, `wlp3s0`).

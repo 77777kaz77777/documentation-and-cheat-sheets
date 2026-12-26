@@ -37,10 +37,20 @@ GRUB_CMDLINE_LINUX="... rd.driver.blacklist=nouveau,nova_core,amdgpu modprobe.bl
 
 ### 4. Rebuild the GRUB Configuration
 
+Fedora keeps the kernel arguments in one boot entry per kernel (BLS). Without `--update-bls-cmdline`, the kernels you already have keep their old arguments.
+
 Apply the changes to the bootloader by generating a new GRUB configuration file:
 
 ```bash
-sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+sudo grub2-mkconfig -o /boot/grub2/grub.cfg --update-bls-cmdline
+```
+
+This replaces the arguments of every installed kernel with the ones in `/etc/default/grub`, including any you only added with `grubby`.
+
+Check that `amdgpu` is now in the arguments of every installed kernel:
+
+```bash
+sudo grubby --info=ALL | grep args
 ```
 
 ### 5. Reboot and Verify

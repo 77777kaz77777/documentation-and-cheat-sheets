@@ -2,7 +2,7 @@
 
 Commands to control fans, lighting, and performance profiles on ASUS ROG laptops (GA503RW) with asusctl.
 
-Reference for **asusctl v6.5.0**.
+Reference for **asusctl v6.5.0**. Older guides use `asusctl aura static`, `asusctl -k` and `asusctl profile -p`; those forms no longer work.
 
 ## Keyboard Lighting (Aura RGB)
 
@@ -13,47 +13,55 @@ Reference for **asusctl v6.5.0**.
 - **Static Color (Solid White):**
 
 ```bash
-asusctl aura static -c ffffff
+asusctl aura effect static -c ffffff
 ```
 
-- **Breathing Effect (Pulse):**
+- **Breathing Effect Between Red and Black:**
 
 ```bash
-asusctl aura breathe -c ff0000
+asusctl aura effect breathe --colour ff0000 --colour2 000000 --speed med
 ```
 
-- **Rainbow Cycle:**
+- **Rainbow Cycle (Speed: `low`, `med`, `high`):**
 
 ```bash
-asusctl aura rainbow-cycle
+asusctl aura effect rainbow-cycle --speed med
 ```
 
 - **Turn Keyboard Lights Off:**
 
 ```bash
-asusctl aura static -c 000000
+asusctl leds set off
 ```
 
 ### Keyboard Brightness
 
-- **Set Brightness Level (Values: `Off`, `Low`, `Med`, `High`):**
+- **Set Brightness Level (Values: `off`, `low`, `med`, `high`):**
 
 ```bash
-asusctl -k Med
+asusctl leds set med
+```
+
+- **Show Current Brightness Level:**
+
+```bash
+asusctl leds get
 ```
 
 - **Cycle Next Lighting Mode:**
 
 ```bash
-asusctl aura --next-mode
+asusctl aura effect --next-mode
 ```
 
 ### Aura Power Behavior
 
-- **Enable lights during boot, awake, and sleep:**
+Every state you leave out is turned off.
+
+- **Enable keyboard lights during boot, awake, and sleep:**
 
 ```bash
-asusctl aura power --boot true --awake true --sleep true
+asusctl aura power keyboard --boot --awake --sleep
 ```
 
 ---
@@ -67,7 +75,13 @@ Toggle system power delivery and fan behavior (corresponds to physical ROG hotke
 - **View active profile:**
 
 ```bash
-asusctl profile -p
+asusctl profile get
+```
+
+- **List available profiles:**
+
+```bash
+asusctl profile list
 ```
 
 - **Switch to Quiet mode:**
@@ -102,6 +116,18 @@ asusctl profile next
 asusctl fan-curve --get-enabled
 ```
 
+- **Show the fan curve of the Balanced profile:**
+
+```bash
+asusctl fan-curve --mod-profile balanced
+```
+
+- **Reset the active profile's fan curve to default:**
+
+```bash
+asusctl fan-curve --default
+```
+
 ---
 
 ## Battery Health & System
@@ -122,7 +148,13 @@ asusctl battery limit 80
 asusctl battery limit 100
 ```
 
-- **View battery limit and status:**
+- **Charge to 100% once, without changing the limit:**
+
+```bash
+asusctl battery oneshot
+```
+
+- **View the current charge limit:**
 
 ```bash
 asusctl battery info

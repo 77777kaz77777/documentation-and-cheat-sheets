@@ -105,7 +105,7 @@ Hardware faults almost always leave a trace in the kernel log.
 # Errors and worse from the current boot
 sudo journalctl -k -p err -b
 
-# Same, from the previous boot (after a crash or freeze)
+# Errors from the previous boot (after a crash or freeze)
 sudo journalctl -k -p err -b -1
 
 # Follow live while you reproduce the problem
@@ -338,8 +338,8 @@ echo -1 | sudo tee /sys/module/usbcore/parameters/autosuspend
 # Battery health: compare energy-full to energy-full-design
 upower -i "$(upower -e | grep -i bat)"
 
-# Same from sysfs
-cat /sys/class/power_supply/BAT0/{energy_full,energy_full_design} 2>/dev/null
+# Battery capacity now and when new, without upower
+grep . /sys/class/power_supply/BAT*/{energy,charge}_full{,_design} 2>/dev/null
 
 # Suspend and resume problems from the previous boot
 sudo journalctl -b -1 | grep -iE "suspend|resume|PM:"
@@ -348,7 +348,7 @@ sudo journalctl -b -1 | grep -iE "suspend|resume|PM:"
 cat /sys/power/mem_sleep
 ```
 
-Battery health is `energy_full ÷ energy_full_design`. Below about 80% means the battery has noticeably worn. Some batteries report `charge_full` instead of `energy_full`.
+Battery health is `energy_full ÷ energy_full_design`. Below about 80% means the battery has noticeably worn. Some batteries report `charge_full` instead of `energy_full`, and the battery can be `BAT0` or `BAT1`.
 
 ---
 

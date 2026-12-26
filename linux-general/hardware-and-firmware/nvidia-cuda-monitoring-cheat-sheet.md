@@ -42,7 +42,13 @@ fuser -v /dev/nvidia*
 nvidia-smi -q -d PIDS
 ```
 
-**Force-terminate a frozen process locking GPU VRAM:**
+**Ask a process that holds GPU VRAM to stop:**
+
+```bash
+kill <PID>
+```
+
+**Force-terminate a frozen process locking GPU VRAM (unsaved work is lost):**
 
 ```bash
 kill -9 <PID>
@@ -54,7 +60,6 @@ Launch any application utilizing the discrete NVIDIA GPU instead of integrated g
 
 ```bash
 __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia <application_executable>
-
 ```
 
 ## Related guides
