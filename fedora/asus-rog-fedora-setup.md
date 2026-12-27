@@ -87,17 +87,31 @@ _(A return value of `D3cold` indicates the GPU is successfully powered off)._
 
 ## Power Profiles and Fan Curves
 
-`asusctl` works through `power-profiles-daemon`, so it switches the standard desktop profiles rather than setting CPU turbo or frequencies directly.
+`asusctl` sets the firmware's power profile (Quiet, Balanced or Performance) through its own service, `asusd`. It doesn't set CPU turbo or frequencies directly.
+
+The desktop's power slider sets the same firmware profile through `tuned-ppd` (Fedora 41 and later) or `power-profiles-daemon`, so the two can override each other. To let the desktop decide, set these to `false` in `/etc/asusd/asusd.ron`, then run `sudo systemctl restart asusd`:
+
+```text
+change_platform_profile_on_ac: false,
+change_platform_profile_on_battery: false,
+platform_profile_linked_epp: false,
+```
 
 ```bash
 asusctl profile set Performance     # or Balanced / Quiet
-asusctl fan-curve --get-enabled     # show the enabled fan curves
+asusctl fan-curve --get-enabled     # show the active profile's fan curves
 ```
 
-Set a custom CPU fan curve for the Balanced profile, then turn it off again to go back to the firmware curve:
+Set a custom CPU fan curve for the Balanced profile, then switch it on. A new curve is saved as disabled, so the second command is needed every time you change it:
 
 ```bash
 asusctl fan-curve --mod-profile balanced --fan cpu --data "20c:0%,40c:0%,50c:0%,60c:5%,70c:15%,80c:40%,90c:70%,100c:80%"
+asusctl fan-curve --mod-profile balanced --fan cpu --enable-fan-curve true
+```
+
+Turn custom curves off again to go back to the firmware curve:
+
+```bash
 asusctl fan-curve --mod-profile balanced --enable-fan-curves false
 ```
 
