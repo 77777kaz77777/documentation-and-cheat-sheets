@@ -146,8 +146,8 @@ The [`fedora-rog-setup.sh`](https://github.com/77777kaz77777/linux-environment-a
 
 ## Related guides
 
-- [Install NVIDIA Drivers on Fedora (RPM Fusion)](fedora-nvidia-installation-guide.md)
-- [Troubleshooting: dracut-install Failed to find module 'nvidia'](troubleshooting-dracut-nvidia-module-error.md)
+- [Install NVIDIA Drivers on Fedora (RPM Fusion)](nvidia-installation-guide.md)
+- [Troubleshooting: dracut-install Failed to find module 'nvidia'](dracut-nvidia-module-troubleshooting.md)
 - [Disable the Integrated AMD GPU on Fedora (GRUB Blacklist)](../linux-general/hardware-and-firmware/disable-amdgpu-grub.md)
 - [How to fix boot deadlocks caused by MUX switches and Plymouth](fix-mux-plymouth-deadlock.md)
 - [asusctl Cheat Sheet](../linux-general/hardware-and-firmware/asusctl-cheat-sheet.md)

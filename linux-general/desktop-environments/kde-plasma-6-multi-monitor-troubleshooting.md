@@ -92,5 +92,5 @@ If the display still fails to register under Wayland:
 ## Related guides
 
 - [Essential keyboard shortcuts for getting around KDE Plasma on Wayland](kde-plasma-wayland-shortcuts-cheat-sheet.md)
-- [Install NVIDIA Drivers on Fedora (RPM Fusion)](../../fedora/fedora-nvidia-installation-guide.md)
+- [Install NVIDIA Drivers on Fedora (RPM Fusion)](../../fedora/nvidia-installation-guide.md)
 - [How to fix boot deadlocks caused by MUX switches and Plymouth](../../fedora/fix-mux-plymouth-deadlock.md)

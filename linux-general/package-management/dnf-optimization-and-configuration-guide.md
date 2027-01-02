@@ -60,5 +60,5 @@ The other lines in the example are Fedora's defaults, so leave them.
 ## Related guides
 
 - [DNF Command Reference](dnf-command-reference.md)
-- [Fixes and syntax for setting up Tailscale repositories with DNF5 on Fedora](fedora-dnf5-tailscale-repository-fix.md)
-- [Fedora Quick Reference](fedora-quick-reference.md)
+- [Fixes and syntax for setting up Tailscale repositories with DNF5 on Fedora](../../fedora/dnf5-tailscale-repository-fix.md)
+- [Fedora Quick Reference](../../fedora/quick-reference.md)

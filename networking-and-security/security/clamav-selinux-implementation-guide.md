@@ -112,6 +112,6 @@ sudo dnf remove clamav clamav-update clamd
 
 ## Related guides
 
-- [Fedora SELinux Management & Context Resolution Cheat Sheet](fedora-selinux-management-cheat-sheet.md)
-- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](fedora-firewall-cheat-sheet.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](selinux-cheat-sheet.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](firewalld-cheat-sheet.md)
 - [SSH and sshd Hardening Cheat Sheet](ssh-hardening-cheat-sheet.md)

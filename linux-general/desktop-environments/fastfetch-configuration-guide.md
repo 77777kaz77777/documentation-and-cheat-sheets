@@ -201,6 +201,6 @@ rm ~/.config/fastfetch/config.jsonc
 
 ## Related guides
 
-- [Set Up Alacritty on Fedora](../../fedora/fedora-alacritty-setup-and-verification.md)
+- [Set Up Alacritty on Fedora](../../fedora/alacritty-setup-and-verification.md)
 - [Bash Configuration and Environment Automation Guide](../commands-and-shell/bash-configuration-guide.md)
 - [Alacritty Keybindings Cheat Sheet](alacritty-keybindings-cheat-sheet.md)

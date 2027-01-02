@@ -166,6 +166,6 @@ _While Virt-Manager uses an interactive wizard to create VMs, you can achieve th
 
 ## Related guides
 
-- [Virt-Manager Troubleshooting: "No active connection" (Fedora Focus)](virtualization-virt-manager-troubleshooting-fedora.md)
+- [Virt-Manager Troubleshooting: "No active connection" (Fedora Focus)](virt-manager-troubleshooting-fedora.md)
 - [Virt-Manager and Docker: Networking Conflicts Explained](virt-manager-docker-conflict.md)
 - [Proxmox Virtual Machine Commands (qm) Cheat Sheet](proxmox-cheat-sheet.md)

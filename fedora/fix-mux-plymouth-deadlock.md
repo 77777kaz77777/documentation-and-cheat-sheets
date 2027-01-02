@@ -57,8 +57,8 @@ sudo grubby --update-kernel=ALL --args="rhgb quiet"
 
 ## Related guides
 
-- [Install NVIDIA Drivers on Fedora (RPM Fusion)](fedora-nvidia-installation-guide.md)
-- [Troubleshooting: dracut-install Failed to find module 'nvidia'](troubleshooting-dracut-nvidia-module-error.md)
+- [Install NVIDIA Drivers on Fedora (RPM Fusion)](nvidia-installation-guide.md)
+- [Troubleshooting: dracut-install Failed to find module 'nvidia'](dracut-nvidia-module-troubleshooting.md)
 - [Disable the Integrated AMD GPU on Fedora (GRUB Blacklist)](../linux-general/hardware-and-firmware/disable-amdgpu-grub.md)
 - [ASUS ROG Zephyrus G15 Setup Guide for Fedora KDE](asus-rog-fedora-setup.md)
 - [NVIDIA GPU and CUDA Monitoring Cheat Sheet](../linux-general/hardware-and-firmware/nvidia-cuda-monitoring-cheat-sheet.md)

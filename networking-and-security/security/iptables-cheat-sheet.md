@@ -102,5 +102,5 @@ By default, `iptables` rules are wiped out when the server reboots. You must sav
 ## Related guides
 
 - [UFW (Uncomplicated Firewall) Command Reference for Ubuntu/Debian](ufw-cheat-sheet.md)
-- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](fedora-firewall-cheat-sheet.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](firewalld-cheat-sheet.md)
 - [nftables Cheat Sheet](nftables-cheat-sheet.md)

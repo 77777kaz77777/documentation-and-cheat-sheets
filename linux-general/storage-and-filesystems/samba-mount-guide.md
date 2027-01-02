@@ -83,4 +83,4 @@ Commands and configurations for connecting, temporarily mounting, and permanentl
 
 - [Storage Management Command Reference Guide](storage-management-reference.md)
 - [restic and Backrest Backup Cheat Sheet](restic-backrest-backup-cheat-sheet.md)
-- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/fedora-selinux-management-cheat-sheet.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/selinux-cheat-sheet.md)

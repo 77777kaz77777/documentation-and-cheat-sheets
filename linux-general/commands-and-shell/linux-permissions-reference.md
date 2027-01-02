@@ -237,5 +237,5 @@ chcon -t <context_type> <file>
 ## Related guides
 
 - [Linux Commands: Files and Directories](linux-commands-files-and-directories.md)
-- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/fedora-selinux-management-cheat-sheet.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/selinux-cheat-sheet.md)
 - [How to make a Bash script executable and run it from anywhere on the system](make-bash-script-executable.md)

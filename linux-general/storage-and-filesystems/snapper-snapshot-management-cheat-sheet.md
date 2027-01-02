@@ -103,7 +103,7 @@ sudo snapper -c <config> diff <num1>..<num2> <path>
 
 ## Rollback & Recovery
 
-> **Note on Fedora Rollbacks:** The native `snapper rollback` command requires a specific Btrfs subvolume layout (SUSE-style). It doesn't work on a standard Fedora install, which always boots the subvolume named `root`. Restore single files with `undochange`, or the whole system with the steps in [Btrfs Snapshots in the GRUB Menu](../../fedora/fedora-kde-grub-btrfs-advanced.md#emergency-recovery-procedure-booting-a-snapshot).
+> **Note on Fedora Rollbacks:** The native `snapper rollback` command requires a specific Btrfs subvolume layout (SUSE-style). It doesn't work on a standard Fedora install, which always boots the subvolume named `root`. Restore single files with `undochange`, or the whole system with the steps in [Btrfs Snapshots in the GRUB Menu](../../fedora/kde-grub-btrfs-advanced.md#emergency-recovery-procedure-booting-a-snapshot).
 
 **Create a read-write snapshot of the specified read-only snapshot and set it as the default subvolume to boot into (SUSE-style layouts):**
 
@@ -148,4 +148,4 @@ sudo cp /.snapshots/<number>/snapshot/etc/fstab /etc/fstab
 
 - [Btrfs Cheat Sheet](btrfs-cheat-sheet.md)
 - [Steps to automate Btrfs snapshots and backups using Btrbk](btrbk-snapshot-automation-cheat-sheet.md)
-- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](../../fedora/fedora-kde-grub-btrfs-advanced.md)
+- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](../../fedora/kde-grub-btrfs-advanced.md)

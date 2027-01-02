@@ -225,5 +225,5 @@ sudo firewall-cmd --list-all --zone=trusted
 
 - [Podman Quadlets Cheat Sheet](../../containers/podman-quadlets-cheat-sheet.md)
 - [Caddy Reverse Proxy Cheat Sheet](../../networking-and-security/networking/caddy-reverse-proxy-cheat-sheet.md)
-- [Firewalld Cheat Sheet](../../networking-and-security/security/fedora-firewall-cheat-sheet.md)
+- [Firewalld Cheat Sheet](../../networking-and-security/security/firewalld-cheat-sheet.md)
 - [SSH and sshd Hardening Cheat Sheet](../../networking-and-security/security/ssh-hardening-cheat-sheet.md)

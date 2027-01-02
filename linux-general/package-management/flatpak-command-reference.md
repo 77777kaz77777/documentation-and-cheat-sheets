@@ -78,4 +78,4 @@ flatpak override <application_id>
 
 - [Pacman Command Reference Guide](pacman-command-reference.md)
 - [Zypper Command Reference Guide (openSUSE / SUSE Linux Enterprise)](zypper-command-reference.md)
-- [DNF Command Reference](../../fedora/dnf-command-reference.md)
+- [DNF Command Reference](dnf-command-reference.md)

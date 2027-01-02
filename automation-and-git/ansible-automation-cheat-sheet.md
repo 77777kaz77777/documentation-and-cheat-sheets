@@ -197,5 +197,5 @@ ansible-galaxy list
 ## Related guides
 
 - [Git Command-Line Reference Guide](git-command-line-guide.md)
-- [`setup.sh` - Workstation Setup Script Documentation](../linux-general/system-administration/setup-script-documentation.md)
+- [`setup.sh` - Workstation Setup Script Documentation](../linux-general/system-administration/linux-environment-setup-script-guide.md)
 - [SSH and sshd Hardening Cheat Sheet](../networking-and-security/security/ssh-hardening-cheat-sheet.md)

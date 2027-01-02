@@ -626,9 +626,9 @@ tmutil status                                   # Time Machine status
 
 ## Related guides
 
-* [macOS Command-Line Reference (Apple Silicon)](macos-command-line-reference.md)
-* [macOS Homebrew Cheat Sheet](macos-homebrew-cheat-sheet.md)
-* [macOS Networking Cheat Sheet](macos-networking-cheat-sheet.md)
-* [macOS launchd, Processes and Logs Cheat Sheet](macos-launchd-and-logs-cheat-sheet.md)
-* [macOS Security Cheat Sheet](macos-security-cheat-sheet.md)
-* [macOS defaults, Finder and CLI Tips Cheat Sheet](macos-defaults-and-cli-tips-cheat-sheet.md)
+* [macOS Command-Line Reference (Apple Silicon)](command-line-reference.md)
+* [macOS Homebrew Cheat Sheet](homebrew-cheat-sheet.md)
+* [macOS Networking Cheat Sheet](networking-cheat-sheet.md)
+* [macOS launchd, Processes and Logs Cheat Sheet](launchd-and-logs-cheat-sheet.md)
+* [macOS Security Cheat Sheet](security-cheat-sheet.md)
+* [macOS defaults, Finder and CLI Tips Cheat Sheet](defaults-and-cli-tips-cheat-sheet.md)

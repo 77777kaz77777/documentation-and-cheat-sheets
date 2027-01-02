@@ -67,5 +67,5 @@ To understand upstream, midstream, and downstream, picture software development 
 
 ## Related guides
 
-- [A breakdown of the 2026 Enterprise Linux landscape plus core admin commands](enterprise-linux-ecosystem-and-commands-2026.md)
-- [Fedora Quick Reference](../../fedora/fedora-quick-reference.md)
+- [A breakdown of the 2026 Enterprise Linux landscape plus core admin commands](enterprise-linux-ecosystem-and-commands.md)
+- [Fedora Quick Reference](../../fedora/quick-reference.md)

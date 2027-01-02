@@ -83,7 +83,7 @@ sudo systemctl status btrbk.timer
 ## Related guides
 
 - [Btrfs Cheat Sheet](btrfs-cheat-sheet.md)
-- [CLI methods for rescuing a corrupted Btrfs filesystem on Fedora](../../fedora/fedora-linux-btrfs-recovery.md)
-- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](../../fedora/fedora-kde-grub-btrfs-advanced.md)
-- [Format a Second SSD and Automate Btrbk Snapshots](../../fedora/fedora-kde-ssd-formatting-btrbk.md)
+- [CLI methods for rescuing a corrupted Btrfs filesystem on Fedora](../../fedora/btrfs-recovery.md)
+- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](../../fedora/kde-grub-btrfs-advanced.md)
+- [Format a Second SSD and Automate Btrbk Snapshots](../../fedora/kde-ssd-formatting-btrbk.md)
 - [VMware VM Recovery Guide (Btrfs Snapshots)](../../virtualization/vmware-btrfs-recovery-guide.md)

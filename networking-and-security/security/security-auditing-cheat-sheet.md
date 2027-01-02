@@ -303,6 +303,6 @@ sudo dnf needs-restarting -r                   # reboot needed?
 ## Related guides
 
 - [SSH and sshd Hardening Cheat Sheet](ssh-hardening-cheat-sheet.md)
-- [Fedora SELinux Management Cheat Sheet](fedora-selinux-management-cheat-sheet.md)
-- [Firewalld Cheat Sheet](fedora-firewall-cheat-sheet.md)
+- [Fedora SELinux Management Cheat Sheet](selinux-cheat-sheet.md)
+- [Firewalld Cheat Sheet](firewalld-cheat-sheet.md)
 - [ntfy Notifications Cheat Sheet](../../linux-general/system-administration/ntfy-notifications-cheat-sheet.md)

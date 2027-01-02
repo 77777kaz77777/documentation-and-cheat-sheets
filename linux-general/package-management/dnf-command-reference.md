@@ -313,5 +313,5 @@ dnf upgrade-minimal
 ## Related guides
 
 - [DNF Package Manager Speed Optimization & Configuration Guide](dnf-optimization-and-configuration-guide.md)
-- [Fixes and syntax for setting up Tailscale repositories with DNF5 on Fedora](fedora-dnf5-tailscale-repository-fix.md)
-- [Flatpak Command Reference Guide (Linux Desktop)](../linux-general/package-management/flatpak-command-reference.md)
+- [Fixes and syntax for setting up Tailscale repositories with DNF5 on Fedora](../../fedora/dnf5-tailscale-repository-fix.md)
+- [Flatpak Command Reference Guide (Linux Desktop)](flatpak-command-reference.md)

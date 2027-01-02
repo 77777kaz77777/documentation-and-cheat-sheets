@@ -62,8 +62,8 @@ sudo rm /etc/yum.repos.d/tailscale.repo
 ## Related guides
 
 - [Tailscale Mesh Networking Cheat Sheet](../networking-and-security/networking/tailscale-mesh-cli-cheat-sheet.md)
-- [DNF Command Reference](dnf-command-reference.md)
-- [DNF Package Manager Speed Optimization & Configuration Guide](dnf-optimization-and-configuration-guide.md)
+- [DNF Command Reference](../linux-general/package-management/dnf-command-reference.md)
+- [DNF Package Manager Speed Optimization & Configuration Guide](../linux-general/package-management/dnf-optimization-and-configuration-guide.md)
 
 ## Sources & References
 
