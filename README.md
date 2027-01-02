@@ -1,6 +1,6 @@
 # Documentation and Cheat Sheets
 
-[![Deploy site](https://github.com/77777kaz77777/documentation-and-cheat-sheets/actions/workflows/deploy-mkdocs.yml/badge.svg)](https://github.com/77777kaz77777/documentation-and-cheat-sheets/actions/workflows/deploy-mkdocs.yml)
+[![Deploy site](https://github.com/77777kaz77777/documentation-and-cheat-sheets/actions/workflows/deploy-site.yml/badge.svg)](https://github.com/77777kaz77777/documentation-and-cheat-sheets/actions/workflows/deploy-site.yml)
 [![Link check](https://github.com/77777kaz77777/documentation-and-cheat-sheets/actions/workflows/markdown-link-checker.yml/badge.svg)](https://github.com/77777kaz77777/documentation-and-cheat-sheets/actions/workflows/markdown-link-checker.yml)
 [![License: MIT](https://img.shields.io/github/license/77777kaz77777/documentation-and-cheat-sheets)](LICENSE)
 
