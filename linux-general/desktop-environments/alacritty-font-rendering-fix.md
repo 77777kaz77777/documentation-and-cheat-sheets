@@ -156,5 +156,5 @@ fc-cache -f
 
 ## Related guides
 
-- [Set Up Alacritty on Fedora](../../fedora/fedora-alacritty-setup-and-verification.md)
+- [Set Up Alacritty on Fedora](../../fedora/alacritty-setup-and-verification.md)
 - [Alacritty Keybindings Cheat Sheet](alacritty-keybindings-cheat-sheet.md)

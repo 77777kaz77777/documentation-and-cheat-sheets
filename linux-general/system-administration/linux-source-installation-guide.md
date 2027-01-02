@@ -196,6 +196,6 @@ sudo rm /usr/local/bin/program-name
 
 ## Related guides
 
-- [Compile and Install a Custom Kernel on Fedora](../../fedora/fedora-kernel-compilation-guide.md)
+- [Compile and Install a Custom Kernel on Fedora](../../fedora/kernel-compilation-guide.md)
 - [How to Install and Run AppImages on Linux](../package-management/appimage-installation-guide.md)
 - [How to make a Bash script executable and run it from anywhere on the system](../commands-and-shell/make-bash-script-executable.md)

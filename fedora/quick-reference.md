@@ -361,6 +361,6 @@ lsusb   # USB devices
 
 ## Related guides
 
-- [DNF Command Reference](dnf-command-reference.md)
+- [DNF Command Reference](../linux-general/package-management/dnf-command-reference.md)
 - [systemd and journalctl Cheat Sheet](../linux-general/system-administration/systemd-journalctl-cheat-sheet.md)
-- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](../networking-and-security/security/fedora-firewall-cheat-sheet.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](../networking-and-security/security/firewalld-cheat-sheet.md)

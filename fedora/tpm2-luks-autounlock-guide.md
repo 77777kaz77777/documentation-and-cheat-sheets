@@ -152,5 +152,5 @@ dracut: *** Creating initramfs image file '/boot/initramfs-<kernel-version>.fc44
 ## Related guides
 
 - [grubby Command Reference](../linux-general/system-administration/grubby-command-reference.md)
-- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](fedora-kde-grub-btrfs-advanced.md)
-- [CLI methods for rescuing a corrupted Btrfs filesystem on Fedora](fedora-linux-btrfs-recovery.md)
+- [Btrfs Snapshots in the GRUB Menu (grub-btrfs) on Fedora KDE](kde-grub-btrfs-advanced.md)
+- [CLI methods for rescuing a corrupted Btrfs filesystem on Fedora](btrfs-recovery.md)

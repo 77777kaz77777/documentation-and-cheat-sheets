@@ -174,5 +174,5 @@ _(Use `getsebool -a` to view all available booleans)._
 ## Related guides
 
 - [Upstream, Midstream and Downstream Explained](linux-upstream-midstream-downstream-explained.md)
-- [DNF Command Reference](../../fedora/dnf-command-reference.md)
-- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/fedora-selinux-management-cheat-sheet.md)
+- [DNF Command Reference](../package-management/dnf-command-reference.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](../../networking-and-security/security/selinux-cheat-sheet.md)

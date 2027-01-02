@@ -236,5 +236,5 @@ qrencode -t ansiutf8 < phone.conf                    # QR for mobile
 
 - [Tailscale Mesh Networking Cheat Sheet](tailscale-mesh-cli-cheat-sheet.md)
 - [nmcli Cheat Sheet](nmcli-cheat-sheet.md)
-- [Firewalld Cheat Sheet](../security/fedora-firewall-cheat-sheet.md)
+- [Firewalld Cheat Sheet](../security/firewalld-cheat-sheet.md)
 - [SSH and sshd Hardening Cheat Sheet](../security/ssh-hardening-cheat-sheet.md)

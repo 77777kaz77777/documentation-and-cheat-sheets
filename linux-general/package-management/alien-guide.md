@@ -184,5 +184,5 @@ Converted packages often lack correct dependency data, so check for leftover fil
 ## Related guides
 
 - [Everyday package management commands for Debian and Ubuntu using APT](apt-command-reference.md)
-- [DNF Command Reference](../../fedora/dnf-command-reference.md)
+- [DNF Command Reference](dnf-command-reference.md)
 - [How to Install and Run AppImages on Linux](appimage-installation-guide.md)

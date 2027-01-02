@@ -134,7 +134,7 @@ sudo rm -rf "/lib/modules/$KVER"
 ## Related guides
 
 - [grubby Command Reference](../linux-general/system-administration/grubby-command-reference.md)
-- [Troubleshooting: dracut-install Failed to find module 'nvidia'](troubleshooting-dracut-nvidia-module-error.md)
+- [Troubleshooting: dracut-install Failed to find module 'nvidia'](dracut-nvidia-module-troubleshooting.md)
 - [Steps to compile and install Linux software directly from source code](../linux-general/system-administration/linux-source-installation-guide.md)
 
 ## Sources

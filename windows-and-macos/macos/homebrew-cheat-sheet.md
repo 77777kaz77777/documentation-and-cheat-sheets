@@ -126,10 +126,10 @@ brew doctor
 
 ## Related guides
 
-* [macOS Command-Line Reference (Apple Silicon)](macos-command-line-reference.md)
-* [macOS System, Updates and Hardware Cheat Sheet](macos-system-updates-and-hardware-cheat-sheet.md)
-* [macOS Networking Cheat Sheet](macos-networking-cheat-sheet.md)
-* [macOS launchd, Processes and Logs Cheat Sheet](macos-launchd-and-logs-cheat-sheet.md)
-* [macOS Security Cheat Sheet](macos-security-cheat-sheet.md)
-* [macOS defaults, Finder and CLI Tips Cheat Sheet](macos-defaults-and-cli-tips-cheat-sheet.md)
+* [macOS Command-Line Reference (Apple Silicon)](command-line-reference.md)
+* [macOS System, Updates and Hardware Cheat Sheet](system-updates-and-hardware-cheat-sheet.md)
+* [macOS Networking Cheat Sheet](networking-cheat-sheet.md)
+* [macOS launchd, Processes and Logs Cheat Sheet](launchd-and-logs-cheat-sheet.md)
+* [macOS Security Cheat Sheet](security-cheat-sheet.md)
+* [macOS defaults, Finder and CLI Tips Cheat Sheet](defaults-and-cli-tips-cheat-sheet.md)
 * [Homebrew Command Reference (macOS and Linux)](../../linux-general/package-management/brew-command-reference.md)

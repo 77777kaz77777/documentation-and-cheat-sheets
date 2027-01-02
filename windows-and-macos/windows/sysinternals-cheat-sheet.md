@@ -66,8 +66,8 @@ _(Note: PsExec requires File and Printer Sharing, Admin$ share access, and RPC o
 ## Related guides
 
 - [WinGet Cheat Sheet](winget-cheat-sheet.md)
-- [Windows CMD and PowerShell Cheat Sheet](windows-cmd-cheat-sheet.md)
-- [PowerShell and Active Directory Reference](windows-powershell-active-directory.md)
+- [Windows CMD and PowerShell Cheat Sheet](cmd-cheat-sheet.md)
+- [PowerShell and Active Directory Reference](powershell-active-directory.md)
 
 ## Sources & Verification
 

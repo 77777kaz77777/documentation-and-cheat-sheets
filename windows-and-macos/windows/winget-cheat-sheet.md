@@ -112,6 +112,6 @@ winget install --id Mozilla.Firefox -e --silent --accept-package-agreements --ac
 
 ## Related guides
 
-- [Windows CMD and PowerShell Cheat Sheet](windows-cmd-cheat-sheet.md)
-- [PowerShell and Active Directory Reference](windows-powershell-active-directory.md)
-- [Sysinternals Cheat Sheet](windows-sysinternals-cheat-sheet.md)
+- [Windows CMD and PowerShell Cheat Sheet](cmd-cheat-sheet.md)
+- [PowerShell and Active Directory Reference](powershell-active-directory.md)
+- [Sysinternals Cheat Sheet](sysinternals-cheat-sheet.md)

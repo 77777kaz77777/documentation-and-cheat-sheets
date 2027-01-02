@@ -278,7 +278,7 @@ sudo journalctl -u sshd -f             # watch logins
 
 ## Related guides
 
-- [Firewalld Cheat Sheet](fedora-firewall-cheat-sheet.md)
-- [Fedora SELinux Management Cheat Sheet](fedora-selinux-management-cheat-sheet.md)
+- [Firewalld Cheat Sheet](firewalld-cheat-sheet.md)
+- [Fedora SELinux Management Cheat Sheet](selinux-cheat-sheet.md)
 - [Security Auditing Cheat Sheet](security-auditing-cheat-sheet.md)
 - [Tailscale Mesh Networking Cheat Sheet](../networking/tailscale-mesh-cli-cheat-sheet.md)

@@ -109,6 +109,6 @@ The biggest hurdle is realizing that PowerShell doesn't just return text; it ret
 
 ## Related guides
 
-- [Windows CMD and PowerShell Cheat Sheet](windows-cmd-cheat-sheet.md)
+- [Windows CMD and PowerShell Cheat Sheet](cmd-cheat-sheet.md)
 - [Hyper-V PowerShell Management Cheat Sheet](../../virtualization/hyper-v-powershell-cheat-sheet.md)
 - [WinGet Cheat Sheet](winget-cheat-sheet.md)

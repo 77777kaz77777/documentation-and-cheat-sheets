@@ -218,4 +218,4 @@ sudo ufw logging off
 
 - [iptables Cheat Sheet](iptables-cheat-sheet.md)
 - [nftables Cheat Sheet](nftables-cheat-sheet.md)
-- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](fedora-firewall-cheat-sheet.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](firewalld-cheat-sheet.md)

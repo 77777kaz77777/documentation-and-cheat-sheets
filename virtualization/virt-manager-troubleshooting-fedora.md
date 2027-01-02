@@ -53,4 +53,4 @@ sudo systemctl disable --now virtqemud.socket virtnetworkd.socket virtstoraged.s
 
 - [Virt-Manager & Virsh Command Line Cheat Sheet](virt-manager-cheat-sheet.md)
 - [Virt-Manager and Docker: Networking Conflicts Explained](virt-manager-docker-conflict.md)
-- [Fedora SELinux Management & Context Resolution Cheat Sheet](../networking-and-security/security/fedora-selinux-management-cheat-sheet.md)
+- [Fedora SELinux Management & Context Resolution Cheat Sheet](../networking-and-security/security/selinux-cheat-sheet.md)

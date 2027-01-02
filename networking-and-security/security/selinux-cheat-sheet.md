@@ -162,5 +162,5 @@ sudo semodule -i mypol.pp
 ## Related guides
 
 - [Fedora ClamAV & SELinux Implementation Guide](clamav-selinux-implementation-guide.md)
-- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](fedora-firewall-cheat-sheet.md)
-- [A deep dive into managing Linux file permissions, ownership, and ACLs](../../linux-general/commands-and-shell/linux-permissions-reference-expanded.md)
+- [Firewalld Cheat Sheet (Fedora / RHEL / Rocky / AlmaLinux)](firewalld-cheat-sheet.md)
+- [A deep dive into managing Linux file permissions, ownership, and ACLs](../../linux-general/commands-and-shell/linux-permissions-reference.md)

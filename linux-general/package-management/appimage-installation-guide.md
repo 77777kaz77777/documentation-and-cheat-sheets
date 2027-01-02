@@ -70,6 +70,6 @@ For AppImages you keep long term, a dedicated folder such as `~/AppImages` is sa
 
 ## Related guides
 
-- [LibrePods Setup Guide](../desktop-environments/librepods-setup-guide.md)
+- [LibrePods Setup Guide](../hardware-and-firmware/librepods-setup-guide.md)
 - [Flatpak Command Reference Guide (Linux Desktop)](flatpak-command-reference.md)
-- [The Comprehensive Guide to Using `alien`](guide-to-using-alien.md)
+- [The Comprehensive Guide to Using `alien`](alien-guide.md)

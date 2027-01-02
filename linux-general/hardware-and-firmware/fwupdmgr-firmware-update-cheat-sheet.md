@@ -66,4 +66,4 @@ fwupdmgr verify
 
 - [Linux Hardware Troubleshooting Cheat Sheet](hardware-troubleshooting-cheat-sheet.md)
 - [nvme-cli Cheat Sheet](../storage-and-filesystems/nvme-cli-cheat-sheet.md)
-- [Unlock LUKS Automatically with TPM 2.0 on Fedora](../../fedora/fedora-tpm2-luks-autounlock-guide.md)
+- [Unlock LUKS Automatically with TPM 2.0 on Fedora](../../fedora/tpm2-luks-autounlock-guide.md)

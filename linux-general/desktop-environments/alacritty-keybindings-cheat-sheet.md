@@ -56,5 +56,5 @@ Custom and default keyboard shortcuts for the Alacritty terminal.
 
 ## Related guides
 
-- [Set Up Alacritty on Fedora](../../fedora/fedora-alacritty-setup-and-verification.md)
+- [Set Up Alacritty on Fedora](../../fedora/alacritty-setup-and-verification.md)
 - [Alacritty Rendering Troubleshooting Guide (Fedora KDE)](alacritty-font-rendering-fix.md)

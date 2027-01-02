@@ -179,5 +179,5 @@ cat /var/log/apt/history.log
 ## Related guides
 
 - [Pacman Command Reference Guide](pacman-command-reference.md)
-- [DNF Command Reference](../../fedora/dnf-command-reference.md)
-- [The Comprehensive Guide to Using `alien`](guide-to-using-alien.md)
+- [DNF Command Reference](dnf-command-reference.md)
+- [The Comprehensive Guide to Using `alien`](alien-guide.md)

@@ -184,6 +184,6 @@ Get-VHD -Path "C:\VMs\disk.vhdx"
 
 ## Related guides
 
-- [PowerShell and Active Directory Reference](../windows-and-macos/windows/windows-powershell-active-directory.md)
-- [Windows CMD and PowerShell Cheat Sheet](../windows-and-macos/windows/windows-cmd-cheat-sheet.md)
+- [PowerShell and Active Directory Reference](../windows-and-macos/windows/powershell-active-directory.md)
+- [Windows CMD and PowerShell Cheat Sheet](../windows-and-macos/windows/cmd-cheat-sheet.md)
 - [Proxmox Virtual Machine Commands (qm) Cheat Sheet](proxmox-cheat-sheet.md)

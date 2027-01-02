@@ -67,5 +67,5 @@ _(Replace `/dev/sdX` with your actual drive path, e.g., `/dev/sdb`)_
 
 ## Related guides
 
-- [CLI methods for rescuing a corrupted Btrfs filesystem on Fedora](../../fedora/fedora-linux-btrfs-recovery.md)
+- [CLI methods for rescuing a corrupted Btrfs filesystem on Fedora](../../fedora/btrfs-recovery.md)
 - [Storage Management Command Reference Guide](../storage-and-filesystems/storage-management-reference.md)

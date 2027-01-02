@@ -75,5 +75,5 @@ sudo systemctl restart libvirtd
 ## Related guides
 
 - [Docker and Docker Compose Command-Line Reference Guide](../containers/docker-cli-compose-cheat-sheet.md)
-- [Virt-Manager Troubleshooting: "No active connection" (Fedora Focus)](virtualization-virt-manager-troubleshooting-fedora.md)
+- [Virt-Manager Troubleshooting: "No active connection" (Fedora Focus)](virt-manager-troubleshooting-fedora.md)
 - [Virt-Manager & Virsh Command Line Cheat Sheet](virt-manager-cheat-sheet.md)

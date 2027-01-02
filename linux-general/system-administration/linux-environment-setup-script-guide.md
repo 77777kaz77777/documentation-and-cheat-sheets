@@ -115,4 +115,4 @@ bash provisioning/setup.sh --dry-run --yes
 
 - [Bash Configuration and Environment Automation Guide](../commands-and-shell/bash-configuration-guide.md)
 - [ASUS ROG Zephyrus G15 Setup Guide for Fedora KDE](../../fedora/asus-rog-fedora-setup.md)
-- [DNF Package Manager Speed Optimization & Configuration Guide](../../fedora/dnf-optimization-and-configuration-guide.md)
+- [DNF Package Manager Speed Optimization & Configuration Guide](../package-management/dnf-optimization-and-configuration-guide.md)

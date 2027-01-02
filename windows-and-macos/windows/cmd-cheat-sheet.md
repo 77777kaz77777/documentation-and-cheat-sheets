@@ -118,6 +118,6 @@ Get-ChildItem Env:
 
 ## Related guides
 
-- [PowerShell and Active Directory Reference](windows-powershell-active-directory.md)
+- [PowerShell and Active Directory Reference](powershell-active-directory.md)
 - [WinGet Cheat Sheet](winget-cheat-sheet.md)
-- [Sysinternals Cheat Sheet](windows-sysinternals-cheat-sheet.md)
+- [Sysinternals Cheat Sheet](sysinternals-cheat-sheet.md)

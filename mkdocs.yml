@@ -22,6 +22,8 @@ exclude_docs: |
   *.txt
   .github/
   .gitignore
+  .vale.ini
+  .vale/
 
 theme:
   name: material

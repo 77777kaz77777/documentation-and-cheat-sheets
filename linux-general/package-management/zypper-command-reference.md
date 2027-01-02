@@ -92,4 +92,4 @@ zypper clean
 
 - [Flatpak Command Reference Guide (Linux Desktop)](flatpak-command-reference.md)
 - [Pacman Command Reference Guide](pacman-command-reference.md)
-- [DNF Command Reference](../../fedora/dnf-command-reference.md)
+- [DNF Command Reference](dnf-command-reference.md)
