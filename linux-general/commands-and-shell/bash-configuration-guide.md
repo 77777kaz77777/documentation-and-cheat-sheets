@@ -62,13 +62,13 @@ if [ -x /usr/bin/dircolors ]; then
     test -r ~/.dircolors && eval "$(dircolors -b ~/.dircolors)" || eval "$(dircolors -b)"
     alias ls='ls --color=auto'
     alias grep='grep --color=auto'
-    alias fgrep='fgrep --color=auto'
-    alias egrep='egrep --color=auto'
+    alias fgrep='grep -F --color=auto'
+    alias egrep='grep -E --color=auto'
 fi
 
 ```
 
-This ensures terminal output is visually distinct by enabling default or custom `dircolors`. It aliases standard commands like `ls` and `grep` to automatically append `--color=auto`, making directories, scripts, and search terms stand out.
+This ensures terminal output is visually distinct by enabling default or custom `dircolors`. It aliases standard commands like `ls` and `grep` to automatically append `--color=auto`, making directories, scripts, and search terms stand out. Using `grep -E` and `grep -F` avoids the obsolescence warnings printed by standalone `egrep` and `fgrep` in GNU `grep` 3.8 and later.
 
 ### 6. Custom Aliases and Exports
 

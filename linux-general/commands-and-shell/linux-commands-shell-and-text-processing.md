@@ -405,16 +405,16 @@ mount | column -t
 dc -e '10 5 + p'
 ```
 
-**`egrep` — Print lines matching a pattern (grep -E):**
+**`egrep` — Deprecated; use `grep -E` (extended regex):**
 
 ```bash
-egrep "pattern1|pattern2" file.txt
+grep -E "pattern1|pattern2" file.txt
 ```
 
-**`fgrep` — Print lines matching a pattern (grep -F):**
+**`fgrep` — Deprecated; use `grep -F` (fixed string):**
 
 ```bash
-fgrep "exact string" file.txt
+grep -F "exact string" file.txt
 ```
 
 **`fmt` — Simple optimal text formatter:**
