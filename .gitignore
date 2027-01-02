@@ -9,3 +9,4 @@ site/
 # Editor and Python caches
 __pycache__/
 .site-tools/
+.vale/styles/

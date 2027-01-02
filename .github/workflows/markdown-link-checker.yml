@@ -12,11 +12,12 @@ on:
 
 permissions:
   contents: read
-  issues: write
 
 jobs:
   link-checker:
     runs-on: ubuntu-latest
+    outputs:
+      exit_code: ${{ steps.lychee.outputs.exit_code }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v7
@@ -42,8 +43,28 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Open an Issue for Broken Links (weekly run only)
+      - name: Upload Broken Links Report (weekly run only)
         if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lychee-report
+          path: lychee-report.md
+
+  report-broken-links:
+    needs: link-checker
+    if: github.event_name == 'schedule' && needs.link-checker.outputs.exit_code != '0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Download Broken Links Report
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lychee-report
+          path: .
+
+      - name: Open an Issue for Broken Links (weekly run only)
         uses: peter-evans/create-issue-from-file@5e825b443e5030d175b69ded68a4ad8c08df6a8d # v6.1.1
         with:
           title: Broken links found by the weekly link check
